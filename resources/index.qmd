@@ -107,7 +107,7 @@ Your VS Code course workspace holds your journals, notes, and project files in o
 [Use the template on GitHub](https://github.com/AURA-Lab-SIUE/v2v-workspace){.btn .btn-primary .btn-lg}
 [Setup guide](workspace-setup.qmd){.btn .btn-secondary}
 
-**What's inside:** `00_inbox` (quick capture), `01_journal` (weekly reflections), `02_literature` (reading notes), `03_project` (prospectus, codebook, data, drafts), `04_resources` (attachments), and `_templates` (journal and codebook templates).
+**What's inside:** `00_Inbox` (quick capture), `01_Journal` (weekly reflections), `02_Literature` (reading notes), `03_Project` (prospectus, codebook, data, drafts), `04_Resources` (attachments), and `_templates` (journal and codebook templates).
 
 ---
 
@@ -287,7 +287,7 @@ A visual Git interface if you prefer buttons to the command line.
 :::
 
 ::: card
-### AURA Lab R Companion (recommended)
+### AURA Lab R Companion (required for the lab weeks) {#aura-lab-r-companion-recommended}
 The VS Code extension the step-by-step guides use. Its commands start with **AURA:** in the Command Palette, and its icon in the left bar is labeled **AURA Lab R Companion**. Install from the Extensions view: search **AURA Lab R Companion**.
 
 <span class="resource-badge">Free</span>
