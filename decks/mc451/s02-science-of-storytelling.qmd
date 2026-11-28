@@ -49,7 +49,7 @@ format:
 The same data plays three roles, and mixing them up is where first projects go wrong:
 
 ::: {.define}
-**Population:** every case your conclusions are about. Example: the 1,690 channels present in both the chat and stream logs.
+**Population:** every case your conclusions are about, named by platform, accounts or outlets, and time period. Example: the 1,690 channels present in both the chat and stream logs.
 :::
 
 - **Working corpus:** 50 channels, stratified by chat volume, that you load into R

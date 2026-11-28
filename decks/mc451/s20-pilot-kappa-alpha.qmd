@@ -73,7 +73,7 @@ Start from the [coding sheet template (CSV)](https://aura-lab.siue.edu/v2v-hub/r
 ## What Reliability Means
 
 ::: {.define}
-**Reliability:** your codebook gives the same code to the same item every time, whoever applies it and whenever. Example: on both passes, a message that tags the streamer is coded "directed at the streamer."
+**Reliability:** the codebook gives the same code to the same item every time, whoever applies it and whenever. Example: on both passes, a message that tags the streamer is coded "directed at the streamer."
 :::
 
 - The pilot is how reliability stops being a hope and becomes a number
@@ -92,7 +92,7 @@ Start from the [coding sheet template (CSV)](https://aura-lab.siue.edu/v2v-hub/r
 ## The Obvious Number Is Raw Agreement
 
 ::: {.define}
-**Raw agreement:** the share of items where your two passes gave the same code. Example: 74 of 100 items match, so raw agreement is 74 percent.
+**Raw agreement:** the share of items where the two passes gave the same code, before any correction for matches by chance. Example: 74 of 100 items match, so raw agreement is 74 percent.
 :::
 
 - Seventy-four percent agreement sounds respectable
@@ -149,7 +149,7 @@ kappa = (observed - expected) / (1 - expected)
 ## Krippendorff's Alpha
 
 ::: {.define}
-**Krippendorff's alpha:** a reliability score like kappa that also works with more than two passes, ranked or numeric codes, and missing codes. Example: three coders rating how heated a message is from 1 to 5 ([Krippendorff, 2018](https://doi.org/10.4135/9781071878781)).
+**Krippendorff's alpha:** a reliability score like kappa that also works with two or more coders or passes, ranked or numeric codes, and missing codes. Example: three coders rating how heated a message is from 1 to 5 ([Krippendorff, 2018](https://doi.org/10.4135/9781071878781)).
 :::
 
 - For a pilot with two passes and nominal categories, kappa and alpha agree

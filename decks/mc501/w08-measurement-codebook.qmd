@@ -312,7 +312,7 @@ In step 1 you may not explain what you meant; the codebook must work on its own.
 ## Percent Agreement Alone Is Not Enough
 
 ::: {.define}
-**Raw agreement:** the share of items where the two passes gave the same code. Example: the two passes match on 74 of 100 items, which sounds respectable.
+**Raw agreement:** the share of items where the two passes gave the same code, before any correction for matches by chance. Example: the two passes match on 74 of 100 items, which sounds respectable.
 :::
 
 ::: {.define}
@@ -328,7 +328,7 @@ In step 1 you may not explain what you meant; the codebook must work on its own.
 :::
 
 ::: {.define}
-**Krippendorff's alpha:** a reliability score like kappa that also works with more than two coders, ranked or numeric codes, and missing codes. Example: three coders rating how heated a message is from 1 to 5.
+**Krippendorff's alpha:** a reliability score like kappa that also works with two or more coders or passes, ranked or numeric codes, and missing codes. Example: three coders rating how heated a message is from 1 to 5.
 :::
 
 ## Which Reliability Statistic to Report

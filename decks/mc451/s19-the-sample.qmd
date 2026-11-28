@@ -48,11 +48,11 @@ Your codebook is a list of variables. Today you choose which messages to code th
 ## Population and Sample
 
 ::: {.define}
-**Population:** every case your conclusions are about. Example: every message posted in the fifty example channels that week.
+**Population:** every case your conclusions are about, named by platform, accounts or outlets, and time period. Example: every message posted in the fifty example channels that week.
 :::
 
 ::: {.define}
-**Sample:** the smaller set of cases you actually look at. Example: thirty messages from each of those fifty channels.
+**Sample:** the smaller set of cases you actually study, chosen to stand in for the population. Example: thirty messages from each of those fifty channels.
 :::
 
 - In your study, the population is whatever your prospectus named
@@ -62,7 +62,7 @@ Today is about how to draw that sample well.
 ## Census
 
 ::: {.define}
-**Census:** looking at every case in the population, which works only when the population is small. Example: the example stream table keeps all of its roughly 32,000 snapshots.
+**Census:** studying every case in the population instead of a sample, which is practical for hand coding only when the population is small. Example: the example stream table keeps all of its roughly 32,000 snapshots.
 :::
 
 - **A snapshot is one record of one stream at one moment:** its title, its game, its viewer count, and the date

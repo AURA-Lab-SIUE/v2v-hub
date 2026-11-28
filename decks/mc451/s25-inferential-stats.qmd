@@ -183,7 +183,7 @@ A small *p* says the gap is probably not zero. It says nothing about the gap's s
 ## How Big Is the Difference
 
 ::: {.define}
-**Effect size:** how big a difference is, on a scale that does not grow with the sample. Example: Cohen's *d* of -0.13 for gaming against non-gaming message length.
+**Effect size:** how big a difference or a relationship is, on a scale that does not grow with the sample. Example: Cohen's *d* of -0.13 for gaming against non-gaming message length.
 :::
 
 - To report size you need an effect size
