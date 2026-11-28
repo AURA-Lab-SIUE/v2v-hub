@@ -59,7 +59,7 @@ Open the Command Palette (**View**, then **Command Palette...**), type `AURA: Op
 R.version.string
 ```
 
-You should see something like `"R version 4.4.2 (2024-10-31)"`. The exact version doesn't matter as long as it starts with 4.
+You should see a line that starts with `R version 4`. The numbers after it and the date depend on which version you installed, and any version that starts with 4 works.
 
 ### Step 2: Install and load required packages
 
