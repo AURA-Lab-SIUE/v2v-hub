@@ -271,6 +271,13 @@ summary(fit_lm)
 - **Common mistake:** writing that gaming causes shorter messages; a slope describes an association
 - In the worksheet the predictor is a number, so the slope is characters per hour; the sentence keeps this shape
 
+## Tests in Job Ads
+
+- **A/B test:** two versions, given to people at random, then the two groups compared
+- **Lift:** the gap between people who saw an ad and a holdout group who did not
+- **Media mix model:** a regression of sales on spending in each channel; its slopes are associations, like yours
+- [Job-Ad Names for What You Did](https://aura-lab.siue.edu/v2v-hub/resources/job-ad-names.html): every name, its meaning, and the class where you did that work
+
 ## Common Errors and What They Mean
 
 - **`must have exactly 2 levels`:** your grouping column has one group, or three or more
