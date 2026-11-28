@@ -1,0 +1,44 @@
+---
+title: "Job-Ad Names for What You Did"
+---
+
+Job ads often use different names for the methods you used in this course. "Content analysis,"
+for one, almost never appears in a job ad. This page pairs each
+name you may see in a job ad with what it means and the class where you did that work.
+
+The session links open the slides for that class. MC 451 sessions are S1 to S28; MC 501 weeks are
+W1 to W15.
+
+## Coding text and posts
+
+These are the names job ads use for content analysis: collecting text or posts, labeling them by
+rules, and counting the labels.
+
+| Job-ad name | What it means | Where you did it |
+|:---|:---|:---|
+| Social listening | Collecting what people post about a brand, topic, or show, and sorting it into categories you can count. Ads often name the software: Brandwatch, Sprinklr, Meltwater, Sprout Social, NetBase, or Emplifi. | Your sample of messages and the categories you counted in it: MC 451 [S12](../decks/mc451/s12-structured-listening.html) and [S19](../decks/mc451/s19-the-sample.html); MC 501 [W6](../decks/mc501/w06-prospectus-listening.html) and [W10](../decks/mc501/w10-sample-pilot.html) |
+| Categorization and tagging | Giving each post or article one label from a fixed list, with rules for which label fits. | Coding messages with your codebook: MC 451 [S16](../decks/mc451/s16-codebook-studio.html) and [S17](../decks/mc451/s17-coding-the-codebook.html); MC 501 [W8](../decks/mc501/w08-measurement-codebook.html) and [W9](../decks/mc501/w09-coding-provenance.html) |
+| Sentiment analysis | Labeling each piece of text as positive, negative, or neutral, by hand or with a tool. | Sentiment as a variable: MC 451 [S10](../decks/mc451/s10-research-questions.html); MC 501 [W5](../decks/mc501/w05-variables-questions.html) |
+| Boolean query, keyword strategy | Writing a search with AND, OR, and NOT so it finds exactly the posts or articles you want. | Searching the library databases: MC 451 [S6](../decks/mc451/s06-intelligence-gathering.html); MC 501 [W3](../decks/mc501/w03-ethics-intelligence.html) |
+| Share of voice | One brand's share of all the mentions in a space, compared with its competitors' shares. | A frequency table, which counts how many items fall in each category: MC 451 [S23](../decks/mc451/s23-describing-data.html); MC 501 [W12](../decks/mc501/w12-describing.html) |
+| Media monitoring, media coverage analysis | Content analysis of news coverage: which outlets covered a company, how often, and how. | Your whole study, with news articles in place of chat messages |
+| Thematic analysis | Reading text closely for patterns of meaning, then writing up the patterns with examples. | Your qualitative memo: MC 451 [S18](../decks/mc451/s18-reading-data-qual-memo.html) |
+| Quality assurance, content validation | Checking that labels are applied the same way every time, so the counts can be trusted. | Your pilot and its kappa or alpha: MC 451 [S20](../decks/mc451/s20-pilot-kappa-alpha.html); MC 501 [W10](../decks/mc501/w10-sample-pilot.html) |
+
+## Comparing groups and fitting models
+
+These are the names job ads use for testing whether one thing makes a difference to another. Most
+of them describe an **experiment**: a study where the researcher decides who gets which version,
+at random, so a difference between the groups can be read as caused by that version. Your study
+measured its variables instead of assigning them, so its results describe associations. The tests
+are the same ones you ran.
+
+| Job-ad name | What it means | Where you did it |
+|:---|:---|:---|
+| A/B test, experimentation, test-and-learn | Show version A to some people and version B to others, chosen at random, then compare the two groups on one outcome. | Naming the cause and the outcome in a hypothesis: MC 451 [S9](../decks/mc451/s09-variables-hypotheses.html); MC 501 [W5](../decks/mc501/w05-variables-questions.html). Comparing two groups: MC 451 [S25](../decks/mc451/s25-inferential-stats.html); MC 501 [W13](../decks/mc501/w13-inferential.html) |
+| Control group, holdout | The people kept from seeing the ad or the change, so there is a group to compare against. | The second group in a two-group test: MC 451 [S25](../decks/mc451/s25-inferential-stats.html); MC 501 [W13](../decks/mc501/w13-inferential.html) |
+| Lift, incrementality | The extra result a campaign caused beyond what would have happened anyway: the result for the people who saw it, minus the result for the holdout. | The gap between two group means: MC 451 [S25](../decks/mc451/s25-inferential-stats.html); MC 501 [W13](../decks/mc501/w13-inferential.html) |
+| Brand lift study | A survey given to people who saw an ad and people who did not, with the same brand questions for both, such as whether they remember the brand. The gap between the two groups is the lift. | The same two-group comparison, applied to survey answers |
+| Geo-holdout | An A/B test where the groups are places: some cities or regions get the campaign and similar ones do not. | The same two-group comparison, with places in place of people |
+| Attribution, multi-touch attribution | Giving each ad a person saw part of the credit for a sale. It is usually built from records, not from an experiment, so it shows an association, not a cause. | Reading a slope as an association, never as a cause: MC 451 [S26](../decks/mc451/s26-inference-lab.html); MC 501 [W13](../decks/mc501/w13-inferential.html) |
+| Media mix model, MMM | A regression of sales on the money spent in each channel, such as TV, search, and social, over time. Its slopes are associations unless the study was designed to show a cause. | Fitting and reading a linear regression: MC 451 [S25](../decks/mc451/s25-inferential-stats.html) and [S26](../decks/mc451/s26-inference-lab.html); MC 501 [W13](../decks/mc501/w13-inferential.html) |
