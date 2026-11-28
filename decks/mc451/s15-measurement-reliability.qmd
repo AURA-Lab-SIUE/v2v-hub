@@ -148,7 +148,7 @@ For the second kind, operationalization is most of the work.
 ## Correcting for Chance
 
 ::: {.define}
-**Raw agreement:** the share of items where your two passes gave the same code. Example: 74 of 100 items match, so raw agreement is 74 percent.
+**Raw agreement:** the share of items where the two passes gave the same code, before any correction for matches by chance. Example: 74 of 100 items match, so raw agreement is 74 percent.
 :::
 
 ::: {.define}
@@ -164,7 +164,7 @@ For the second kind, operationalization is most of the work.
 :::
 
 ::: {.define}
-**Krippendorff's alpha:** a reliability score like kappa that also works with more than two passes, ranked or numeric codes, and missing codes. Example: three coders rating how heated a message is from 1 to 5.
+**Krippendorff's alpha:** a reliability score like kappa that also works with two or more coders or passes, ranked or numeric codes, and missing codes. Example: three coders rating how heated a message is from 1 to 5.
 :::
 
 A codebook's job is to make independent passes agree, whoever makes them.
