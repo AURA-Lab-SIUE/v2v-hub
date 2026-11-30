@@ -14,6 +14,7 @@ format:
 ## Today's Agenda
 
 - The paper, part by part
+- The same study, in the field
 - The reflection
 - Deploying your site
 - Trading your writing with a classmate
@@ -21,6 +22,7 @@ format:
 ## Today Is a Working Session
 
 - First half: turning what you have written into the course materials
+    - Then the same study as a brief, a news story, and a treatment
 - Then you draft the reflection in class, while the study is fresh
 - Second half: trade what you have written with a classmate, and talk it through
 - Help with rendering and deployment is in the room the whole session
@@ -130,6 +132,41 @@ Read the [White Paper rubric](https://aura-lab.siue.edu/v2v-hub/mc451-assignment
 - Default axis labels, still reading `message_length`
 - A cap or filter that is in the code and never mentioned in the prose
 - The Discussion says "proves." Nothing in a study like this proves anything
+
+## The Same Study, in the Field
+
+[[S27, One Study, Four Outputs](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/)]{.eyebrow}
+
+- Most of you will publish research as something other than a paper
+- Here is the No Man's Sky study, set the way each field hands it over
+    - A creative brief, for a strategic communicator
+    - A news story page, for a journalist
+    - A documentary treatment, for a media producer
+
+## A Creative Brief
+
+[[aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/brief.html](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/brief.html)]{.eyebrow}
+
+![](images/field-brief.png){fig-alt="The top of a one-page creative brief headed Creative Brief, with labels down the left and answers on the right. Project: launch campaign for the game's next free update. Objective: keep the share of Steam reviews that recommend the game at or above the best recent launch, 96 percent for Frontiers, through the first week. Audience: players returning for the update, and new players who arrive with it. Insight: players who did not recommend the game had played far less when they reviewed." width="75%"}
+
+## A News Story Page
+
+[[aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/news-story.html](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/news-story.html)]{.eyebrow}
+
+![](images/field-news-story.png){fig-alt="The top of a news story page. The headline reads: Players warmed most to No Man's Sky's Frontiers update, review sample shows. Below it, a line reads Course example for MC 451, written for practice, and a bar chart begins, showing 86 percent for NEXT, 78 percent for Beyond, and 96 percent for Frontiers." width="75%"}
+
+## A Documentary Treatment
+
+[[aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/treatment.html](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/treatment.html)]{.eyebrow}
+
+![](images/field-treatment.png){fig-alt="The first page of a typed documentary treatment. The title SECOND LAUNCH is centered, over A documentary treatment and a 12-minute documentary for a gaming channel on YouTube, plus three 60-second cuts. Below are the logline, a game that failed at launch tries to win its players back one free update at a time, and the players keep score, and the start of the treatment." width="75%"}
+
+## Same Numbers, New Order
+
+- Every number in all three comes from the analysis behind the White Paper
+- The brief keeps two findings, hours played and timing, and turns each into an instruction
+- The story leads with the result in everyday words and drops the test statistics
+- The treatment turns the same results into a story in three acts, one per update
 
 ## The Reflection Paragraph
 

@@ -1,0 +1,181 @@
+/* Hallmark stamp: custom direction (field documents) · deal: manual · signature: each page set as the document a field would hand over · shape: one document per page */
+/* Critique: three sheets, one per field; the document is the design, so there is no site chrome, one banner, and no motion. */
+/* Waive 54: none needed; no tracked capitals anywhere. */
+
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("../../../../assets/fonts/source-serif-4-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("../../../../assets/fonts/source-serif-4-latin-wght-italic.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("../../../../assets/fonts/source-sans-3-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --ground: #e9e9e6;
+  --sheet: #ffffff;
+  --ink: #1b1b1b;
+  --ink-soft: #444444;
+  --rule: #8a8a8a;
+  --rule-light: #cfcfcb;
+  --banner: #23313f;
+  --banner-ink: #ffffff;
+  --link: #0b4f8a;
+  --box: #f3f1ea;
+  --focus: #0b4f8a;
+  --shadow: rgba(0, 0, 0, 0.18);
+  --sans: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --mono: "Courier New", Courier, monospace;
+}
+
+html, body { overflow-x: clip; }
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+a { color: var(--link); }
+a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+.banner {
+  background: var(--banner);
+  color: var(--banner-ink);
+  font-family: var(--sans);
+  font-size: 1rem;
+  padding: 0.75rem 1.25rem;
+}
+.banner p { margin: 0 auto; max-width: 60rem; }
+.banner a { color: var(--banner-ink); }
+.banner a:focus-visible { outline-color: var(--banner-ink); }
+
+.sheet {
+  background: var(--sheet);
+  max-width: 52rem;
+  margin: 2rem auto 3rem;
+  padding: 2.5rem 3rem 3rem;
+  box-shadow: 0 1px 4px var(--shadow);
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+/* The creative brief: a ruled form, labels at the left */
+.brief h1 {
+  font-family: var(--sans);
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 1.25rem;
+}
+.brief .proposition { display: contents; }
+.brief dl {
+  display: grid;
+  grid-template-columns: minmax(0, 11rem) minmax(0, 1fr);
+  margin: 0;
+  border-top: 2px solid var(--ink);
+}
+.brief dt, .brief dd {
+  margin: 0;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--rule-light);
+}
+.brief dt { font-weight: 700; padding-right: 1rem; }
+.brief .proposition dd { font-size: 1.5rem; font-weight: 700; }
+
+/* The news story page: one column, serif, a numbers box beside the text */
+.news { font-family: var(--serif); }
+.news h1 {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 4.5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 0.75rem;
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+.news .dek { font-size: 1.3rem; color: var(--ink-soft); margin: 0 0 1rem; }
+.news .byline {
+  font-family: var(--sans);
+  font-size: 1rem;
+  color: var(--ink-soft);
+  border-top: 1px solid var(--rule-light);
+  border-bottom: 1px solid var(--rule-light);
+  padding: 0.5rem 0;
+  margin: 0 0 1.5rem;
+}
+.news figure { margin: 0 0 1.5rem; }
+.news figcaption {
+  font-family: var(--sans);
+  font-size: 1rem;
+  color: var(--ink-soft);
+  margin-top: 0.5rem;
+}
+.news .body p { font-size: 1.2rem; line-height: 1.6; margin: 0 0 1.1rem; max-width: 38rem; }
+.news .numbers {
+  font-family: var(--sans);
+  background: var(--box);
+  border-top: 3px solid var(--ink);
+  padding: 1rem 1.25rem;
+  margin: 0 0 1.5rem;
+}
+.news .numbers h2 { font-size: 1.2rem; margin: 0 0 0.5rem; }
+.news .numbers ul { margin: 0; padding-left: 1.1rem; }
+.news .numbers li { margin-bottom: 0.4rem; }
+.news .numbers .source { font-size: 1rem; color: var(--ink-soft); margin: 0.75rem 0 0; }
+@media (min-width: 900px) {
+  .news .story-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 15rem);
+    gap: 2rem;
+    align-items: start;
+  }
+}
+
+/* The treatment: a typed manuscript page */
+.treatment { font-family: var(--mono); font-size: 1.05rem; line-height: 1.6; }
+.treatment .title-block { text-align: center; margin: 1rem 0 2.5rem; }
+.treatment h1 {
+  font-family: var(--mono);
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+.treatment .title-block p { margin: 0.25rem 0; }
+.treatment h2 {
+  font-family: var(--mono);
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-decoration: underline;
+  margin: 2rem 0 0.75rem;
+}
+.treatment p { margin: 0 0 1rem; max-width: 40rem; }
+.treatment figure { margin: 1.5rem 0; }
+.treatment figcaption { font-size: 0.95rem; color: var(--ink-soft); margin-top: 0.4rem; }
+
+@media (max-width: 640px) {
+  .sheet { margin: 0; padding: 1.5rem 1.1rem 2rem; box-shadow: none; }
+  .brief dl { grid-template-columns: minmax(0, 1fr); }
+  .brief dt { border-bottom: 0; padding-bottom: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto; }
+}
