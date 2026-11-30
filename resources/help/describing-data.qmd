@@ -100,9 +100,24 @@ groups are `commentary` `17` and `reaction` `13`; yours may differ by a few.
 
 R Companion menu: **R2 Data**, then **Load your saved analysis (RDS)**.
 
-If R says `cannot open the connection`, this worksheet is not in the same folder as the `data`
-folder from Data Wrangling. Move the worksheet into the top folder of your workspace: see
-[Find your way around VS Code](#around).
+When the chunk runs, R may print a block headed `Conflicts`, with two lines marked by a red X.
+That block is normal. It prints even when everything works, and there is nothing to fix in it.
+
+If R says `cannot open the connection`, R did not find a file named exactly
+`twitch_analysis.RDS` in the folder named `data`. Check two things in the
+[Explorer](#around), in this order:
+
+1. **Where the worksheet is.** The worksheet must sit in the top folder of your workspace, at
+   the same level as the folder named `data`, not inside another folder. If it sits inside
+   another folder, move it into the top folder: see [Find your way around VS Code](#around).
+2. **The data file's whole name.** Click the small arrow beside the folder named `data` to see
+   its files. Right-click the file whose name starts with `twitch_analysis` (on a trackpad,
+   click with two fingers) and choose **Rename**. Read the whole name. R does not find the
+   file under any other name, such as `twitch_analysis (1).RDS`, the name a second download
+   gets. Delete the whole name, type `twitch_analysis.RDS`, and press **Enter**.
+
+Then click **Run Cell** on the gray box under **Setup** again. It worked when a table prints in
+the [Terminal panel](#around) and its last row reads `NA` and `35237`.
 
 If R says `` Column `reaction_only` is not found ``, the table you saved in Data Wrangling does
 not hold your hand codes. Open your Data Wrangling worksheet, `11-wrangling-data.qmd`, from the
