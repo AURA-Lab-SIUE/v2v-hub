@@ -299,7 +299,9 @@ ggsave("figures/length-by-reaction.png", fig_length_reaction, width = 6, height 
 ### Task 4.3: A figure of your own choice
 
 Choose the variable and the chart, and let the R Companion write it. Then fill in its title, axis
-labels, and caption, and keep the `fig_own <-` and `ggsave()` lines so the figure is saved.
+labels, and caption, and keep the `fig_own <-` and `ggsave()` lines so the figure is saved. If
+the code the menu writes begins with its own `analysis %>%` line, delete that line: the
+`fig_own <- analysis %>%` line already names the table.
 [Help with Task 4.3](https://aura-lab.siue.edu/v2v-hub/resources/help/describing-data.html#task-4-3)
 
 ```{r}
