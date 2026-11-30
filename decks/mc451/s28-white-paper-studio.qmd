@@ -14,16 +14,15 @@ format:
 ## Today's Agenda
 
 - The paper, part by part
-- Peer review, three rounds
-- Your revision list
 - The reflection
 - Deploying your site
+- Trading your writing with a classmate
 
 ## Today Is a Working Session
 
-- There is no lecture: three rounds of review, then your revision list
-    - You read two papers, and two people read yours
+- First half: turning what you have written into the course materials
 - Then you draft the reflection in class, while the study is fresh
+- Second half: trade what you have written with a classmate, and talk it through
 - Help with rendering and deployment is in the room the whole session
 
 Leave today knowing exactly what is left to do.
@@ -124,60 +123,13 @@ Read the [White Paper rubric](https://aura-lab.siue.edu/v2v-hub/mc451-assignment
 - The result: gaming messages average 28.5 characters, non-gaming 33.7; *p* below .001, Cohen's *d* = -0.13
 - How would you state this finding in one sentence, without the words "significant" or "*p*-value"?
 
-## Round One, the Introduction
-
-Read your partner's Introduction only. Answer each question in writing:
-
-- After the first paragraph, do you know what the question is?
-- Is the theory doing work in the argument, or is it decoration?
-- Does the Introduction promise only what the study can deliver?
-- Name one sentence that could be cut with no loss
-
-## Round Two, the Methods
-
-Read the Methods only. Answer each question in writing:
-
-- Could you repeat this study? Name the first place you would stall
-- Is the sample described: how many cases, drawn how, from what population?
-- Is each coding rule clear enough that you would code the same way?
-- Are the choices disclosed: bins, caps, filters, and dropped cases?
-
-## Round Three, the Results and Discussion
-
-Read the Results and Discussion. Answer each question in writing:
-
-- Does every figure have a label, units, and a sentence saying what it shows?
-- Is the test reported in full, with the effect size, as in [the model for that test](https://aura-lab.siue.edu/v2v/chapters/chapter13.html)?
-- Does the Discussion claim more than the Results support?
-- Are the stated limits real limits, or apologies?
-
-## What a Useful Review Sounds Like
-
-- **Not useful:** "This is good, maybe add more detail"
-- **Useful:** "I could not tell whether your cases were drawn at random. Say which, in paragraph two"
-- Point at a location, name the problem, and suggest one fix
-- You are not grading. You are the first reader who is not the author
-
-## Common Problems Reviewers Find
+## Common Problems in a Draft
 
 - The Introduction and the Results answer different questions
 - The effect size is missing, so "significant" claims more than it should
 - Default axis labels, still reading `message_length`
 - A cap or filter that is in the code and never mentioned in the prose
 - The Discussion says "proves." Nothing in a study like this proves anything
-
-## Back at Your Own Paper
-
-Turn the two reviews you received into one list with three parts:
-
-- **Must fix:** anything that makes the paper wrong or unreadable
-- **Should fix:** clarity, labels, and tighter prose
-- **Disagree, and here is why:** you are the author, and you may decline a suggestion with a reason
-
-## Save the Revision List
-
-- Save it in your White Paper folder: **File**, then **New Text File**, type the list, then **File**, **Save As**, and name it revision-list.txt
-- It is your plan for finals week
 
 ## The Reflection Paragraph
 
@@ -217,15 +169,19 @@ v2v::deploy_portfolio(project)
 - **Quality assurance:** checking that labels are applied the same way, as your pilot did
 - [Job-Ad Names for What You Did](https://aura-lab.siue.edu/v2v-hub/resources/job-ad-names.html): the full list, with the class where you did each
 
+## Trade What You Have Written
+
+- Trade what you have written so far with a classmate, in pairs or trios
+- Talk through each other's work
+- An informal conversation, not a formal review
+
 ## Checkpoint
 
 Before you leave today you should have:
 
-- Two written reviews, handed to their authors
-- Two reviews of your own paper, in hand
-- A three-part revision list saved in your project
 - A first draft of your reflection paragraph
 - A successful deploy, or a specific error message and a plan to fix it
+- Your writing traded with a classmate, and talked through
 
 ## Before Finals Week
 
@@ -236,8 +192,7 @@ Before you leave today you should have:
 ## Before Finals Week (cont.)
 
 - Step by step: [Render a Quarto Document](https://aura-lab.siue.edu/v2v-hub/guides/mc451/11-render-a-quarto-document.html), [Commit and Push with Git](https://aura-lab.siue.edu/v2v-hub/guides/mc451/12-commit-and-push-with-git.html), and [Publish Your Site](https://aura-lab.siue.edu/v2v-hub/guides/mc451/13-publish-your-site.html)
-- Next week, December 8 to 12, is a work session: open lab, with help in the room
-- Work the must-fix list first. The rest is optional
+- Next week, December 8 to 12, is a work session: open lab. The classroom is open to you; I am not in the room, but I am available on Teams
 - Deploy early, not the night before
 - You began the term with a curiosity and no tools. You finish with a published,
   reproducible study at a public address
