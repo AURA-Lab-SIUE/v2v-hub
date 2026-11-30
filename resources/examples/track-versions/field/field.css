@@ -85,7 +85,6 @@ img { max-width: 100%; height: auto; display: block; }
   font-weight: 700;
   margin: 0 0 1.25rem;
 }
-.brief .proposition { display: contents; }
 .brief dl {
   display: grid;
   grid-template-columns: minmax(0, 11rem) minmax(0, 1fr);
@@ -98,7 +97,7 @@ img { max-width: 100%; height: auto; display: block; }
   border-bottom: 1px solid var(--rule-light);
 }
 .brief dt { font-weight: 700; padding-right: 1rem; }
-.brief .proposition dd { font-size: 1.5rem; font-weight: 700; }
+.brief dd.proposition { font-size: 1.5rem; font-weight: 700; }
 
 /* The news story page: one column, serif, a numbers box beside the text */
 .news { font-family: var(--serif); }
@@ -110,16 +109,6 @@ img { max-width: 100%; height: auto; display: block; }
   margin: 0 0 0.75rem;
   overflow-wrap: break-word;
   min-width: 0;
-}
-.news .dek { font-size: 1.3rem; color: var(--ink-soft); margin: 0 0 1rem; }
-.news .byline {
-  font-family: var(--sans);
-  font-size: 1rem;
-  color: var(--ink-soft);
-  border-top: 1px solid var(--rule-light);
-  border-bottom: 1px solid var(--rule-light);
-  padding: 0.5rem 0;
-  margin: 0 0 1.5rem;
 }
 .news figure { margin: 0 0 1.5rem; }
 .news figcaption {
@@ -151,19 +140,20 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* The treatment: a typed manuscript page */
 .treatment { font-family: var(--mono); font-size: 1.05rem; line-height: 1.6; }
-.treatment .title-block { text-align: center; margin: 1rem 0 2.5rem; }
 .treatment h1 {
   font-family: var(--mono);
+  text-align: center;
+  text-transform: uppercase;
   font-size: 1.6rem;
   font-weight: 700;
-  margin: 0 0 0.5rem;
+  margin: 1rem 0 2rem;
 }
-.treatment .title-block p { margin: 0.25rem 0; }
 .treatment h2 {
   font-family: var(--mono);
   font-size: 1.05rem;
   font-weight: 700;
   text-decoration: underline;
+  text-transform: uppercase;
   margin: 2rem 0 0.75rem;
 }
 .treatment p { margin: 0 0 1rem; max-width: 40rem; }
