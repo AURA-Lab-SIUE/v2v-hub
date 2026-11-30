@@ -221,8 +221,16 @@ since 361 messages run past 200 characters), or a line chart of messages per hou
    `could not find function "analysis"` and then `object 'fig_own' not found`.
 5. Keep the `fig_own <-` and `ggsave()` lines so the figure is saved.
 
-**Line chart over time** draws from `streams`, so add `streams <- twitch_streams()` to the setup
-chunk first.
+**Line chart over time** and **Bar chart** begin differently, so step 4 does not fit them. In the
+code the menu wrote, find the line that holds only a name and `%>%`: `viewers_over_time %>%` for
+the line chart, `streams %>%` for the bar chart. Click at the start of that line and type
+`fig_own <- `, so that it begins `fig_own <- viewers_over_time %>%` or `fig_own <- streams %>%`.
+Then delete the worksheet's own line `fig_own <- analysis %>%`, the first line of code in the
+chunk. It worked when you click **Run Cell** and R prints no message that begins with `Error`.
+
+**Bar chart** draws from `streams`. Before you run the Task 4.3 chunk, add
+`streams <- twitch_streams()` on a new line at the end of the gray box under **Setup**, and
+click **Run Cell** on that box again.
 
 ### Task 5.1: The counts the chi-square will expect (MC 501) {#task-5-1}
 
