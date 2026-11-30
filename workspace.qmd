@@ -36,9 +36,10 @@ v2v-workspace/
 │   ├── 01_Prospectus/       # Research design (Chapter 6)
 │   ├── 02_Codebook/         # Data dictionary (Chapter 8)
 │   ├── 03_Data/             # Notes on your data: sources, sampling, terms
-│   └── 04_Drafts/           # White Paper drafts (Chapters 13 to 14)
+│   └── 04_Drafts/           # Drafts and notes (Chapters 13 to 14)
 ├── 04_Resources/            # PDFs, images, and attachments
 ├── data/                    # Your data files (if your copy has none, make it: see below)
+├── white-paper/             # Your White Paper, from the White Paper template (Chapter 14)
 ├── _templates/              # Reusable templates for journals and codebooks
 └── .vscode/                 # Recommended extensions and shared settings
 ```
