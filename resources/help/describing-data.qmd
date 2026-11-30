@@ -215,9 +215,10 @@ since 361 messages run past 200 characters), or a line chart of messages per hou
 2. Follow [Let the R Companion write a step](#companion). The group is **R3 Describe**. Select
    **Histogram** or **Line chart over time**.
 3. The menu writes the complete chart. Fill in its title, axis labels, and caption.
-4. The histogram the menu writes begins with a line that holds only `analysis %>%`. Delete that one line:
-   the line `fig_own <- analysis %>%` above it already names the table. If both lines stay, R
-   says `could not find function "analysis"` and then `object 'fig_own' not found`.
+4. A **Histogram**, a **Histogram comparing two groups**, and a **Boxplot** from the menu each
+   begin with a line that holds only `analysis %>%`. Delete that one line: the line
+   `fig_own <- analysis %>%` above it already names the table. If both lines stay, R says
+   `could not find function "analysis"` and then `object 'fig_own' not found`.
 5. Keep the `fig_own <-` and `ggsave()` lines so the figure is saved.
 
 **Line chart over time** draws from `streams`, so add `streams <- twitch_streams()` to the setup
