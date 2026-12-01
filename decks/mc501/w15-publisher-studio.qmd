@@ -19,12 +19,6 @@ format:
 - Two studio blocks
 - Publishing the site and the poster
 
-## Tonight's Starter File
-
-- Click the [Chapter 14 starter file](https://aura-lab.siue.edu/v2v-hub/starters/14-publishing-your-paper.qmd) link: your browser saves `14-publishing-your-paper.qmd` in your Downloads folder
-- Move it into your workspace's top folder, next to README.md: [Put a Worksheet in Your Workspace](https://aura-lab.siue.edu/v2v-hub/guides/mc501/14-put-a-worksheet-in-your-workspace.html)
-- It lists tonight's steps and what each one prints
-
 ## Your White Paper Template
 
 - One folder, `white-paper`, with one file for each part of the paper
@@ -36,12 +30,12 @@ format:
 **Template:** a set of files already laid out, which you fill with your own work. Example: `02-methods.qmd` already has a heading for each of the three transparency markers.
 :::
 
-## Get the Template
+## Get Tonight's Two Files
 
-- Click the [MC 501 White Paper template](https://aura-lab.siue.edu/v2v-hub/starters/white-paper-mc501.zip): your browser saves `white-paper-mc501.zip` in your Downloads folder
-- Right-click it, then **Extract All**, then **Extract** (on a Mac, double-click it)
-- Move the `white-paper` folder into your workspace's top folder, next to README.md
-- Step 2 of the Chapter 14 starter file walks each click
+- Click the [Chapter 14 starter file](https://aura-lab.siue.edu/v2v-hub/starters/14-publishing-your-paper.qmd): tonight's steps, and what each one prints
+- Click the [MC 501 White Paper template](https://aura-lab.siue.edu/v2v-hub/starters/white-paper-mc501.zip), then right-click it, **Extract All**, **Extract** (on a Mac, double-click it)
+- Both land in your Downloads folder
+- Move both, `14-publishing-your-paper.qmd` and the `white-paper` folder, into your workspace's top folder, next to README.md, in one move: [Put a Worksheet in Your Workspace](https://aura-lab.siue.edu/v2v-hub/guides/mc501/14-put-a-worksheet-in-your-workspace.html)
 
 ## Your Code Runs Unchanged
 
@@ -62,13 +56,13 @@ analysis <- read_rds("data/twitch_analysis.RDS")
 - What you build tonight is what you submit
 - Leave with a rendered site, a poster layout, and a draft reflection
 
-## Done, and Not Finished
+## What a Finished Study Holds
 
-- The study has every hard part behind it
-    - A question, a theory, and a reliability-tested codebook
-    - A defensible sample, a clean dataset, three figures, and a test from Week 13
+- A question, a theory, and a reliability-tested codebook
+- A defensible sample, a clean dataset, figures, and a test like the one in Week 13
+- Your coding may be finished, or still under way; the template has a place for each part either way
 
-A study scattered across a dozen files is raw material. Tonight gives it a form.
+A study scattered across a dozen files is raw material. The template gives it a form.
 
 ## A Report That Rebuilds Itself
 
@@ -296,7 +290,7 @@ book:
 
 - Get `index.qmd` rendering, even if it is mostly headings
 - Add the line that reads your data to the setup chunk of `03-results.qmd`: [Chapter 14 starter](https://aura-lab.siue.edu/v2v-hub/starters/14-publishing-your-paper.qmd), Steps 4 to 6
-- Move your Results section into `03-results.qmd` first, since you already have it
+- If you have drafted any results, move them into `03-results.qmd` first
 
 ## Studio Block One (cont.)
 
@@ -420,7 +414,7 @@ A reflection is evidence of judgment, not an apology.
 
 ## Checkpoint Before You Leave
 
-You should have:
+Aim for:
 
 - A portfolio site that renders locally with no errors
 - A Results section with zero hand-typed numbers
@@ -433,10 +427,10 @@ You should have:
 - A question became a design, and the design became data
 - The data became figures and a test
 - All of it became a site another person can check and extend
-- The shared example happened to be Twitch chat. Nothing in the method depended on that, and your own study proves it
+- The shared example happened to be Twitch chat. Nothing in the method depends on that, and your own study will show it
 
-The distance from vibes to variables is the whole of research methods, and you have now
-walked it once.
+The distance from vibes to variables is the whole of research methods, and by the end of
+the term you will have walked it once.
 
 ## Before Finals Week
 
