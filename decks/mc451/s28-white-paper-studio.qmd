@@ -17,26 +17,25 @@ format:
 - The same study, in the field
 - The reflection
 - Deploying your site
-- Trading your writing with a classmate
+- Work time, and trading writing with a classmate if you want to
 
 ## Today Is a Working Session
 
-- First half: turning what you have written into the course materials
+- First half: the paper, part by part, and what each part will need
     - Then the same study as a brief, a news story, and a treatment
-- Then you draft the reflection in class, while the study is fresh
-- Second half: trade what you have written with a classmate, and talk it through
+- Then you start the reflection in class
+- Second half: work time on your own paper
 - Help with rendering and deployment is in the room the whole session
 
 Leave today knowing exactly what is left to do.
 
-## What You Should Have in Hand
+## Bring What You Have
 
-- A rendered draft, even if some sections are thin
-- Your three figures, produced by code inside the document
-- Your test output: the means, the statistic, *p*, and the effect size
-- A project that builds without error
+- Whatever part of the paper you have so far, even if some sections are still empty
+- Your figures and test output, if you have made them yet
+- Any render error that is stopping you
 
-If your render is broken, say so now.
+The rest of the term is for building what is not there yet.
 
 ## Where the PDF Is
 
@@ -147,19 +146,43 @@ Read the [White Paper rubric](https://aura-lab.siue.edu/v2v-hub/mc451-assignment
 
 [[aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/brief.html](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/brief.html)]{.eyebrow}
 
-![](images/field-brief.png){fig-alt="The top of a one-page creative brief headed Creative Brief, with labels down the left and answers on the right. Project: launch campaign for the game's next free update. Objective: keep the share of Steam reviews that recommend the game at or above the best recent launch, 96 percent for Frontiers, through the first week. Audience: players returning for the update, and new players who arrive with it. Insight: players who did not recommend the game had played far less when they reviewed." width="75%"}
+![](images/field-brief-1.png){.r-stretch fig-alt="The first half of a one-page creative brief titled Creative Brief, set as labels on the left and answers on the right. Project: launch campaign for the game's next free update. Objective: keep the share of Steam reviews that recommend the game at or above the best recent launch, 96 percent for Frontiers, through the first week. Audience: players returning for the update, and new players who arrive with it. Insight: players who did not recommend the game had played far less when they reviewed, half under 13.6 hours against 37.9 hours for those who recommended it; the unhappy review comes early, before the game has had time to win the player over."}
+
+## A Creative Brief (cont.)
+
+![](images/field-brief-2.png){.r-stretch fig-alt="The second half of the creative brief. Proposition, in large bold type: Your first ten hours, made easy. Support: a new-player guide and a returning-player what-changed video, both ready on release day. Channels and timing: most posts and reviews arrive on release day and the day after; spend the effort there. Mandatories: platform names and store links; no claims the update cannot support. KPIs: share of reviews that recommend the game in days 0 to 7; review volume in days 0 to 2."}
 
 ## A News Story Page
 
 [[aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/news-story.html](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/news-story.html)]{.eyebrow}
 
-![](images/field-news-story.png){fig-alt="The top of a news story page. The headline reads: Players warmed most to No Man's Sky's Frontiers update, review sample shows. Below it, a bar chart begins, showing 86 percent for NEXT, 78 percent for Beyond, and 96 percent for Frontiers." width="75%"}
+![](images/field-news-story-1.png){.r-stretch fig-alt="The top of a news story page. Headline: Players warmed most to No Man's Sky's Frontiers update, review sample shows. Below it, a bar chart of reviews that recommend the game: 86 percent for NEXT in 2018, 78 percent for Beyond in 2019, and 96 percent for Frontiers in 2021, with a note of 250 English Steam reviews per update drawn at random from release day plus or minus 7 days."}
+
+## A News Story Page (cont.)
+
+![](images/field-news-story-2.png){.r-stretch fig-alt="The chart caption and the first three paragraphs of the story. The lede: nearly every player who reviewed No Man's Sky in the days around its 2021 Frontiers update recommended the game, a warmer reception than either of two earlier updates, according to an analysis of 750 Steam reviews. Then: the game launched in 2016 to angry reviews and was rebuilt over years of free updates. Then the numbers: 96 percent recommended Frontiers, NEXT drew 86 percent, and Beyond 78 percent; the gap is larger than chance would produce, though modest in size."}
+
+## A News Story Page (cont.)
+
+![](images/field-news-story-3.png){.r-stretch fig-alt="The end of the story. Players who did not recommend the game tended to have played less: half had logged under 14 hours, against about 38 hours for those who recommended it, and their reviews ran longer, about 93 words against 58. A limits paragraph: the sample covers only players who chose to write in English, and the analysis shows how players responded, not why. Then a By the numbers box: 750 Steam reviews and 750 posts on X; 96 percent of Frontiers reviews recommended the game, Beyond 78 percent; 126 reviews came the day after release, the busiest day; 13.6 hours, the middle playtime of reviewers who did not recommend the game; 0 reviews drew a reply from the developer; and a source line."}
 
 ## A Documentary Treatment
 
 [[aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/treatment.html](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/treatment.html)]{.eyebrow}
 
-![](images/field-treatment.png){fig-alt="The first page of a typed documentary treatment. The title SECOND LAUNCH is centered. Below it, the format reads: a 12-minute documentary for a gaming channel on YouTube, plus three 60-second cuts. Then come the logline, a game that failed at launch tries to win its players back one free update at a time, and the players keep score, and the start of the treatment." width="75%"}
+![](images/field-treatment-1.png){.r-stretch fig-alt="The first page of a typed documentary treatment titled SECOND LAUNCH. Format: a 12-minute documentary for a gaming channel on YouTube, plus three 60-second cuts. Logline: a game that failed at launch tries to win its players back one free update at a time, and the players keep score. Treatment, first paragraph: we open on release day for the 2018 NEXT update, a counter of player reviews climbing on screen; each act begins a week before release and ends a week after, when the reviews are in."}
+
+## A Documentary Treatment (cont.)
+
+![](images/field-treatment-2.png){.r-stretch fig-alt="The treatment continues. Act one is NEXT, 86 percent of reviewers recommend the game. Act two is Beyond, the stumble, where the share falls to 78 percent and the film stays with the players who were not convinced, who had played far less. Act three is Frontiers, the warmest week, at 96 percent. The data give the film its shape: in every act, reviews peak within two days of release, the beat each act repeats."}
+
+## A Documentary Treatment (cont.)
+
+![](images/field-treatment-3.png){.r-stretch fig-alt="A line chart in the treatment of items per day from seven days before release to seven days after, three updates combined. Posts on X jump to about 114 on release day; Steam reviews peak at about 126 the day after; both settle between about 55 and 75 a day. Caption: the beat each act repeats."}
+
+## A Documentary Treatment (cont.)
+
+![](images/field-treatment-4.png){.r-stretch fig-alt="The last two sections of the treatment. Look and sound: animated charts built from the study, gameplay footage and official trailers cleared with the publisher, interviews with players and with people who make live games; no review is read aloud word for word. What we have, what we need: the analysis, its two charts, and the dates of every trailer and announcement; footage clearance from the publisher and two to four player interviews."}
 
 ## Same Numbers, New Order
 
@@ -206,19 +229,18 @@ v2v::deploy_portfolio(project)
 - **Quality assurance:** checking that labels are applied the same way, as your pilot did
 - [Job-Ad Names for What You Did](https://aura-lab.siue.edu/v2v-hub/resources/job-ad-names.html): the full list, with the class where you did each
 
-## Trade What You Have Written
+## Trading Writing, If You Want To
 
-- Trade what you have written so far with a classmate, in pairs or trios
+- Students run this: pair up or form a trio with a classmate, if you choose
 - Talk through each other's work
-- An informal conversation, not a formal review
+- Not required, and not graded
 
 ## Checkpoint
 
-Before you leave today you should have:
+Before you leave today, aim for:
 
 - A first draft of your reflection paragraph
 - A successful deploy, or a specific error message and a plan to fix it
-- Your writing traded with a classmate, and talked through
 
 ## Before Finals Week
 
@@ -231,7 +253,7 @@ Before you leave today you should have:
 - Step by step: [Render a Quarto Document](https://aura-lab.siue.edu/v2v-hub/guides/mc451/11-render-a-quarto-document.html), [Commit and Push with Git](https://aura-lab.siue.edu/v2v-hub/guides/mc451/12-commit-and-push-with-git.html), and [Publish Your Site](https://aura-lab.siue.edu/v2v-hub/guides/mc451/13-publish-your-site.html)
 - Next week, December 8 to 12, is a work session: open lab. The classroom is open to you; I am not in the room, but I am available on Teams
 - Deploy early, not the night before
-- You began the term with a curiosity and no tools. You finish with a published,
+- You began the term with a curiosity and no tools. You will finish with a published,
   reproducible study at a public address
 
 ## Questions, Comments, or Concerns? {.titlecard}
