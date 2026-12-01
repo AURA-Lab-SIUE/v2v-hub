@@ -119,10 +119,13 @@ Read the [White Paper rubric](https://aura-lab.siue.edu/v2v-hub/mc451-assignment
 - Is the paper honest about its limits?
 - Does the site deploy?
 
-## Exercise: The Claim in Plain Words {.discuss}
+## Example: The Claim in Plain Words
 
 - The result: gaming messages average 28.5 characters, non-gaming 33.7; *p* below .001, Cohen's *d* = -0.13
-- How would you state this finding in one sentence, without the words "significant" or "*p*-value"?
+- The *p*-value says the gap is larger than chance would produce
+- The raw gap: about five characters (33.7 minus 28.5)
+- The *d* of -0.13 says that gap is very small next to how much message lengths vary
+- In one plain sentence: gaming messages ran about five characters shorter, a real gap but a very small one
 
 ## Common Problems in a Draft
 
