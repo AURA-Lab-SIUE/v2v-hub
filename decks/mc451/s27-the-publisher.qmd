@@ -19,12 +19,6 @@ format:
 - One study, four outputs
 - Publishing the site
 
-## Today's Starter File
-
-- Click the [Chapter 14 starter file](https://aura-lab.siue.edu/v2v-hub/starters/14-publishing-your-paper.qmd) link: your browser saves 14-publishing-your-paper.qmd in your Downloads folder
-- Move it into your workspace's top folder, next to README.md: [Put a Worksheet in Your Workspace](https://aura-lab.siue.edu/v2v-hub/guides/mc451/14-put-a-worksheet-in-your-workspace.html)
-- It lists today's steps and what each one prints
-
 ## Your White Paper Template
 
 - One folder, `white-paper`, with one file for each part of the paper
@@ -35,12 +29,12 @@ format:
 **Template:** a set of files already laid out, which you fill with your own work. Example: `02-methods.qmd` already has a heading for each piece the Methods row grades.
 :::
 
-## Get the Template
+## Get Today's Two Files
 
-- Click the [MC 451 White Paper template](https://aura-lab.siue.edu/v2v-hub/starters/white-paper-mc451.zip): your browser saves `white-paper-mc451.zip` in your Downloads folder
-- Right-click it, then **Extract All**, then **Extract** (on a Mac, double-click it)
-- Move the `white-paper` folder into your workspace's top folder, next to README.md
-- Step 2 of the Chapter 14 starter file walks each click
+- Click the [Chapter 14 starter file](https://aura-lab.siue.edu/v2v-hub/starters/14-publishing-your-paper.qmd): today's steps, and what each one prints
+- Click the [MC 451 White Paper template](https://aura-lab.siue.edu/v2v-hub/starters/white-paper-mc451.zip), then right-click it, **Extract All**, **Extract** (on a Mac, double-click it)
+- Both land in your Downloads folder
+- Move both, `14-publishing-your-paper.qmd` and the `white-paper` folder, into your workspace's top folder, next to README.md, in one move: [Put a Worksheet in Your Workspace](https://aura-lab.siue.edu/v2v-hub/guides/mc451/14-put-a-worksheet-in-your-workspace.html)
 
 ## Your Code Runs Unchanged
 
@@ -53,14 +47,14 @@ analysis <- read_rds("data/twitch_analysis.RDS")
 
 - That line goes once, into the `setup` chunk at the top of `03-results.qmd`
 
-## Where the Study Stands
+## What a Finished Study Holds
 
-- You have a question, a theory, and a tested codebook
-- You have a defensible sample and a clean dataset
-- You have three figures, and a test you ran in the Inference Lab
-- The hardest parts are behind you, and the study is still not done
+- A question, a theory, and a tested codebook
+- A defensible sample and a clean dataset
+- Figures, and a test like the one in the Inference Lab
+- Your coding may be finished, or still under way; the template has a place for each part either way
 
-Scattered across a dozen files, the study is raw material, not a report.
+Scattered across a dozen files, a study is raw material, not a report.
 
 ## The Fragile Way to Write It Up
 
@@ -117,11 +111,12 @@ analysis %>%
 The histogram is a chunk that redraws itself on every render. `echo: false` hides the code
 and shows only the plot.
 
-## Exercise: The Typed Number {.discuss}
+## Example: The Typed Number
 
 - A draft sentence, typed by hand: "Non-gaming messages averaged 33.7 characters; gaming messages averaged 28.5"
 - Next week the data gain 200 more coded messages
-- Which numbers in that sentence are now wrong, with nothing in the report to warn you?
+- Both averages may now be wrong, and nothing in the report warns you
+- Written inline, like the `nrow(analysis)` sentence two slides back, both numbers update on the next render
 
 ## Why a Reproducible Report Matters
 
@@ -326,7 +321,7 @@ The last step of a long study should be the calm one.
 
 ## Before Next Time
 
-- Thursday is a studio: turning your writing into the course materials, the reflection, and trading your writing with a classmate
+- Thursday is a studio for your White Paper
 - Bring a rendered draft, not notes toward one
     - It does not have to be finished. It has to render
 - Bring your public URL, or the error message that is stopping you
