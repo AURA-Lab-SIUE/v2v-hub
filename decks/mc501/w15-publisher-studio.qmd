@@ -13,11 +13,27 @@ format:
 
 ## Today's Agenda
 
-- Your White Paper template
-- A report that rebuilds itself
-- The paper, part by part
-- Two studio blocks
-- Publishing the site and the poster
+- Get things in order before the sections
+- The paper, section by section
+    - Abstract, Introduction, Methods, Results, Discussion, References, Appendix
+- How the poster differs from the paper
+- The same sections in other kinds of writing
+- A peer-review guide for later
+
+## Get Things in Order
+
+- One template, already laid out
+- Two files from the hub, moved into your workspace
+- Your data, loading the way the paper will load it
+- A render that works before you write a word
+
+Each section of the paper is easier once these four are in place.
+
+## What a Finished Study Holds
+
+- A question, a theory, and a reliability-tested codebook
+- A defensible sample, a clean dataset, figures, and a test like the one in Week 13
+- Your coding may be finished, or still under way; the template has a place for each part either way
 
 ## Your White Paper Template
 
@@ -37,229 +53,18 @@ format:
 - Both land in your Downloads folder
 - Move both, `14-publishing-your-paper.qmd` and the `white-paper` folder, into your workspace's top folder, next to README.md, in one move: [Put a Worksheet in Your Workspace](https://aura-lab.siue.edu/v2v-hub/guides/mc501/14-put-a-worksheet-in-your-workspace.html)
 
-## Your Code Runs Unchanged
+## One File per Section
 
-- The template runs its code from your workspace's top folder, where your worksheets run
-- So a line from a worksheet works as it is:
-
-```r
-analysis <- read_rds("data/twitch_analysis.RDS")
-```
-
-- That line goes once, into the `setup` chunk at the top of `03-results.qmd`
-
-## Tonight Is a Studio
-
-- Two working blocks: the White Paper, then the poster
-    - Short input between them; the rest of the evening is your working time
-    - Help is in the room all evening
-- What you build tonight is what you submit
-- Leave with a rendered site, a poster layout, and a draft reflection
-
-## What a Finished Study Holds
-
-- A question, a theory, and a reliability-tested codebook
-- A defensible sample, a clean dataset, figures, and a test like the one in Week 13
-- Your coding may be finished, or still under way; the template has a place for each part either way
-
-A study scattered across a dozen files is raw material. The template gives it a form.
-
-## A Report That Rebuilds Itself
-
-- The ordinary way to write up a study is quietly fragile
-    - Run the analysis, copy the numbers, screenshot the figures, write around them
-    - Change one coding rule and every pasted number is stale
-    - Nothing in the document tells you so
-- The alternative: put the analysis inside the document
-    - A **Quarto document** interleaves prose with live code chunks
-
-## Numbers You Never Type
-
-```markdown
-The analysis dataset held `r nrow(analysis)`
-coded messages, of which `r n_labeled` carried
-a gaming-status label.
-```
-
-- `n_labeled` comes from a chunk above the sentence:
-
-```r
-n_labeled <- analysis %>%
-  filter(!is.na(is_gaming)) %>%
-  nrow()
-```
-
-In the rendered report those backtick expressions become the actual counts, so nothing in
-the sentence can fall out of date.
-
-## Figures You Never Paste
-
-```r
-#| label: fig-msglen
-#| echo: false
-#| fig-cap: "Message length by channel type."
-#| fig-alt: "YOUR TURN: what this chart shows."
-
-analysis %>%
-  filter(!is.na(is_gaming)) %>%
-  ggplot(aes(message_length, fill = is_gaming)) +
-  geom_histogram(binwidth = 5) +
-  v2v::theme_v2v()
-```
-
-Those lines sit inside an `{r}` chunk in the report, so the figure is produced at render
-time rather than pasted in.
-
-## Two Payoffs That Matter
-
-- The report cannot drift from the analysis, because the report is the analysis
-- The report can be checked
-    - Anyone with the source files and the data renders the same results (Peng, 2011)
-
-## One Click Renders It
-
-- The idea predates Quarto and R: Knuth named it literate programming in 1984
-- Here the "one click" is **Quarto: Preview** (**Ctrl+Shift+K**, **Cmd+Shift+K** on a Mac)
-- It **renders**: it runs every chunk and builds the finished page
-
-## IMRaD, and What Each Section Owes the Reader
-
-- **Introduction:** the question and why it matters, built from your Research Proposal
-- **Methods:** what was done, in enough detail for someone else to repeat it
-- **Results:** what was found, without interpretation
-- **Discussion:** what the result means, plus the honest limits
-
-An abstract goes in front, and the references at the back.
-
-## The White Paper, Specifically
-
-- IMRaD structure, one citation style used consistently
-- Effect sizes, confidence intervals, and power statistics, not only p-values
-    - A model write-up for each test: [Chapter 13](https://aura-lab.siue.edu/v2v/chapters/chapter13.html)
-- A pre-registration disclosure in the Methods
-- A Discussion that situates the finding in your theoretical literature
-
-Converting your results into IMRaD costs something. Ask what is lost in the conversion, and what must be added.
-
-## Methods, Three Transparency Markers
-
-1. A **data provenance** statement: where the data came from, the date range, and what was excluded and why
-2. A **reliability** report: the statistic, its value, the procedure, the threshold, and the single-coder limitation named as such
-3. The **pre-registration disclosure**: the dated file in your project repository, cited by path and commit, and every departure from it
-
-Each marker signals that the study meets the standard it claims. Any analysis beyond the
-plan is labeled **exploratory**.
-
-## What Preregistration Is For
-
-> "Preregistration distinguishes analyses and outcomes that result from predictions from
-> those that result from postdictions."
->
-> Nosek et al. (2018, p. 2600)
-
-- Preregistration is not a promise of virtue. It makes one distinction legible: what was planned and what was found afterwards
-- Draft your disclosure sentence tonight
-    - List every departure from your plan, and say how you report each one
-
-## Where the 200 Points Sit
-
-- **Introduction and framing:** 25
-- **Methods:** 55
-- **Results:** 40
-- **Discussion:** 40
-- **Abstract and references:** 15
-- **Reproducibility and publication:** 15
-- **Reflection:** 10
-
-Methods carries the most weight because it carries the three transparency markers.
-
-## One File per Row
-
-| Template file | Rubric row |
+| Template file | Section |
 |:--|:--|
-| `01-introduction.qmd` | Introduction and framing |
+| `index.qmd` | Abstract |
+| `01-introduction.qmd` | Introduction |
 | `02-methods.qmd` | Methods |
 | `03-results.qmd` | Results |
 | `04-discussion.qmd` | Discussion |
-| `index.qmd` and `references.qmd` | Abstract and references |
 | `05-reflection.qmd` | Reflection |
-
-## Introduction and Framing, 25
-
-- The question, why it matters now, and the gap
-- Your theoretical lens, and one rival lens that predicts something else
-- Each research question or hypothesis, traceable to the theory section
-
-## Methods, 55
-
-- Unit of analysis, population, frame, sampling method, and corpus size with its reason
-- How the codebook was built, and the wrangling steps in plain words
-- The three transparency markers, each under its own heading in `02-methods.qmd`
-- Without all three, Methods cannot reach full credit
-
-## Results, 40
-
-- Descriptive statistics for every coded variable
-- One test per research question, each with its effect size, confidence interval, and power
-- One robustness check: the same question tested another reasonable way
-- Two figures and one table, numbered, captioned, given alt text, and named in your text
-
-## Discussion, 40
-
-- The findings read through your lens and the rival lens
-- Significance and size, kept apart
-- The limits, including the single coder
-- What a second coder would have added, and which finding is most at risk
-
-## The Last Three Rows
-
-- **Abstract and references, 15:** 150 to 250 words; fifteen sources, ten of them peer-reviewed studies; one style, used throughout
-- **Reproducibility and publication, 15:** it renders, every number comes from the code, and it is live
-- **Reflection, 10:** what was harder than expected, what the data could not answer, and what you would change
-
-## Two Discussion Moves
-
-- **Show interest** in what another person said
-    - "Your point about sample size changes how I read this result"
-- **Ask them to say more**
-    - "What in the statement makes you think that?"
-
-A comment that only agrees gives the room nothing new to answer.
-
-## Exercise: Not Only a Threshold {.discuss}
-
-[Wasserstein and Lazar (2016)]{.eyebrow}
-
-> "Scientific conclusions and business or policy decisions should not be based only on
-> whether a p-value passes a specific threshold."
->
-> Wasserstein and Lazar (2016, p. 131)
-
-The word doing the work in that sentence is *only*.
-
-- The result: gaming messages average 28.5 characters, non-gaming 33.7; *p* below .001, Cohen's *d* = -0.13
-- For a reader who ignores the *p*-value, which number shows whether the gap matters?
-
-## Your Questions on the Statement
-
-[Wasserstein and Lazar (2016)]{.eyebrow}
-
-- Ask a question you brought about the statement, or one that came up tonight
-- A good question has more than one defensible answer
-    - When is a result too small to be worth reporting?
-- Answer the last speaker before you add a new point
-
-## Rate Your Own Discussion
-
-[Scale adapted from Tara Lineweaver, Butler University]{.eyebrow}
-
-- **4:** the room knows more because of something I said
-- **3:** I asked a question, and other people answered it
-- **2:** I spoke, mostly to agree or to repeat a point
-- **0:** I added nothing tonight
-- Name one classmate whose comment changed your thinking
-
-This rating has no points.
+| `references.qmd` | References |
+| `appendix-codebook.qmd` | Appendix A, your codebook |
 
 ## One Book, Many Chapters
 
@@ -286,17 +91,355 @@ book:
 - The template wrote it for you, with your codebook as the appendix
 - Open `_quarto.yml` in the `white-paper` folder in the **Explorer** panel and change the words after `title:` and `author:`
 
-## Studio Block One: White Paper
+## Your Code Runs Unchanged
 
-- Get `index.qmd` rendering, even if it is mostly headings
-- Add the line that reads your data to the setup chunk of `03-results.qmd`: [Chapter 14 starter](https://aura-lab.siue.edu/v2v-hub/starters/14-publishing-your-paper.qmd), Steps 4 to 6
-- If you have drafted any results, move them into `03-results.qmd` first
+- The template runs its code from your workspace's top folder, where your worksheets run
+- So a line from a worksheet works as it is:
 
-## Studio Block One (cont.)
+```r
+analysis <- read_rds("data/twitch_analysis.RDS")
+```
 
-- Replace every pasted number with an inline `r` expression
-- Replace every pasted figure with a chunk that produces it
-- Then write the Discussion paragraph that reports both the size and the significance of your result
+- That line goes once, into the `setup` chunk at the top of `03-results.qmd`
+
+## Check the Data Loads
+
+[Chapter 14 starter, Steps 4 and 5]{.eyebrow}
+
+```r
+file.exists("data/twitch_analysis.RDS")          # TRUE means the file is there
+
+library(tidyverse)
+
+analysis <- read_rds("data/twitch_analysis.RDS")
+nrow(analysis)                                   # one row per message
+```
+
+- `cannot open the connection` means the file is not in `data`: go back to Step 4
+
+## One Click Renders It
+
+- The idea predates Quarto and R: Knuth named it literate programming in 1984
+- Here the "one click" is **Quarto: Preview** (**Ctrl+Shift+K**, **Cmd+Shift+K** on a Mac)
+- It **renders**: it runs every chunk and builds the finished page
+- Get `index.qmd` rendering first, even if it is mostly headings
+
+## Render the Whole Paper
+
+[Chapter 14 starter, Steps 10 and 11]{.eyebrow}
+
+```r
+quarto::quarto_render(project)
+
+browseURL(file.path(project, "docs", "white-paper.pdf"))
+```
+
+- The first line builds every chapter into the website and the PDF
+- The second opens the PDF, which is what you upload
+
+## Where the 200 Points Sit
+
+- **Introduction and framing:** 25
+- **Methods:** 55
+- **Results:** 40
+- **Discussion:** 40
+- **Abstract and references:** 15
+- **Reproducibility and publication:** 15
+- **Reflection:** 10
+
+Methods carries the most weight because it carries the three transparency markers.
+
+## IMRaD, and What Each Section Owes the Reader
+
+- **Introduction:** the question and why it matters, built from your Research Proposal
+- **Methods:** what was done, in enough detail for someone else to repeat it
+- **Results:** what was found, without interpretation
+- **Discussion:** what the result means, plus the honest limits
+
+An abstract goes in front, and the references and the appendix at the back.
+
+## Abstract: The Work
+
+- In the **Explorer** panel, open `white-paper`, then `index.qmd`
+- Write it last, after the other sections are done
+- One paragraph of 150 to 250 words, under the Abstract heading
+- On its own line below, name your citation and reporting style in one sentence
+- Change `title:` and `author:` in `_quarto.yml`
+
+## Abstract: What the Rubric Asks
+
+[[White Paper and conference poster rubric](https://aura-lab.siue.edu/v2v-hub/resources/rubrics/MC501-rubric-white-paper-and-conference-poster.pdf), Abstract and references, 15]{.eyebrow}
+
+> "An abstract of 150 to 250 words carrying the question, method, finding and implication"
+
+- Under 150 words "usually means the finding or its implication is missing"
+
+## Abstract: Copy-Edit Questions
+
+- Can I point to the question, the method, the finding, and the implication?
+- Does every number match the number in my Results?
+- Would a reader who stops here know what I found?
+- Is it between 150 and 250 words?
+
+## Introduction: The Work
+
+- Open `01-introduction.qmd`: four headings are already there
+    - The Question and the Gap, The Theoretical Lens, A Rival Lens, Research Questions and Hypotheses
+- Paste and revise from your Research Proposal
+- Number each question or hypothesis on its own line: RQ1, H1, H2
+- No code in this file; it is all writing and citations
+
+## Introduction: What the Rubric Asks
+
+[[White Paper and conference poster rubric](https://aura-lab.siue.edu/v2v-hub/resources/rubrics/MC501-rubric-white-paper-and-conference-poster.pdf), Introduction and framing, 25]{.eyebrow}
+
+> "States the question, why it matters now, and the gap, situated in the theoretical literature: your lens, one rival lens, and research questions or hypotheses each traceable to the theory section."
+
+## Introduction: Copy-Edit Questions
+
+- Is the question stated in one sentence a stranger could repeat?
+- Does it say why the question matters now?
+- Does the rival lens predict something different from mine?
+- Can each hypothesis be traced to a sentence in the theory section?
+- Does every claim from the literature carry its citation?
+
+## Methods: The Work
+
+- Open `02-methods.qmd`: seven headings are already there
+- Paste and revise from your Research Proposal, Extended Codebook and Reliability Protocol, and Sampling Plan and Pilot
+- Write it as what you did
+- Reliability comes from your pilot re-code; there is no second re-code
+- The full codebook goes in the appendix, and Methods points to it
+
+## Methods, Three Transparency Markers
+
+1. A **data provenance** statement: where the data came from, the date range, and what was excluded and why
+2. A **reliability** report: the statistic, its value, the procedure, the threshold, and the single-coder limitation named as such
+3. The **pre-registration disclosure**: the dated file in your project repository, cited by path and commit, and every departure from it
+
+Any analysis beyond the plan is labeled **exploratory**.
+
+## What Preregistration Is For
+
+> "Preregistration distinguishes analyses and outcomes that result from predictions from
+> those that result from postdictions."
+>
+> Nosek et al. (2018, p. 2600)
+
+- Preregistration is not a promise of virtue. It makes one distinction legible: what was planned and what was found afterwards
+- List every departure from your plan, and say how you report each one
+
+## Methods: What the Rubric Asks
+
+[[White Paper and conference poster rubric](https://aura-lab.siue.edu/v2v-hub/resources/rubrics/MC501-rubric-white-paper-and-conference-poster.pdf), Methods, 55]{.eyebrow}
+
+> "Repeatable in detail (unit of analysis, population and frame, sampling method, corpus size with its justification) and carries the three transparency markers"
+
+- "Methods cannot reach full credit without all three"
+
+## Methods: Copy-Edit Questions
+
+- Could another researcher repeat my study from this section alone?
+- Is it written as what I did, in the past tense?
+- Does each transparency marker sit under its own heading?
+- Did I name the single-coder limitation as such?
+- Is every departure from my pre-registration listed, with its reason?
+
+## Results: The Work
+
+- Open `03-results.qmd` and add the line that reads your data to the `setup` chunk
+- Copy each chunk from your worksheet, from its first line down to its closing backticks
+- Paste it under the heading where its output belongs
+- Give every figure and table a label, a caption, and alt text
+- Preview the chapter to see the output: [Chapter 14 starter](https://aura-lab.siue.edu/v2v-hub/starters/14-publishing-your-paper.qmd), Steps 6 to 9
+
+## A Report That Rebuilds Itself
+
+- The ordinary way to write up a study is quietly fragile
+    - Run the analysis, copy the numbers, screenshot the figures, write around them
+    - Change one coding rule and every pasted number is stale
+    - Nothing in the document tells you so
+- The alternative: put the analysis inside the document
+    - A **Quarto document** interleaves prose with live code chunks
+
+## Numbers You Never Type
+
+```markdown
+The analysis dataset held `r nrow(analysis)`
+coded messages, of which `r n_labeled` carried
+a gaming-status label.
+```
+
+- `n_labeled` comes from a chunk above the sentence:
+
+```r
+n_labeled <- analysis %>%
+  filter(!is.na(is_gaming)) %>%
+  nrow()
+```
+
+## Figures You Never Paste
+
+```r
+#| label: fig-msglen
+#| echo: false
+#| fig-cap: "Message length by channel type."
+#| fig-alt: "YOUR TURN: what this chart shows."
+
+analysis %>%
+  filter(!is.na(is_gaming)) %>%
+  ggplot(aes(message_length, fill = is_gaming)) +
+  geom_histogram(binwidth = 5) +
+  v2v::theme_v2v()
+```
+
+- In your text, `@fig-msglen` prints the figure's number as a link
+
+## Two Payoffs That Matter
+
+- The report cannot drift from the analysis, because the report is the analysis
+- The report can be checked
+    - Anyone with the source files and the data renders the same results (Peng, 2011)
+
+## Results: What the Rubric Asks
+
+[[White Paper and conference poster rubric](https://aura-lab.siue.edu/v2v-hub/resources/rubrics/MC501-rubric-white-paper-and-conference-poster.pdf), Results, 40]{.eyebrow}
+
+- "Without interpretation"
+- "descriptive statistics for every coded variable"
+- "one inferential test per research question, each with its effect size, confidence interval and power statistics"
+- "one robustness or alternative-specification check"
+- "at least two figures and one table, numbered, captioned, given alt text, and referred to by number"
+
+## Results: Copy-Edit Questions
+
+- Did I report what I found without saying what it means?
+- Does every test carry its effect size, confidence interval, and power?
+- Is any number typed by hand instead of produced by the code?
+- Is every figure and table named in my text by its number?
+- Does each figure's alt text say what the chart shows?
+
+## Discussion: The Work
+
+- Open `04-discussion.qmd`: three headings are already there
+    - The Findings and the Theory, Significance and Size, Limits
+- Now say what the results mean
+- Name which lens, yours or the rival, the findings fit better, and where
+
+## Exercise: Not Only a Threshold {.discuss}
+
+[Wasserstein and Lazar (2016)]{.eyebrow}
+
+> "Scientific conclusions and business or policy decisions should not be based only on
+> whether a p-value passes a specific threshold."
+>
+> Wasserstein and Lazar (2016, p. 131)
+
+- The result: gaming messages average 28.5 characters, non-gaming 33.7; *p* below .001, Cohen's *d* = -0.13
+- For a reader who ignores the *p*-value, which number shows whether the gap matters?
+
+## Two Discussion Moves
+
+- **Show interest** in what another person said
+    - "Your point about sample size changes how I read this result"
+- **Ask them to say more**
+    - "What in the statement makes you think that?"
+
+A comment that only agrees gives the room nothing new to answer.
+
+## Your Questions on the Statement
+
+[Wasserstein and Lazar (2016)]{.eyebrow}
+
+- Ask a question you brought about the statement, or one that came up tonight
+- A good question has more than one defensible answer
+    - When is a result too small to be worth reporting?
+- Answer the last speaker before you add a new point
+
+## Rate Your Own Discussion
+
+[Scale adapted from Tara Lineweaver, Butler University]{.eyebrow}
+
+- **4:** the room knows more because of something I said
+- **3:** I asked a question, and other people answered it
+- **2:** I spoke, mostly to agree or to repeat a point
+- **0:** I added nothing tonight
+- Name one classmate whose comment changed your thinking
+
+This rating has no points.
+
+## Discussion: What the Rubric Asks
+
+[[White Paper and conference poster rubric](https://aura-lab.siue.edu/v2v-hub/resources/rubrics/MC501-rubric-white-paper-and-conference-poster.pdf), Discussion, 40]{.eyebrow}
+
+> "Interprets the findings within the theoretical literature, separates statistical significance from practical size, and states the limits, including the single-coder design and the second-coder counterfactual."
+
+- Restating the results without interpreting them, or inflating a small effect, scores lower
+
+## Discussion: Copy-Edit Questions
+
+- Does each paragraph say what a result means, not only repeat it?
+- Did I call a small effect small, even when *p* is below .05?
+- Did I say what a second coder would have added, and which finding is most at risk?
+- Does any sentence say "proves"?
+
+## References: The Work
+
+- Open `references.qmd`
+- One entry per paragraph, in alphabetical order
+- Every entry in the style you named under the abstract
+- In your text, the claim comes first, then the source in parentheses
+
+## References: What the Rubric Asks
+
+[[White Paper and conference poster rubric](https://aura-lab.siue.edu/v2v-hub/resources/rubrics/MC501-rubric-white-paper-and-conference-poster.pdf), Abstract and references, 15]{.eyebrow}
+
+- "at least fifteen sources, at least ten of them peer-reviewed articles reporting original research"
+- "one citation and reporting style, used consistently throughout (APA 7 is one option)"
+- "claim-first citations, and the list and in-text citations matching both ways"
+
+## References: Copy-Edit Questions
+
+- Is every source I cite in the list, and every entry in the list cited?
+- Do at least ten entries report original research in peer-reviewed journals?
+- Does every entry follow the same style, down to the punctuation?
+- Do the author names and years in the text match the list exactly?
+
+## Appendix: The Work
+
+- Open `appendix-codebook.qmd`
+- Paste your final codebook: every variable, with its definition, its codes, and its coding rules
+- From a Word file: select everything, copy, and paste; the headings and lists come across as text you can tidy
+- `_quarto.yml` already lists it under `appendices`, so it renders as Appendix A
+
+## Appendix: What the Rubric Asks
+
+- The appendix has no rubric row of its own
+- It carries the detail your Methods points to
+    - The template's sentence for Methods: "The full codebook is in Appendix A."
+- Methods must be "Repeatable in detail", and the codebook is the detail
+
+## Appendix: Copy-Edit Questions
+
+- Could a new coder apply each variable from this page alone?
+- Does every variable named in my Methods appear here, with the same name?
+- Is this the final codebook, the one I actually coded with?
+
+## Two Rows Outside the Sections
+
+- **Reflection, 10:** "One specific paragraph naming what proved harder than expected, what the data could not answer, and what a second attempt would change"
+    - It goes in `05-reflection.qmd`
+- **Reproducibility and publication, 15:** "Renders from source with no errors, every number, figure and table comes from the code, and it is live at a public address"
+
+## The Reflection
+
+- One paragraph, and the portfolio is incomplete without it
+    - What turned out harder than expected
+    - What the dataset could not answer, and why
+    - What a second attempt would change
+- Avoid both the bland version ("it went well") and the anxious version ("it all went wrong")
+
+A reflection is evidence of judgment, not an apology.
 
 ## Going Live
 
@@ -332,8 +475,32 @@ Publish to GitHub Pages? [y/N] y
 - **No uncommitted changes:** every change is committed in **Source Control** ([guide 12](https://aura-lab.siue.edu/v2v-hub/guides/mc501/12-commit-and-push-with-git.html)), not only saved with **Ctrl+S** (**Cmd+S** on a Mac)
 - **`_quarto.yml` valid:** the render will not fail partway through
 
-Each check heads off one demoralizing failure, the worst being a collapse the night the
-portfolio is due. The checks exist so the last step of a long study is the calm one.
+The checks exist so the last step of a long study is the calm one.
+
+## Common Failures in the Last Week
+
+- The site renders on your machine and nowhere else, because renv drifted
+- A figure vanishes from the site, because its chunk uses an object that exists only in your console
+- The poster is exported at screen resolution and printed at full size, so it is blurry
+- The QR code points at a private repository
+
+Test the whole chain on a machine you did not build it on.
+
+## The Poster and the Paper
+
+| | White Paper | Poster |
+|:--|:--|:--|
+| Length | 5,000 to 7,000 words | One page, 400 to 800 words |
+| Read | Start to finish | Standing up, from three feet away |
+| Carries | Every section in full | The study at a glance |
+| Graded | The rubric's seven rows | A separate requirement |
+| When | Turned in Friday, December 18 | Presented in person Friday, December 11, 11:00 AM; revised and turned in December 18 |
+
+## What the Poster Carries
+
+[[White Paper and conference poster rubric](https://aura-lab.siue.edu/v2v-hub/resources/rubrics/MC501-rubric-white-paper-and-conference-poster.pdf)]{.eyebrow}
+
+> "The poster carries the study at a glance: the question, the method, one figure that does real work, the finding with its effect size, and the limitation. It is read standing up from three feet away, so it is not the paper shrunk."
 
 ## The Poster
 
@@ -361,13 +528,6 @@ portfolio is due. The checks exist so the last step of a long study is the calm 
 | Result and effect size | The sentence that reports your main test |
 | Discussion and limitation | What it means, and the limit your paper names |
 
-## One Study, Three Forms
-
-- **The site:** your paper at a public address, where anyone can read and check it
-- **The PDF:** the same paper as a document, for a client or a conference submission
-- **The poster:** the study at a glance, for a conference session
-- All three come from the same files, so a fix in one place reaches the site and the PDF on the next render
-
 ## What Earns Space on a Poster
 
 - A poster is a ninety-second pitch, not a paper at a larger font
@@ -377,7 +537,7 @@ portfolio is due. The checks exist so the last step of a long study is the calm 
 
 Your reader is standing up, holding a drink, four feet away.
 
-## Studio Block Two: Poster
+## Building the Poster
 
 - Sketch the layout on paper first, in blocks, before opening any software
 - Place your chosen figure, then build the text around it
@@ -385,24 +545,80 @@ Your reader is standing up, holding a drink, four feet away.
 - Generate the QR code from the URL the deploy gave you
 - Read your title aloud, and cut it if it takes two breaths
 
-## Common Failures in the Last Week
+## One Study, Three Forms
 
-- The site renders on your machine and nowhere else, because renv drifted
-- A figure vanishes from the site, because its chunk uses an object that exists only in your console
-- The poster is exported at screen resolution and printed at full size, so it is blurry
-- The QR code points at a private repository
+- **The site:** your paper at a public address, where anyone can read and check it
+- **The PDF:** the same paper as a document, for a client or a conference submission
+- **The poster:** the study at a glance, for a conference session
+- All three come from the same files, so a fix in one place reaches the site and the PDF on the next render
 
-Test the whole chain tonight, on a machine you did not build it on.
+## The Same Sections, in the Field
 
-## The Reflection
+[[One Study, Four Outputs](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/)]{.eyebrow}
 
-- One paragraph, and the portfolio is incomplete without it
-    - What turned out harder than expected
-    - What the dataset could not answer, and why
-    - What a second attempt would change
-- Avoid both the bland version ("it went well") and the anxious version ("it all went wrong")
+- Most research leaves the university as something other than a paper
+- Here is the No Man's Sky study, set the way each field hands it over
+    - A creative brief, for a strategic communicator
+    - A news story page, for a journalist
+    - A documentary treatment, for a media producer
 
-A reflection is evidence of judgment, not an apology.
+## A Creative Brief
+
+[[aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/brief.html](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/brief.html)]{.eyebrow}
+
+![](images/field-brief-1.png){.r-stretch fig-alt="The first half of a one-page creative brief titled Creative Brief, set as labels on the left and answers on the right. Project: launch campaign for the game's next free update. Objective: keep the share of Steam reviews that recommend the game at or above the best recent launch, 96 percent for Frontiers, through the first week. Audience: players returning for the update, and new players who arrive with it. Insight: players who did not recommend the game had played far less when they reviewed, half under 13.6 hours against 37.9 hours for those who recommended it; the unhappy review comes early, before the game has had time to win the player over."}
+
+## A Creative Brief (cont.)
+
+![](images/field-brief-2.png){.r-stretch fig-alt="The second half of the creative brief. Proposition, in large bold type: Your first ten hours, made easy. Support: a new-player guide and a returning-player what-changed video, both ready on release day. Channels and timing: most posts and reviews arrive on release day and the day after; spend the effort there. Mandatories: platform names and store links; no claims the update cannot support. KPIs: share of reviews that recommend the game in days 0 to 7; review volume in days 0 to 2."}
+
+## A News Story Page
+
+[[aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/news-story.html](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/news-story.html)]{.eyebrow}
+
+![](images/field-news-story-1.png){.r-stretch fig-alt="The top of a news story page. Headline: Players warmed most to No Man's Sky's Frontiers update, review sample shows. Below it, a bar chart of reviews that recommend the game: 86 percent for NEXT in 2018, 78 percent for Beyond in 2019, and 96 percent for Frontiers in 2021, with a note of 250 English Steam reviews per update drawn at random from release day plus or minus 7 days."}
+
+## A News Story Page (cont.)
+
+![](images/field-news-story-2.png){.r-stretch fig-alt="The chart caption and the first three paragraphs of the story. The lede: nearly every player who reviewed No Man's Sky in the days around its 2021 Frontiers update recommended the game, a warmer reception than either of two earlier updates, according to an analysis of 750 Steam reviews. Then: the game launched in 2016 to angry reviews and was rebuilt over years of free updates. Then the numbers: 96 percent recommended Frontiers, NEXT drew 86 percent, and Beyond 78 percent; the gap is larger than chance would produce, though modest in size."}
+
+## A News Story Page (cont.)
+
+![](images/field-news-story-3.png){.r-stretch fig-alt="The end of the story. Players who did not recommend the game tended to have played less: half had logged under 14 hours, against about 38 hours for those who recommended it, and their reviews ran longer, about 93 words against 58. A limits paragraph: the sample covers only players who chose to write in English, and the analysis shows how players responded, not why. Then a By the numbers box: 750 Steam reviews and 750 posts on X; 96 percent of Frontiers reviews recommended the game, Beyond 78 percent; 126 reviews came the day after release, the busiest day; 13.6 hours, the middle playtime of reviewers who did not recommend the game; 0 reviews drew a reply from the developer; and a source line."}
+
+## A Documentary Treatment
+
+[[aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/treatment.html](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/treatment.html)]{.eyebrow}
+
+![](images/field-treatment-1.png){.r-stretch fig-alt="The first page of a typed documentary treatment titled SECOND LAUNCH. Format: a 12-minute documentary for a gaming channel on YouTube, plus three 60-second cuts. Logline: a game that failed at launch tries to win its players back one free update at a time, and the players keep score. Treatment, first paragraph: we open on release day for the 2018 NEXT update, a counter of player reviews climbing on screen; each act begins a week before release and ends a week after, when the reviews are in."}
+
+## A Documentary Treatment (cont.)
+
+![](images/field-treatment-2.png){.r-stretch fig-alt="The treatment continues. Act one is NEXT, 86 percent of reviewers recommend the game. Act two is Beyond, the stumble, where the share falls to 78 percent and the film stays with the players who were not convinced, who had played far less. Act three is Frontiers, the warmest week, at 96 percent. The data give the film its shape: in every act, reviews peak within two days of release, the beat each act repeats."}
+
+## A Documentary Treatment (cont.)
+
+![](images/field-treatment-4.png){.r-stretch fig-alt="The last two sections of the treatment. Look and sound: animated charts built from the study, gameplay footage and official trailers cleared with the publisher, interviews with players and with people who make live games; no review is read aloud word for word. What we have, what we need: the analysis, its two charts, and the dates of every trailer and announcement; footage clearance from the publisher and two to four player interviews."}
+
+## Where the Sections Went
+
+| Paper | Creative brief | News story | Treatment |
+|:--|:--|:--|:--|
+| Abstract | Proposition | Headline and lede | Logline |
+| Introduction | Objective | The game's history | The opening |
+| Methods | Not carried | The chart's source note | What we have |
+| Results | Insight | The numbers | Acts one to three |
+| Discussion | Support, channels | The limits | The film's shape |
+| References | Not carried | The source line | Not carried |
+
+The closest part in each, not an exact match.
+
+## Same Numbers, New Order
+
+- Every number in all three comes from the analysis behind the White Paper
+- The brief keeps two findings, hours played and timing, and turns each into an instruction
+- The story leads with the result in everyday words and drops the test statistics
+- The treatment turns the same results into a story in three acts, one per update
 
 ## Your Methods in Job Ads
 
@@ -412,21 +628,37 @@ A reflection is evidence of judgment, not an apology.
 - **Quality assurance:** checking that labels are applied the same way, as your pilot did
 - [Job-Ad Names for What You Did](https://aura-lab.siue.edu/v2v-hub/resources/job-ad-names.html): the full list, with the week where you did each
 
+## A Guide for Peer Review
+
+[[Review a Classmate's White Paper](https://aura-lab.siue.edu/v2v-hub/resources/peer-review-mc501.html)]{.eyebrow}
+
+- A self-guided page for trading drafts with a classmate, on your own time
+- It walks the paper in tonight's order, Abstract through Appendix
+- For each section: the rubric's words, and the copy-edit questions from tonight
+- You ask the questions of a classmate's draft, and they ask them of yours
+
+## How the Guide Works
+
+- Trade a rendered PDF, not your source files
+- Read the whole paper once before you comment
+- Answer each question with where you looked and what you found
+- Point to the place; leave the rewriting to the writer
+- [Review a Classmate's White Paper](https://aura-lab.siue.edu/v2v-hub/resources/peer-review-mc501.html)
+
 ## Checkpoint Before You Leave
 
 Aim for:
 
-- A portfolio site that renders locally with no errors
-- A Results section with zero hand-typed numbers
-- A published URL, and a QR code pointing at it
-- A poster layout with its main figure chosen and placed
-- The reflection paragraph drafted, even roughly
+- A paper that renders locally with no errors, even if it is mostly headings
+- Your data line in the `setup` chunk of `03-results.qmd`
+- Your title and name in `_quarto.yml`
+- One section you will draft next, and the copy-edit questions you will ask of it
 
 ## From Vibes to Variables
 
 - A question became a design, and the design became data
 - The data became figures and a test
-- All of it became a site another person can check and extend
+- All of it becomes a site another person can check and extend
 - The shared example happened to be Twitch chat. Nothing in the method depends on that, and your own study will show it
 
 The distance from vibes to variables is the whole of research methods, and by the end of

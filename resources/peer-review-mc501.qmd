@@ -1,0 +1,112 @@
+---
+title: "Review a Classmate's White Paper"
+---
+
+This page is for MC 501. It is self-guided: you and a classmate trade drafts and use it on your
+own time, outside class. It walks the paper in the order of the template, Abstract through
+Appendix. For each section it gives the words the
+[White Paper and conference poster rubric](rubrics/MC501-rubric-white-paper-and-conference-poster.pdf)
+uses, then the questions to ask of the draft in front of you. They are the same questions you
+ask of your own draft when you copy-edit it.
+
+## Before you start
+
+1. Trade the rendered PDF of your paper, not the source files. Step 10 of the
+   [Chapter 14 starter file](https://aura-lab.siue.edu/v2v-hub/starters/14-publishing-your-paper.qmd)
+   builds it, and Step 11 opens it.
+2. Tell your reviewer which sections are drafted and which are still headings. A section that
+   is still only headings has nothing to review yet.
+3. Read the whole paper once before you write a comment.
+
+## How to answer each question
+
+- Answer with where you looked and what you found: "Methods, Reliability: I found the
+  statistic and its value, but no threshold."
+- Point to the place. Leave the rewriting to the writer.
+- Say what works, too, so the writer knows what to keep.
+
+## Abstract
+
+**The rubric:** "An abstract of 150 to 250 words carrying the question, method, finding and
+implication" (Abstract and references, 15 points).
+
+- Can you point to the question, the method, the finding, and the implication?
+- Does every number match the number in the Results?
+- If you stopped reading here, would you know what the study found?
+- Is it between 150 and 250 words?
+
+## Introduction
+
+**The rubric:** "States the question, why it matters now, and the gap, situated in the
+theoretical literature: your lens, one rival lens, and research questions or hypotheses each
+traceable to the theory section." (Introduction and framing, 25 points)
+
+- Can you say the question back in one sentence?
+- Does the draft say why the question matters now?
+- Does the rival lens predict something different from the writer's lens?
+- Can you trace each hypothesis to a sentence in the theory section?
+- Does every claim from the literature carry its citation?
+
+## Methods
+
+**The rubric:** "Repeatable in detail (unit of analysis, population and frame, sampling method,
+corpus size with its justification) and carries the three transparency markers" (Methods, 55
+points). The three markers are data provenance, the reliability report, and the
+pre-registration disclosure. "Methods cannot reach full credit without all three."
+
+- Could you repeat the study from this section alone? Where would you get stuck?
+- Is it written as what the writer did?
+- Does each transparency marker sit under its own heading?
+- Does the Reliability section name the single-coder limitation as such?
+- Is every departure from the pre-registration listed, with its reason?
+
+## Results
+
+**The rubric:** "Without interpretation: descriptive statistics for every coded variable; one
+inferential test per research question, each with its effect size, confidence interval and
+power statistics; one robustness or alternative-specification check; at least two figures and
+one table, numbered, captioned, given alt text, and referred to by number." (Results, 40
+points)
+
+- Does the section report what was found without saying what it means?
+- Does every test carry its effect size, confidence interval, and power?
+- Is there a robustness check, and does the draft say whether the result held?
+- Is every figure and table named in the text by its number?
+- Does each figure have a caption you can understand without the text?
+
+## Discussion
+
+**The rubric:** "Interprets the findings within the theoretical literature, separates
+statistical significance from practical size, and states the limits, including the
+single-coder design and the second-coder counterfactual." (Discussion, 40 points)
+
+- Does each paragraph say what a result means, not only repeat it?
+- Is a small effect called small, even when *p* is below .05?
+- Does the draft say what a second coder would have added, and which finding is most at risk?
+- Does any sentence say "proves"?
+
+## References
+
+**The rubric:** "at least fifteen sources, at least ten of them peer-reviewed articles reporting
+original research; one citation and reporting style, used consistently throughout (APA 7 is one
+option), with claim-first citations, and the list and in-text citations matching both ways"
+(Abstract and references, 15 points).
+
+- Pick five citations in the text. Is each one in the list?
+- Pick five entries in the list. Is each one cited in the text?
+- Do the entries follow one style, down to the punctuation?
+- Does the claim come first in each sentence, then the source in parentheses?
+
+## Appendix
+
+The appendix has no rubric row of its own. It holds the codebook that the Methods points to,
+and the Methods row asks for a study that is "Repeatable in detail."
+
+- Could you apply each variable from the codebook alone?
+- Does every variable named in the Methods appear in the codebook, with the same name?
+
+## After the review
+
+- The writer decides what to change. A reviewer's note is a question to answer, not an order.
+- The full rubric, with the points for each level, is the
+  [White Paper and conference poster rubric (PDF)](rubrics/MC501-rubric-white-paper-and-conference-poster.pdf).
