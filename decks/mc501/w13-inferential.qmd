@@ -359,6 +359,27 @@ means_ci <- analysis %>%
 This code computes each group's mean and standard error, then turns the standard error into
 a ninety-five percent confidence interval you can plot.
 
+## Seeing the Gap and Its Uncertainty (cont.)
+
+[What means_ci holds for the course data, printed by typing its name]{.eyebrow}
+
+```{=html}
+<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
+```
+
+::: {.wrap-output}
+```
+> means_ci
+# A tibble: 2 × 5
+  is_gaming  mean    se lower upper
+  <lgl>     <dbl> <dbl> <dbl> <dbl>
+1 FALSE      33.7 1.03   31.7  35.7
+2 TRUE       28.5 0.217  28.1  28.9
+```
+:::
+
+- One row per group: the mean, its standard error, and the lower and upper ends of the interval
+
 ## What the Intervals Show
 
 - The two confidence intervals are tiny, and they do not overlap

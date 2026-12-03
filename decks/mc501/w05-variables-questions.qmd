@@ -407,18 +407,42 @@ is underpowered?
 
 ## Computing The Number
 
+::: {.wrap-output}
 ```r
 library(pwr)
 # Two-group t-test, medium effect (d = 0.5), 80% power
 pwr.t.test(d = 0.5, sig.level = 0.05, power = 0.80, type = "two.sample")
 ```
+:::
 
-**You should see** *n* = 64 per group. That is what a sampling plan justification looks
+**You should see** `n = 63.76561`; round up to 64 per group. That is what a sampling plan justification looks
 like when it is finished. The Test group of the Companion's **Write R code** has
 **Power analysis for your sample size**, which writes this call into your script.
 
 If you cannot collect that many, you revise the question, redesign for greater power, or
 state the limitation explicitly. Those are the only three honest options.
+
+## Computing The Number (cont.)
+
+[What pwr.t.test() printed]{.eyebrow}
+
+```{=html}
+<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
+```
+
+::: {.wrap-output}
+```
+     Two-sample t test power calculation
+
+              n = 63.76561
+              d = 0.5
+      sig.level = 0.05
+          power = 0.8
+    alternative = two.sided
+
+NOTE: n is number in *each* group
+```
+:::
 
 ## Before Week 6
 

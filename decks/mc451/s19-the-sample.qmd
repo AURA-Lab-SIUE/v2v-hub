@@ -186,7 +186,7 @@ coding_sample <- chat %>%
 
 - `group_by(channel)` treats each channel as a stratum
 - `slice_sample(n = 30)` asks for thirty messages from each channel
-    - Across the fifty channels, this draw returns 1,350 messages
+    - Across the fifty channels, this draw returns 1,350 messages; it prints nothing and saves them as `coding_sample`
 - `set.seed(409)` fixes the random draw so it can be repeated
 - 1,350 messages is a size for a team of coders; your draw uses the same lines with your own stratum column and number ([Chapter 10, Drawing the sample](https://aura-lab.siue.edu/v2v/chapters/chapter10.html#drawing-the-sample))
 

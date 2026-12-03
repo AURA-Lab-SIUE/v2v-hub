@@ -115,6 +115,56 @@ chat %>%
 - The first command keeps only Bob Ross's messages and drops every other row
 - The second keeps three columns and drops the rest
 
+## filter() Keeps Rows
+
+[What the filter() command printed on the course chat data]{.eyebrow}
+
+::: {.wrap-output}
+```
+# A tibble: 1,000 × 5
+       id channel sender                   message          date
+    <int> <chr>   <chr>                    <chr>           <dbl>
+ 1 128884 bobross jumpyfishv2              @Greninja110… 1.54e12
+ 2 182383 bobross kristofficer             BIG TREE      1.54e12
+ 3 218480 bobross iwashungrysoi            Confirm the … 1.54e12
+ 4 250890 bobross mikestirner              @xyParadox l… 1.54e12
+ 5 400336 bobross drdoktor45               Hi Bob Kappa… 1.54e12
+ 6 400796 bobross larsmybars               Biob Montage  1.54e12
+ 7 433887 bobross diabloawesome            @marcinenn Y… 1.54e12
+ 8 530097 bobross pearlvision              Mountains on… 1.54e12
+ 9 542075 bobross caladuravaleriani_forgov Yes MrAndyP   1.54e12
+10 549597 bobross veronica_sawyer          szeves dead … 1.54e12
+# ℹ 990 more rows
+```
+:::
+
+## select() Keeps Columns
+
+[What the select() command printed on the course chat data]{.eyebrow}
+
+```{=html}
+<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
+```
+
+::: {.wrap-output}
+```
+# A tibble: 35,267 × 3
+   channel     sender            message
+   <chr>       <chr>             <chr>
+ 1 sodapoppin  madzee            "???????????????????????"
+ 2 xqcow       prometheanow      "TriEasy Clap TriEasy Clap Tri…
+ 3 forsen      spectre155        "cmonBruh"
+ 4 sodapoppin  itsjer            "sodaTHINKING"
+ 5 xqcow       laserfruit        "@xQcOW PLAY JACKBOX PARTY GAM…
+ 6 forsen      mojito_is_amazing "POSTURE monkaS \U0001f449 \U0…
+ 7 sodapoppin  planetjuke420     "Pepega"
+ 8 giantwaffle akswitch          "EZ Clap"
+ 9 xqcow       unhuman           "PogU"
+10 sodapoppin  azurify           "DuckerZ"
+# ℹ 35,257 more rows
+```
+:::
+
 ## Loading the Tables
 
 ```r
@@ -127,6 +177,26 @@ posts <- read_csv("your-file.csv")
 - `twitch_chat()` and `twitch_streams()` load the two example tables from the v2v package
 - `read_csv()` from the tidyverse reads a CSV file into a table; that is how you load your own data
 - From here on, every step works the same on either
+
+## Loading the Tables (cont.)
+
+[What read_csv() printed for the course's example lookup table saved as a CSV]{.eyebrow}
+
+::: {.wrap-output}
+```
+Rows: 50 Columns: 6
+── Column specification ────────────────────────────────────────
+Delimiter: ","
+chr (4): channel, main_game, channel_type, viewer_band
+dbl (1): median_viewers
+lgl (1): is_gaming
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+```
+:::
+
+- The two twitch lines print nothing; read_csv() prints this summary of the columns it found
 
 ## Transformation 1, a Readable Timestamp
 
