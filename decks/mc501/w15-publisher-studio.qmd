@@ -454,26 +454,36 @@ v2v::deploy_portfolio(project)
 
 ## What Going Live Prints
 
+[What it printed for the template with the course data, up to the question; render lines cut at …]{.eyebrow}
+
+```{=html}
+<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow-x: hidden; }</style>
 ```
-── Pre-flight checks ──
+
+::: {.wrap-output}
+```
+── Pre-flight checks ───────────────────────────────────────────
 ℹ No renv.lock found - skipping renv check
 ✔ no uncommitted changes
-✔ _quarto.yml valid
-──────────────────────
-✔ Rendering 9 pages
-Publish to GitHub Pages? [y/N] y
-✔ Publishing to GitHub Pages
-ℹ Published to https://your-username.github.io/your-repository/
-✔ Portfolio live on GitHub Pages.
+✔ _quarto.yml found in '…white-paper'
+✔ quarto R package installed
+────────────────────────────────────────────────────────────────
+ℹ Rendering 8 pages
+…
+✔ Rendering 8 pages [1m 11.5s]
+
+Publish to GitHub Pages? [y/N]
 ```
+:::
 
-- You type the `y` in the R terminal, after you commit and push ([guide 12](https://aura-lab.siue.edu/v2v-hub/guides/mc501/12-commit-and-push-with-git.html))
+- Type `y` in the R terminal and press **Enter** to publish; it ends with `Portfolio live on GitHub Pages.` Commit and push first ([guide 12](https://aura-lab.siue.edu/v2v-hub/guides/mc501/12-commit-and-push-with-git.html))
 
-## The Three Pre-Flight Checks
+## The Pre-Flight Checks
 
 - **renv in sync:** the site is built with the package versions the source declares, checked only when the project has a `renv.lock`
 - **No uncommitted changes:** every change is committed in **Source Control** ([guide 12](https://aura-lab.siue.edu/v2v-hub/guides/mc501/12-commit-and-push-with-git.html)), not only saved with **Ctrl+S** (**Cmd+S** on a Mac)
-- **`_quarto.yml` valid:** the render will not fail partway through
+- **`_quarto.yml` found:** the folder you named is the White Paper folder
+- **quarto R package installed:** R can run the render
 
 The checks exist so the last step of a long study is the calm one.
 
