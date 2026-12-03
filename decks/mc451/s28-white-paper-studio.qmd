@@ -13,39 +13,25 @@ format:
 
 ## Today's Agenda
 
-- The paper, part by part
-- The same study, in the field
-- The reflection
-- Deploying your site
-- Work time, and trading writing with a classmate if you want to
+- What you hand in, and when
+- How the 250 points are scored
+- Each rubric row, with an example that meets it
+- Checking a draft, and reviewing a classmate's
 
-## Today Is a Working Session
+## What You Hand In
 
-- First half: the paper, part by part, and what each part will need
-    - Then the same study as a brief, a news story, and a treatment
-- Then you start the reflection in class
-- Second half: work time on your own paper
-- Help with rendering and deployment is in the room the whole session
+[[White Paper assignment](https://aura-lab.siue.edu/v2v-hub/mc451-assignments.html#white-paper)]{.eyebrow}
 
-Leave today knowing exactly what is left to do.
-
-## Bring What You Have
-
-- Whatever part of the paper you have so far, even if some sections are still empty
-- Your figures and test output, if you have made them yet
-- Any render error that is stopping you
-
-The rest of the term is for building what is not there yet.
-
-## Where the PDF Is
-
-[[S26, The White Paper](https://aura-lab.siue.edu/v2v-hub/decks/mc451/s26-inference-lab.html)]{.eyebrow}
-
-- Due Friday, December 18, 11:59 PM, as one ZIP file plus the live URL pasted beside it
-- The paper PDF is in the docs folder inside your White Paper folder, after a render
-- It is graded on the study, the writing, and whether it reproduces from the code
+- **Due Friday, December 18, 11:59 PM**, in the Blackboard submission for White Paper
+- **One ZIP file** holding the paper PDF and your AI-use log
+- **Your live URL**, pasted into the same submission
+    - One without the other is incomplete
+- **Length:** 3,500 to 5,000 words, from the introduction through the reflection
+- **Before that, Friday, December 4:** push your full coded dataset to your project repository
 
 ## Where the 250 Points Sit
+
+[[White Paper rubric (PDF)](https://aura-lab.siue.edu/v2v-hub/resources/rubrics/MC451-rubric-white-paper.pdf)]{.eyebrow}
 
 - **Introduction:** 30
 - **Methods:** 60
@@ -54,6 +40,15 @@ The rest of the term is for building what is not there yet.
 - **Abstract and references:** 20
 - **Reproducibility and publication:** 25
 - **Reflection:** 15
+
+## How a Row Is Scored
+
+- Each row has four levels: Exemplary, Proficient, Developing, and Beginning
+- A part that is there but incomplete earns partial credit; 0 is kept for a part that is missing
+- A first attempt is graded forgivingly
+- You can submit as many times as you like before the deadline
+- The curve: your final percentage is 25 percent plus 75 percent of your rubric percentage
+    - Work at two-thirds or more of the minimum length counts as showing effort
 
 ## One File per Row
 
@@ -68,64 +63,121 @@ The rest of the term is for building what is not there yet.
 
 ## Introduction, 30 Points
 
-- The question, stated in the first paragraph
-- The earlier studies it builds on, each one cited
-- The theory, doing work: what it leads you to expect
-- Each research question or hypothesis, numbered
-- A promise the study can keep
+- **Full points:** the question and why it is worth asking, set in the literature
+- The theory does work: it leads you to expect something the study can deliver
+- Each earlier study you build on is cited
+- **Where points go:** the theory is named, then never used
+- **Where more go:** the literature is gestured at instead of cited, or the Introduction promises more than the study can show
 
 ## Methods, 60 Points
 
-- What one case is, where the material came from, and what was left out and why
+- **Full points:** another researcher could repeat the study from it
+- What one case is, where the material came from, its date range, and what was left out and why
 - The sample as you drew it, not as you planned it
 - How the codebook was built, and what you did with cases that did not fit
 - The wrangling steps, in plain words
 
 ## Methods, 60 Points (cont.)
 
-- The reliability report, from your pilot re-code
-    - Your stability figure, and how it was produced
-    - One sentence naming the single-coder limitation
+- The reliability report: your stability figure from the pilot re-code, and how it was produced
+- The single-coder limitation, named as such
 - The full codebook goes in `appendix-codebook.qmd`; Methods points to it
+- **Where points go:** one piece is thin, most often the reliability report or what was excluded
+- **Where more go:** the plan is described as intended instead of as executed
 
 ## Results, 50 Points
 
+- **Full points:** reports without interpreting
 - Counts or averages for every coded variable
 - The test, with its degrees of freedom, *p*, and effect size
 - At least three qualitative themes, each with an example from your material
 - Two figures and one table, numbered, captioned, given alt text, and named in your text
-- No interpretation yet
+- **Where points go:** a figure never named in the text, a figure with no alt text, or interpretation creeping in
+
+## Example: A Results Sentence
+
+[Course data, Welch t-test of message length by channel type]{.eyebrow}
+
+> Messages in non-gaming channels averaged 33.7 characters (*SD* = 60.7) and messages in
+> gaming channels 28.5 (*SD* = 38.5), Welch *t*(3768.7) = 4.94, *p* < .001, Cohen's *d* = 0.13.
+
+- Both group means, with their spread
+- The test with its degrees of freedom, *p*, and effect size
+- No word about what it means: that waits for the Discussion
+
+## Exercise: Fix This Results Sentence {.discuss}
+
+> Gaming messages were significantly shorter (*p* < .001), which shows that gamers type less.
+
+Which parts of the Results row does this sentence miss?
+
+## A Figure That Earns Its Points
+
+- Its chunk label starts with `fig-`, so Quarto numbers it
+- `#| fig-cap:` gives the caption under it
+- `#| fig-alt:` gives the alt text a screen reader reads aloud
+    - The Figures note in `03-results.qmd` asks for all three lines; the Step 8 example in the Chapter 14 starter file has no `fig-alt`, so add it
+- Your text names it by number: `@fig-length` becomes "Figure 3.1", a link
 
 ## Discussion, 50 Points
 
-- The answer to the question your Introduction asked, first
+- **Full points:** answers the question the Introduction asked, first
 - Significance and size, kept apart: a small effect is small, even below .05
 - The limits, including the single coder
 - What a second coder would have added, and which finding is most at risk
+- **Where points go:** restating the results without answering the question, or inflating a small effect
 
-## The Last Three Rows
+## Example: A Discussion Sentence
 
-- **Abstract and references, 20:** 150 to 250 words; twelve sources, eight of them peer-reviewed studies; one citation style, named on the first page
-- **Reproducibility and publication, 25:** it renders, every number comes from the code, and it is live
-- **Reflection, 15:** what was harder than expected, a rule that proved unclear, what the data could not answer, and what you would change
-
-## Reading the Rubric
-
-Read the [White Paper rubric](https://aura-lab.siue.edu/v2v-hub/mc451-assignments.html#white-paper) as five questions:
-
-- Does the paper answer its own question?
-- Could someone else repeat the study from the Methods?
-- Are the numbers complete: means, test, *p*, and effect size?
-- Is the paper honest about its limits?
-- Does the site deploy?
-
-## Example: The Claim in Plain Words
-
-- The result: gaming messages average 28.5 characters, non-gaming 33.7; *p* below .001, Cohen's *d* = -0.13
+- The result: non-gaming messages average 33.7 characters, gaming 28.5; *p* below .001, Cohen's *d* = 0.13
 - The *p*-value says the gap is larger than chance would produce
-- The raw gap: about five characters (33.7 minus 28.5)
-- The *d* of -0.13 says that gap is very small next to how much message lengths vary
-- In one plain sentence: gaming messages ran about five characters shorter, a real gap but a very small one
+- The raw gap is about five characters
+- The *d* of 0.13 says that gap is very small next to how much message lengths vary
+- **In one plain sentence:** gaming messages ran about five characters shorter, a real gap but a very small one
+
+## Abstract and References, 20 Points
+
+- **Abstract:** 150 to 250 words carrying the question, the method, the finding, and the implication
+- **Sources:** at least twelve, at least eight of them peer-reviewed articles reporting original research
+    - Textbooks, industry reports, and trade coverage count toward the twelve, not the eight
+- **Style:** one citation style of your choosing, named on the first page, used throughout
+- Every in-text citation is in the list, and every list entry is cited
+
+## Example: An Abstract's Four Parts
+
+[[One Study, Four Outputs](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/#four-ways)]{.eyebrow}
+
+- **Question:** "This study asked how players responded to three free updates to No Man's Sky."
+- **Method:** "A random sample of 750 English Steam reviews and 750 posts on X ... was analyzed in R."
+- **Finding:** "The share of reviews recommending the game differed by update, from 78 percent for Beyond to 96 percent for Frontiers (Cramer's V = .21)."
+- **Implication:** "The findings suggest that a live game's reception is renegotiated with each update"
+- It runs 127 words; yours needs at least 150
+
+## Reproducibility and Publication, 25 Points
+
+- **Full points:** it renders from source to PDF with no errors
+- Every figure, table, and number comes from the code
+- It is live at a public address
+- **Where points go:** one number typed into the prose instead of produced by the code
+- **Where more go:** several typed numbers, or a figure pasted in
+- How to publish: [Publish Your Site](https://aura-lab.siue.edu/v2v-hub/guides/mc451/13-publish-your-site.html)
+
+## Reflection, 15 Points
+
+- One specific paragraph, in `05-reflection.qmd`, naming four things:
+    - What proved harder than expected
+    - Where a coding rule was unclear in practice
+    - What the data could not answer
+    - What a second attempt would change
+- It is graded on candor and precision, not on whether the study went well
+
+## What a Good Reflection Avoids
+
+- **The bland version:** "Everything went well and I learned a lot"
+    - The rubric scores a general reflection at 8 to 10 of 15
+- **The anxious version:** "Everything went wrong and I am sorry"
+- A reflection is evidence of judgment, not an apology
+- Saying precisely where a study is weak is proof that you understand it
 
 ## Common Problems in a Draft
 
@@ -135,142 +187,31 @@ Read the [White Paper rubric](https://aura-lab.siue.edu/v2v-hub/mc451-assignment
 - A cap or filter that is in the code and never mentioned in the prose
 - The Discussion says "proves." Nothing in a study like this proves anything
 
-## The Same Study, in the Field
+## Check Your Draft in Five Questions
 
-[[S27, One Study, Four Outputs](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/)]{.eyebrow}
+- Does the paper answer its own question?
+- Could someone else repeat the study from the Methods?
+- Are the numbers complete: means, test, *p*, and effect size?
+- Is the paper honest about its limits?
+- Does the site deploy?
 
-- Most of you will publish research as something other than a paper
-- Here is the No Man's Sky study, set the way each field hands it over
-    - A creative brief, for a strategic communicator
-    - A news story page, for a journalist
-    - A documentary treatment, for a media producer
+## Review Each Other's Drafts
 
-## A Creative Brief
+[[Review a Classmate's White Paper](https://aura-lab.siue.edu/v2v-hub/resources/peer-review-mc451.html)]{.eyebrow}
 
-[[aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/brief.html](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/brief.html)]{.eyebrow}
+- A self-guided page for trading drafts with a classmate, on your own time, if you choose
+- It walks the paper section by section, Abstract through Reflection
+- For each section: the rubric's own words, then the questions to ask of the draft
+- They are the same questions you ask of your own draft
 
-![](images/field-brief-1.png){.r-stretch fig-alt="The first half of a one-page creative brief titled Creative Brief, set as labels on the left and answers on the right. Project: launch campaign for the game's next free update. Objective: keep the share of Steam reviews that recommend the game at or above the best recent launch, 96 percent for Frontiers, through the first week. Audience: players returning for the update, and new players who arrive with it. Insight: players who did not recommend the game had played far less when they reviewed, half under 13.6 hours against 37.9 hours for those who recommended it; the unhappy review comes early, before the game has had time to win the player over."}
+## How the Review Works
 
-## A Creative Brief (cont.)
-
-![](images/field-brief-2.png){.r-stretch fig-alt="The second half of the creative brief. Proposition, in large bold type: Your first ten hours, made easy. Support: a new-player guide and a returning-player what-changed video, both ready on release day. Channels and timing: most posts and reviews arrive on release day and the day after; spend the effort there. Mandatories: platform names and store links; no claims the update cannot support. KPIs: share of reviews that recommend the game in days 0 to 7; review volume in days 0 to 2."}
-
-## A News Story Page
-
-[[aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/news-story.html](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/news-story.html)]{.eyebrow}
-
-![](images/field-news-story-1.png){.r-stretch fig-alt="The top of a news story page. Headline: Players warmed most to No Man's Sky's Frontiers update, review sample shows. Below it, a bar chart of reviews that recommend the game: 86 percent for NEXT in 2018, 78 percent for Beyond in 2019, and 96 percent for Frontiers in 2021, with a note of 250 English Steam reviews per update drawn at random from release day plus or minus 7 days."}
-
-## A News Story Page (cont.)
-
-![](images/field-news-story-2.png){.r-stretch fig-alt="The chart caption and the first three paragraphs of the story. The lede: nearly every player who reviewed No Man's Sky in the days around its 2021 Frontiers update recommended the game, a warmer reception than either of two earlier updates, according to an analysis of 750 Steam reviews. Then: the game launched in 2016 to angry reviews and was rebuilt over years of free updates. Then the numbers: 96 percent recommended Frontiers, NEXT drew 86 percent, and Beyond 78 percent; the gap is larger than chance would produce, though modest in size."}
-
-## A News Story Page (cont.)
-
-![](images/field-news-story-3.png){.r-stretch fig-alt="The end of the story. Players who did not recommend the game tended to have played less: half had logged under 14 hours, against about 38 hours for those who recommended it, and their reviews ran longer, about 93 words against 58. A limits paragraph: the sample covers only players who chose to write in English, and the analysis shows how players responded, not why. Then a By the numbers box: 750 Steam reviews and 750 posts on X; 96 percent of Frontiers reviews recommended the game, Beyond 78 percent; 126 reviews came the day after release, the busiest day; 13.6 hours, the middle playtime of reviewers who did not recommend the game; 0 reviews drew a reply from the developer; and a source line."}
-
-## A Documentary Treatment
-
-[[aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/treatment.html](https://aura-lab.siue.edu/v2v-hub/resources/examples/track-versions/field/treatment.html)]{.eyebrow}
-
-![](images/field-treatment-1.png){.r-stretch fig-alt="The first page of a typed documentary treatment titled SECOND LAUNCH. Format: a 12-minute documentary for a gaming channel on YouTube, plus three 60-second cuts. Logline: a game that failed at launch tries to win its players back one free update at a time, and the players keep score. Treatment, first paragraph: we open on release day for the 2018 NEXT update, a counter of player reviews climbing on screen; each act begins a week before release and ends a week after, when the reviews are in."}
-
-## A Documentary Treatment (cont.)
-
-![](images/field-treatment-2.png){.r-stretch fig-alt="The treatment continues. Act one is NEXT, 86 percent of reviewers recommend the game. Act two is Beyond, the stumble, where the share falls to 78 percent and the film stays with the players who were not convinced, who had played far less. Act three is Frontiers, the warmest week, at 96 percent. The data give the film its shape: in every act, reviews peak within two days of release, the beat each act repeats."}
-
-## A Documentary Treatment (cont.)
-
-![](images/field-treatment-3.png){.r-stretch fig-alt="A line chart in the treatment of items per day from seven days before release to seven days after, three updates combined. Posts on X jump to about 114 on release day; Steam reviews peak at about 126 the day after; both settle between about 55 and 75 a day. Caption: the beat each act repeats."}
-
-## A Documentary Treatment (cont.)
-
-![](images/field-treatment-4.png){.r-stretch fig-alt="The last two sections of the treatment. Look and sound: animated charts built from the study, gameplay footage and official trailers cleared with the publisher, interviews with players and with people who make live games; no review is read aloud word for word. What we have, what we need: the analysis, its two charts, and the dates of every trailer and announcement; footage clearance from the publisher and two to four player interviews."}
-
-## Same Numbers, New Order
-
-- Every number in all three comes from the analysis behind the White Paper
-- The brief keeps two findings, hours played and timing, and turns each into an instruction
-- The story leads with the result in everyday words and drops the test statistics
-- The treatment turns the same results into a story in three acts, one per update
-
-## The Reflection Paragraph
-
-- One paragraph, outside IMRaD: your candid account of what the study taught you
-    - What turned out harder than expected
-    - Where a coding rule proved ambiguous in practice
-    - What the dataset could not answer, and why
-    - What a second attempt would change
-
-## What a Good Reflection Avoids
-
-- **The bland version:** "Everything went well and I learned a lot"
-- **The anxious version:** "Everything went wrong and I am sorry"
-- A reflection is evidence of judgment, not an apology
-- Saying precisely where a study is weak is proof that you understand it
-
-One honest paragraph beats a page of hedging.
-
-## Render and Deploy Before You Leave
-
-- Commit and push first: Source Control, a message, Commit, then Sync Changes ([Commit and Push with Git](https://aura-lab.siue.edu/v2v-hub/guides/mc451/12-commit-and-push-with-git.html))
-
-```r
-v2v::deploy_portfolio(project)
-```
-
-- `project` is your White Paper folder's name, set in Step 2 of the [Chapter 14 starter file](https://aura-lab.siue.edu/v2v-hub/starters/14-publishing-your-paper.qmd)
-- When it asks `Publish to GitHub Pages? [y/N]`, click in the R terminal, type `y`, and press **Enter**
-- A failed check names the one thing to fix ([Publish Your Site](https://aura-lab.siue.edu/v2v-hub/guides/mc451/13-publish-your-site.html))
-- Run it today, even on an unfinished draft: a deployment failure is much easier to fix with help in the room
-
-## Render and Deploy Before You Leave (cont.)
-
-[What it printed for the template with the course data; render lines cut at …]{.eyebrow}
-
-```{=html}
-<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
-```
-
-::: {.wrap-output}
-```
-── Pre-flight checks ───────────────────────────────────────────
-ℹ No renv.lock found - skipping renv check
-✔ no uncommitted changes
-✔ _quarto.yml found in '…white-paper'
-✔ quarto R package installed
-────────────────────────────────────────────────────────────────
-ℹ Rendering 8 pages
-…
-✔ Rendering 8 pages [1m 12.1s]
-
-Publish to GitHub Pages? [y/N]
-ℹ Publish cancelled.
-```
-:::
-
-- Typing `y` at the question publishes; this run answered no, so it stopped there
-
-## Your Methods in Job Ads
-
-- Job ads seldom say "content analysis"; they name the same work other ways
-- **Social listening:** collecting posts about a topic and counting their categories, as your sample did
-- **Categorization and tagging:** labeling each item by written rules, as your codebook did
-- **Quality assurance:** checking that labels are applied the same way, as your pilot did
-- [Job-Ad Names for What You Did](https://aura-lab.siue.edu/v2v-hub/resources/job-ad-names.html): the full list, with the class where you did each
-
-## Trading Writing, If You Want To
-
-- Students run this: pair up or form a trio with a classmate, if you choose
-- Talk through each other's work
-- Not required
-
-## Checkpoint
-
-Before you leave today, aim for:
-
-- A first draft of your reflection paragraph
-- A successful deploy, or a specific error message and a plan to fix it
+- Trade the rendered PDF, not your source files
+- Read the whole paper once before you comment
+- Answer each question with where you looked and what you found
+- Point to the place; leave the rewriting to the writer
+- The writer decides what to change
+- [Review a Classmate's White Paper](https://aura-lab.siue.edu/v2v-hub/resources/peer-review-mc451.html)
 
 ## Before Finals Week
 
