@@ -116,7 +116,7 @@ Which parts of the Results row does this sentence miss?
 - Its chunk label starts with `fig-`, so Quarto numbers it
 - `#| fig-cap:` gives the caption under it
 - `#| fig-alt:` gives the alt text a screen reader reads aloud
-    - The Figures note in `03-results.qmd` asks for all three lines; the Step 8 example in the Chapter 14 starter file has no `fig-alt`, so add it
+    - The Figures note in `03-results.qmd` asks for all three lines; if the Step 8 figure in your copy of the Chapter 14 starter file has no `fig-alt` line, add one
 - Your text names it by number: `@fig-length` becomes "Figure 3.1", a link
 
 ## Discussion, 50 Points

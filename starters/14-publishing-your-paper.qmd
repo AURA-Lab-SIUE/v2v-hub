@@ -192,7 +192,8 @@ Now find one number in your own Results that you typed by hand, and replace it t
 
 A figure made by a chunk in the paper is drawn again on every render, so it always matches the
 data. The `label` must start with `fig-`; that is what lets you refer to the figure by number.
-`echo: false` shows the figure without the code that made it.
+`echo: false` shows the figure without the code that made it. `fig-alt` is the alt text a screen
+reader reads aloud; for your own figure, describe what it shows.
 
 **Paste this into `03-results.qmd`,** under the sentence from Step 7, then save the file:
 
@@ -201,6 +202,7 @@ data. The `label` must start with `fig-`; that is what lets you refer to the fig
 #| label: fig-length
 #| echo: false
 #| fig-cap: "Message length by channel type."
+#| fig-alt: "A histogram of characters per message, from 0 to 200, with bars stacked by channel type. Most messages in both kinds of channel run under 25 characters, and the counts thin out toward 200. Gaming messages far outnumber non-gaming ones."
 analysis %>%
   filter(!is.na(channel_type), message_length <= 200) %>%   # the longest messages left off the axis
   ggplot(aes(x = message_length, fill = channel_type)) +

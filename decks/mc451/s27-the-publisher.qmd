@@ -103,6 +103,7 @@ carried a channel type.
 #| label: fig-length
 #| echo: false
 #| fig-cap: "Message length by channel type."
+#| fig-alt: "A histogram of characters per message, from 0 to 200, with bars stacked by channel type. Most messages in both kinds of channel run under 25 characters, and the counts thin out toward 200. Gaming messages far outnumber non-gaming ones."
 analysis %>%
   filter(!is.na(channel_type), message_length <= 200) %>%
   ggplot(aes(x = message_length, fill = channel_type)) +
