@@ -29,9 +29,12 @@ To read what the command does before you run it, put your cursor on `deploy_port
 ── Pre-flight checks ──
 ℹ No renv.lock found - skipping renv check
 ✔ no uncommitted changes
-✔ _quarto.yml valid
+✔ _quarto.yml found in '…\white-paper'
+✔ quarto R package installed
 ──────────────────────
-✔ Rendering 9 pages
+ℹ Rendering 8 pages
+…
+✔ Rendering 8 pages
 Publish to GitHub Pages? [y/N] y
 ✔ Publishing to GitHub Pages
 ℹ Published to https://your-username.github.io/your-repository/
