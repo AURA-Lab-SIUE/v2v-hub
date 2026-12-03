@@ -115,6 +115,7 @@ analysis <- read_rds("data/twitch_analysis.RDS")
 
 [Chapter 14 starter, Steps 4 and 5]{.eyebrow}
 
+::: {.wrap-output}
 ```r
 file.exists("data/twitch_analysis.RDS")          # TRUE means the file is there
 
@@ -123,6 +124,7 @@ library(tidyverse)
 analysis <- read_rds("data/twitch_analysis.RDS")
 nrow(analysis)                                   # one row per message
 ```
+:::
 
 ## Check the Data Loads (cont.)
 
@@ -320,11 +322,13 @@ Any analysis beyond the plan is labeled **exploratory**.
 
 [Chapter 14 starter, Step 7]{.eyebrow}
 
+::: {.wrap-output}
 ```markdown
 The analysis dataset held `r format(nrow(analysis), big.mark = ",")` messages,
 of which `r format(nrow(drop_na(analysis, channel_type)), big.mark = ",")`
 carried a channel type.
 ```
+:::
 
 - In the rendered paper, with the course data:
 
@@ -334,6 +338,7 @@ carried a channel type.
 
 [Chapter 14 starter, Step 8]{.eyebrow}
 
+::: {.wrap-output}
 ```r
 #| label: fig-length
 #| echo: false
@@ -346,6 +351,7 @@ analysis %>%
   labs(x = "Characters per message", y = "Messages", fill = "Channel type") +
   theme_v2v()
 ```
+:::
 
 - In your text, `@fig-length` prints the figure's number as a link
 
@@ -515,10 +521,6 @@ v2v::deploy_portfolio(project)
 ## What Going Live Prints
 
 [What it printed for the template with the course data, up to the question; render lines cut at …]{.eyebrow}
-
-```{=html}
-<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
-```
 
 ::: {.wrap-output}
 ```
