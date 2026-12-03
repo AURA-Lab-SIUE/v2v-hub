@@ -1,0 +1,116 @@
+---
+title: "Review a Classmate's White Paper"
+---
+
+This page is for MC 451. It is self-guided: you and a classmate trade drafts and use it on your
+own time, outside class, if you choose. It walks the paper in the order of the template, Abstract
+through Reflection. For each section, it gives the words the
+[White Paper rubric](rubrics/MC451-rubric-white-paper.pdf) uses, then the questions to ask of
+the draft in front of you. They are the same questions you ask of your own draft when you
+copy-edit it.
+
+## Before you start
+
+1. Trade the rendered PDF of your paper, not the source files. Step 10 of the
+   [Chapter 14 starter file](https://aura-lab.siue.edu/v2v-hub/starters/14-publishing-your-paper.qmd),
+   **Check the PDF before you commit**, builds it, and Step 11 opens it.
+2. Tell your reviewer which sections are drafted and which are still headings. A section that
+   is still only headings has nothing to review yet.
+3. Read the whole paper once before you write a comment.
+
+## How to answer each question
+
+- Answer with where you looked and what you found: "Methods, reliability: I found your
+  stability figure, but not how it was produced."
+- Point to the place. Leave the rewriting to the writer.
+- Say what works, too, so the writer knows what to keep.
+
+## Abstract
+
+**The rubric:** "An abstract of 150 to 250 words carrying the question, method, finding and
+implication" (Abstract and references, 20 points).
+
+- Can you point to the question, the method, the finding, and the implication?
+- Does every number match the number in the Results?
+- If you stopped reading here, would you know what the study found?
+- Is it between 150 and 250 words?
+
+## Introduction
+
+**The rubric:** "States the question and why it is worth asking, situated in the literature.
+The theory does work in the argument and sets up something the study can actually deliver."
+(Introduction, 30 points)
+
+- Can you say the question back in one sentence?
+- Does the draft say why the question is worth asking?
+- Does the theory lead to an expectation, or is it only named?
+- Does every claim from the literature carry its citation?
+- Does the Introduction promise anything the study cannot show?
+
+## Methods
+
+**The rubric:** "Another researcher could repeat the study from it: the unit of analysis, the
+sampling plan as executed, data provenance (source, date range, what was excluded and why), how
+the codebook was built, what you did with the cases that did not sort themselves, the wrangling
+steps, and the coder reliability report (your stability figure, how it was produced, and the
+single-coder limitation named as such)." (Methods, 60 points)
+
+- Could you repeat the study from this section alone? Where would you get stuck?
+- Is the sample described as it was drawn, not as it was planned?
+- Does it say what was left out of the material, and why?
+- Does the reliability report give the stability figure and say how it was produced?
+- Does it name the single-coder limitation as such?
+
+## Results
+
+**The rubric:** "Reports without interpreting: descriptive statistics for every coded
+variable, the test with its degrees of freedom, p-value and effect size, at least three
+qualitative themes each with examples from your material, and at least two figures and one
+table, numbered, captioned, given alt text, and referred to in the text by number." (Results,
+50 points)
+
+- Does the section report what was found without saying what it means?
+- Does the test carry its degrees of freedom, *p*, and effect size?
+- Can you find three qualitative themes, each with an example?
+- Is every figure and table named in the text by its number?
+- Does each figure have a caption you can understand without the text?
+
+## Discussion
+
+**The rubric:** "Answers the question the introduction asked, separates statistical
+significance from practical size, describes the effect size accurately, and states the limits
+honestly, including the single-coder design and the second-coder counterfactual (what
+double-coding would have added, and which finding is most at risk)." (Discussion, 50 points)
+
+- Does the first paragraph answer the Introduction's question?
+- Is a small effect called small, even when *p* is below .05?
+- Does the draft say what a second coder would have added, and which finding is most at risk?
+- Does any sentence say "proves"?
+
+## References
+
+**The rubric:** "at least twelve sources, at least eight of them peer-reviewed articles
+reporting original research; one citation style, named on the first page and used throughout,
+with every in-text citation in the list and every list entry cited." (Abstract and references,
+20 points)
+
+- Is the citation style named on the first page?
+- Pick five citations in the text. Is each one in the list?
+- Pick five entries in the list. Is each one cited in the text?
+- Can you count twelve sources, eight of them peer-reviewed studies?
+
+## Reflection
+
+**The rubric:** "One specific paragraph naming what proved harder than expected, where a rule
+was unclear in practice, what the data could not answer, and what a second attempt would
+change. It is graded on candor and precision, not on whether the study went well."
+(Reflection, 15 points)
+
+- Can you find all four parts?
+- Is each part specific to this study, or could it be pasted into anyone's paper?
+
+## After the review
+
+- The writer decides what to change. A reviewer's note is a question to answer, not an order.
+- The full rubric, with the points for each level, is the
+  [White Paper rubric (PDF)](rubrics/MC451-rubric-white-paper.pdf).
