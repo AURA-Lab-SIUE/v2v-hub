@@ -80,11 +80,13 @@ Nothing is typed by hand, so nothing can fall out of date.
 
 [Chapter 14 starter, Step 7]{.eyebrow}
 
+::: {.wrap-output}
 ```markdown
 The analysis dataset held `r format(nrow(analysis), big.mark = ",")` messages,
 of which `r format(nrow(drop_na(analysis, channel_type)), big.mark = ",")`
 carried a channel type.
 ```
+:::
 
 - In the rendered paper, with the course data:
 
@@ -96,6 +98,7 @@ carried a channel type.
 
 [Chapter 14 starter, Step 8]{.eyebrow}
 
+::: {.wrap-output}
 ```r
 #| label: fig-length
 #| echo: false
@@ -108,6 +111,7 @@ analysis %>%
   labs(x = "Characters per message", y = "Messages", fill = "Channel type") +
   theme_v2v()
 ```
+:::
 
 - `echo: false` hides the code and shows only the plot
 
