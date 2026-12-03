@@ -67,7 +67,7 @@ format:
 
 - A finished paper, built from the White Paper template
 - Your render should look like it: a website with a PDF download
-- Its tables and figures carry numbers, such as Table 3.1
+- Its tables and figures are numbered, such as Table 3.1
 - Its [project repository](https://github.com/AURA-Lab-SIUE/no-mans-sky-white-paper) shows the files behind it
 
 ## Introduction, 30 Points
