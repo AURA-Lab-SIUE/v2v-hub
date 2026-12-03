@@ -508,6 +508,8 @@ The final deliverable: your study written up in IMRaD, reporting the quantitativ
 
 **Dated step, Friday, December 4, 11:59 PM:** push your full coded dataset to your project repository. Your Methods reports stability from your pilot re-code; there is no second re-code. Nothing about your analysis is due that day.
 
+**Example:** [the No Man's Sky White Paper](https://aura-lab-siue.github.io/no-mans-sky-white-paper/), a finished paper built from the White Paper template and published the same way yours will be. Compare your own render against it: the website, its PDF download, and the numbered tables and figures. It was built from the MC 501 template, which has the same files as yours and renders the same way; some section headings differ, so follow your own template's headings. Its [project repository](https://github.com/AURA-Lab-SIUE/no-mans-sky-white-paper) shows the files behind it.
+
 <details class="syl-policy">
 <summary>What to submit, and the rubric</summary>
 
@@ -520,8 +522,6 @@ The final deliverable: your study written up in IMRaD, reporting the quantitativ
 **Rubric:** [White Paper rubric (PDF)](resources/rubrics/MC451-rubric-white-paper.pdf). It lists what each section carries, the source and citation requirements, and the points for each.
 
 **Template:** [white-paper-mc451.zip](starters/white-paper-mc451.zip), your White Paper as a set of files, one for each rubric row, with a note in each on what goes there. Unzip it into your workspace's top folder; Step 2 of the worksheet below walks each click.
-
-**Example:** [the No Man's Sky White Paper](https://aura-lab-siue.github.io/no-mans-sky-white-paper/), a finished paper built from the White Paper template and published the same way yours will be. Compare your own render against it: the website, its PDF download, and the numbered tables and figures. It was built from the MC 501 template, which has the same files as yours and renders the same way; some section headings differ, so follow your own template's headings. Its [project repository](https://github.com/AURA-Lab-SIUE/no-mans-sky-white-paper) shows the files behind it.
 
 **Worksheet:** [14-publishing-your-paper.qmd](starters/14-publishing-your-paper.qmd){download="14-publishing-your-paper.qmd"}, run in class, takes your project from Results to a live site.
 

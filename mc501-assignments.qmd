@@ -483,6 +483,8 @@ The final deliverable: your study written up in IMRaD, rendered to PDF, publishe
 
 **Poster presentation:** present your poster in person on Friday, December 11, at 11:00 AM. Suggested: have your print version ready about a week before the presentation. After the presentation, revise the digital copy using the feedback you get, and turn in the poster PDF with your White Paper on Friday, December 18, 11:59 PM.
 
+**Example:** [the No Man's Sky White Paper](https://aura-lab-siue.github.io/no-mans-sky-white-paper/), a finished paper built from this template and published the same way yours will be. Compare your own render against it: the website, its PDF download, and the numbered tables and figures. Its [project repository](https://github.com/AURA-Lab-SIUE/no-mans-sky-white-paper) shows the files behind it, including the pre-registration its Methods cites by commit.
+
 <details class="syl-policy">
 <summary>What to submit, and the rubric</summary>
 
@@ -495,8 +497,6 @@ The final deliverable: your study written up in IMRaD, rendered to PDF, publishe
 **Rubric:** [White Paper and conference poster rubric (PDF)](resources/rubrics/MC501-rubric-white-paper-and-conference-poster.pdf). It lists what each section of the paper carries, including the three transparency markers, what the poster shows, and the points for each.
 
 **Template:** [white-paper-mc501.zip](starters/white-paper-mc501.zip), your White Paper and the poster, already laid out as a set of files, one for each rubric row, with a note in each on what goes there. Unzip it into your workspace's top folder; Step 2 of the worksheet below walks each click.
-
-**Example:** [the No Man's Sky White Paper](https://aura-lab-siue.github.io/no-mans-sky-white-paper/), a finished paper built from this template and published the same way yours will be. Compare your own render against it: the website, its PDF download, and the numbered tables and figures. Its [project repository](https://github.com/AURA-Lab-SIUE/no-mans-sky-white-paper) shows the files behind it, including the pre-registration its Methods cites by commit.
 
 **Worksheet:** [14-publishing-your-paper.qmd](starters/14-publishing-your-paper.qmd){download="14-publishing-your-paper.qmd"}, run in class, takes your project from Results to a live site.
 
