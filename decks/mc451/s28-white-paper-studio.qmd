@@ -224,6 +224,33 @@ v2v::deploy_portfolio(project)
 - A failed check names the one thing to fix ([Publish Your Site](https://aura-lab.siue.edu/v2v-hub/guides/mc451/13-publish-your-site.html))
 - Run it today, even on an unfinished draft: a deployment failure is much easier to fix with help in the room
 
+## Render and Deploy Before You Leave (cont.)
+
+[What it printed for the template with the course data; render lines cut at …]{.eyebrow}
+
+```{=html}
+<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
+```
+
+::: {.wrap-output}
+```
+── Pre-flight checks ───────────────────────────────────────────
+ℹ No renv.lock found - skipping renv check
+✔ no uncommitted changes
+✔ _quarto.yml found in '…white-paper'
+✔ quarto R package installed
+────────────────────────────────────────────────────────────────
+ℹ Rendering 8 pages
+…
+✔ Rendering 8 pages [1m 12.1s]
+
+Publish to GitHub Pages? [y/N]
+ℹ Publish cancelled.
+```
+:::
+
+- Typing `y` at the question publishes; this run answered no, so it stopped there
+
 ## Your Methods in Job Ads
 
 - Job ads seldom say "content analysis"; they name the same work other ways

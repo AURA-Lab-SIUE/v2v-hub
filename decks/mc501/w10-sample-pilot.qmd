@@ -160,6 +160,8 @@ coding_sample <- chat %>%
   ungroup()
 ```
 
+- It prints nothing; the 1,350 drawn messages are saved under the name `coding_sample`
+
 - `group_by(channel)` treats each channel as a stratum
 - **`slice_sample(n = 30)` asks for thirty messages from each channel:** 1,350 across fifty channels
 - `set.seed(409)` fixes the draw so it can be repeated

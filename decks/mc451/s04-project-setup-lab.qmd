@@ -91,6 +91,36 @@ git --version
 - **Windows only:** `R --version` says "not recognized" even when R is fine, because the R installer does not add R to the command line
     - On a Mac it answers normally. Either way, `quarto check` is the check that counts
 
+## Prove All Four Are Really There (cont.)
+
+[What the two commands printed on one Windows computer, first lines of quarto check; yours lists your own versions]{.eyebrow}
+
+::: {.wrap-output}
+```
+> quarto check
+Quarto 1.9.38
+
+[>] Checking environment information...
+      Quarto cache location: …
+
+[>] Checking versions of quarto binary dependencies...
+      Pandoc version 3.8.3: OK
+      Dart Sass version 1.87.0: OK
+      Deno version 2.4.5: OK
+      Typst version 0.14.2: OK
+
+[>] Checking versions of quarto dependencies......OK
+
+[>] Checking Quarto installation......OK
+      Version: 1.9.38
+      Path: C:\Program Files\Quarto\bin
+      CodePage: 1252
+…
+> git --version
+git version 2.53.0.windows.2
+```
+:::
+
 ## Exercise: While the Installers Run {.discuss}
 
 - We ask you to install four separate programs, not one. Say in one sentence what that says about how research software gets built, compared with Word or Photoshop
@@ -156,6 +186,68 @@ setup()
 - **Red under Required** is the one that needs me
     - Email me that whole block of output exactly as it appears, rather than describing it
 - Then open the Command Palette and run **Check my setup**. It runs the same checklist, and its **Install what is missing** action installs any package it flags
+
+## What "Working" Looks Like (cont.)
+
+[What setup() printed on one computer with everything installed, part 1]{.eyebrow}
+
+::: {.wrap-output}
+```
+v2v 0.3.9 loaded.
+  setup()  checks that R, Quarto and Git are ready
+  ?v2v     lists what this package gives you
+
+── V2V toolchain check ─────────────────────────────────────────
+
+── R ──
+
+✔ R 4.5.2
+
+── Required R packages ──
+
+✔ cli 3.6.5
+✔ dplyr 1.1.4
+✔ ggplot2 4.0.1
+✔ irr 0.85
+✔ knitr 1.50
+✔ rlang 1.1.6
+✔ tibble 3.3.0
+✔ usethis 3.2.1
+✔ tidyverse 2.0.0
+✔ rmarkdown 2.30
+✔ remotes 2.5.0
+```
+:::
+
+## What "Working" Looks Like (cont.)
+
+[What setup() printed on one computer with everything installed, part 2]{.eyebrow}
+
+```{=html}
+<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
+```
+
+::: {.wrap-output}
+```
+── Suggested R packages ──
+
+✔ quarto 1.5.1
+
+── VS Code ──
+
+✔ languageserver 0.3.16
+✔ httpgd 2.1.4
+
+── Command-line tools ──
+
+✔ Quarto CLI ('C:\PROGRA~1\Quarto\bin\quarto.exe')
+✔ Git ('C:\PROGRA~1\Git\mingw64\bin\git.exe')
+
+── Result ──
+
+✔ Everything the course needs is installed.
+```
+:::
 
 ## When It Breaks
 

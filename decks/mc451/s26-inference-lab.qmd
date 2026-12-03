@@ -120,6 +120,41 @@ cohens_d(outcome ~ group2, data = analysis)
 
 ## Test 2, the t-test (cont.)
 
+[What the course data prints, with group2 set to reaction_only]{.eyebrow}
+
+```{=html}
+<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
+```
+
+::: {.wrap-output}
+```
+# A tibble: 2 × 4
+  group2         n  mean    sd
+  <fct>      <int> <dbl> <dbl>
+1 commentary    17  29.2  27.9
+2 reaction      13  15.6  23.5
+
+	Welch Two Sample t-test
+
+data:  outcome by group2
+t = 1.4499, df = 27.701, p-value = 0.1583
+alternative hypothesis: true difference in means between group commentary and group reaction is not equal to 0
+95 percent confidence interval:
+ -5.631321 32.871140
+sample estimates:
+mean in group commentary   mean in group reaction
+                29.23529                 15.61538
+
+Cohen's d |        95% CI
+-------------------------
+0.52      | [-0.22, 1.25]
+
+- Estimated using pooled SD.
+```
+:::
+
+## Test 2, the t-test (cont.)
+
 - `outcome` and `group2` are the names the settings block gives your two columns; in the example they were `message_length` and `is_gaming`
 - The first pipe prints each group's `n`, `mean`, and `sd`
 - `t.test()` prints both means, `t`, the Welch df, `p`, and a confidence interval; `cohens_d()` (from **effectsize**) adds the effect size
@@ -224,6 +259,30 @@ eta_squared(fit_anova)
 - How to read F and eta-squared: [Tuesday's ANOVA slides](https://aura-lab.siue.edu/v2v-hub/decks/mc451/s25-inferential-stats.html)
 - The R Companion's **One-way ANOVA with eta squared** writes the same lines
 
+## If You Have More Than Two Groups (cont.)
+
+[What the course data prints, with group3 the three viewer bands]{.eyebrow}
+
+::: {.wrap-output}
+```
+               Df   Sum Sq Mean Sq F value Pr(>F)
+group3          2   223665  111833    66.2 <2e-16 ***
+Residuals   35260 59566023    1689
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+4 observations deleted due to missingness
+For one-way between subjects designs, partial eta squared
+  is equivalent to eta squared. Returning eta squared.
+# Effect Size for ANOVA
+
+Parameter |     Eta2 |       95% CI
+-----------------------------------
+group3    | 3.74e-03 | [0.00, 1.00]
+
+- One-sided CIs: upper bound fixed at [1.00].
+```
+:::
+
 ## If You Want a Model
 
 ```r
@@ -235,6 +294,33 @@ summary(fit_lm)
 - In the `Coefficients` table, the `Estimate` on the `predictor` row is the slope: characters gained for each hour later in the day
 - The worksheet lists the slope and *p* you should see; report the `Multiple R-squared` line beside them
 - A t-test is a regression with one two-level grouping variable, and an ANOVA is a regression with one many-level grouping variable: same framework, different shape
+
+## If You Want a Model (cont.)
+
+[What the course data prints, with predictor the hour of the day]{.eyebrow}
+
+::: {.wrap-output}
+```
+Call:
+lm(formula = outcome ~ predictor, data = analysis)
+
+Residuals:
+   Min     1Q Median     3Q    Max
+-28.61 -21.56 -12.43   5.82 471.60
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept) 28.37877    0.43600  65.088   <2e-16 ***
+predictor    0.05360    0.03273   1.637    0.102
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 41.18 on 35261 degrees of freedom
+  (4 observations deleted due to missingness)
+Multiple R-squared:  7.603e-05,	Adjusted R-squared:  4.767e-05
+F-statistic: 2.681 on 1 and 35261 DF,  p-value: 0.1016
+```
+:::
 
 ## Reporting a Chi-Square
 

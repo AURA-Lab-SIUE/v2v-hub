@@ -242,6 +242,68 @@ setup()
 - Red under Required is the one that needs me
 - Then open the Command Palette and run **Check my setup**. It runs the same checklist, and its **Install what is missing** action installs any package it flags
 
+## What "Working" Looks Like (cont.)
+
+[What setup() printed on one computer with everything installed, part 1]{.eyebrow}
+
+::: {.wrap-output}
+```
+v2v 0.3.9 loaded.
+  setup()  checks that R, Quarto and Git are ready
+  ?v2v     lists what this package gives you
+
+── V2V toolchain check ─────────────────────────────────────────
+
+── R ──
+
+✔ R 4.5.2
+
+── Required R packages ──
+
+✔ cli 3.6.5
+✔ dplyr 1.1.4
+✔ ggplot2 4.0.1
+✔ irr 0.85
+✔ knitr 1.50
+✔ rlang 1.1.6
+✔ tibble 3.3.0
+✔ usethis 3.2.1
+✔ tidyverse 2.0.0
+✔ rmarkdown 2.30
+✔ remotes 2.5.0
+```
+:::
+
+## What "Working" Looks Like (cont.)
+
+[What setup() printed on one computer with everything installed, part 2]{.eyebrow}
+
+```{=html}
+<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
+```
+
+::: {.wrap-output}
+```
+── Suggested R packages ──
+
+✔ quarto 1.5.1
+
+── VS Code ──
+
+✔ languageserver 0.3.16
+✔ httpgd 2.1.4
+
+── Command-line tools ──
+
+✔ Quarto CLI ('C:\PROGRA~1\Quarto\bin\quarto.exe')
+✔ Git ('C:\PROGRA~1\Git\mingw64\bin\git.exe')
+
+── Result ──
+
+✔ Everything the course needs is installed.
+```
+:::
+
 ## When It Breaks
 
 - **Red text in R is not automatically an error.** R prints ordinary progress in red, so read the last line, not the color
@@ -345,6 +407,24 @@ Look at the rows before reading on.
 ```r
 renv::init()
 ```
+
+## Lock the Versions (cont.)
+
+[What renv::init() printed in a new, empty project]{.eyebrow}
+
+::: {.wrap-output}
+```
+The following package(s) will be updated in the lockfile:
+
+# CRAN ---------------------------------------------------------
+- renv   [* -> 1.1.5]
+
+The version of R recorded in the lockfile will be updated:
+- R      [* -> 4.5.2]
+
+- Lockfile written to "…/renv.lock".
+```
+:::
 
 ## When to Lock Them
 

@@ -132,6 +132,28 @@ channels <- read_csv("data/channels.csv")
 
 - One row per thing you label (a channel, an account, an outlet), one column for the key, and one column per label
 
+## Step 2, Your Own Lookup Table (cont.)
+
+[What read_csv() printed for the course's example lookup table saved as data/channels.csv]{.eyebrow}
+
+```{=html}
+<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
+```
+
+::: {.wrap-output}
+```
+Rows: 50 Columns: 6
+── Column specification ────────────────────────────────────────
+Delimiter: ","
+chr (4): channel, main_game, channel_type, viewer_band
+dbl (1): median_viewers
+lgl (1): is_gaming
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+```
+:::
+
 ## Exercise: Trace a Channel With No Category {.discuss}
 
 Two channels have no `game` recorded in any snapshot. Use Chapter 11, [Labeling gaming and non-gaming](https://aura-lab.siue.edu/v2v/chapters/chapter11.html#labeling-gaming-and-non-gaming).
@@ -166,6 +188,8 @@ Two channels have no `game` recorded in any snapshot. Use Chapter 11, [Labeling 
 analysis <- chat_streams %>%
   left_join(channels, by = "channel")
 ```
+
+- It prints nothing; the joined table is saved under the name `analysis`
 
 - `left_join()` keeps every row of `chat_streams`, attaches each channel's five label columns, and names the result `analysis`
 

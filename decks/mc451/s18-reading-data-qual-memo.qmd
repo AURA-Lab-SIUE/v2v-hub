@@ -130,6 +130,33 @@ chat %>%
   filter(str_detect(message, "@"))
 ```
 
+## Hunting Your Own Edge Cases (cont.)
+
+[What the block printed on the course chat data, with "@"]{.eyebrow}
+
+```{=html}
+<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
+```
+
+::: {.wrap-output}
+```
+# A tibble: 3,360 × 5
+       id channel    sender          message                date
+    <int> <chr>      <chr>           <chr>                 <dbl>
+ 1   2803 xqcow      laserfruit      @xQcOW PLAY JACKBO… 1.54e12
+ 2  59516 xqcow      stolesomelemons WORLD OF LIGHT TRA… 1.54e12
+ 3  99650 xqcow      xilefyt         @xQcOW Play Citade… 1.54e12
+ 4 128884 bobross    jumpyfishv2     @Greninja110 unles… 1.54e12
+ 5 143305 forsen     cornholio_      @forsen NICE FORSAN 1.54e12
+ 6 250890 bobross    mikestirner     @xyParadox lol ok   1.54e12
+ 7 278278 xqcow      giinko          @QUOTE_WHEN_XQC_GO… 1.54e12
+ 8 337603 perrkz     kocunar1960     @gammelgamer3 yes … 1.54e12
+ 9 338187 sodapoppin ifartedecksdee  @Greekgodx <3       1.54e12
+10 339343 sodapoppin hubschraubbaer  @Greekgodx HYPERS … 1.54e12
+# ℹ 3,350 more rows
+```
+:::
+
 ## The Qualitative Memo
 
 - Write 200 to 300 words on the patterns you observed while watching your source

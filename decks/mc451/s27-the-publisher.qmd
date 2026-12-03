@@ -46,6 +46,7 @@ analysis <- read_rds("data/twitch_analysis.RDS")
 ```
 
 - That line goes once, into the `setup` chunk at the top of `03-results.qmd`
+- It prints nothing; the table is now loaded under the name `analysis`
 
 ## What a Finished Study Holds
 
@@ -77,46 +78,55 @@ Nothing is typed by hand, so nothing can fall out of date.
 
 ## Numbers Computed Inline
 
+[Chapter 14 starter, Step 7]{.eyebrow}
+
+::: {.wrap-output}
 ```markdown
-The analysis dataset held `r nrow(analysis)`
-coded messages, of which `r n_labeled` carried
-a gaming-status label.
+The analysis dataset held `r format(nrow(analysis), big.mark = ",")` messages,
+of which `r format(nrow(drop_na(analysis, channel_type)), big.mark = ",")`
+carried a channel type.
 ```
+:::
 
-- `n_labeled` comes from a chunk above the sentence:
+- In the rendered paper, with the course data:
 
-```r
-n_labeled <- analysis %>%
-  filter(!is.na(is_gaming)) %>%
-  nrow()
-```
+> The analysis dataset held 35,267 messages, of which 34,766 carried a channel type.
 
-- Those backtick expressions become the actual counts in the rendered report
 - Add a hundred messages to the data, re-render, and the sentence updates itself
 
 ## Figures Produced, Not Pasted
 
+[Chapter 14 starter, Step 8]{.eyebrow}
+
+::: {.wrap-output}
 ```r
-#| label: fig-msglen
+#| label: fig-length
 #| echo: false
 #| fig-cap: "Message length by channel type."
-#| fig-alt: "YOUR TURN: what this chart shows."
 analysis %>%
-  filter(!is.na(is_gaming)) %>%
-  ggplot(aes(x = message_length, fill = is_gaming)) +
+  filter(!is.na(channel_type), message_length <= 200) %>%
+  ggplot(aes(x = message_length, fill = channel_type)) +
   geom_histogram(binwidth = 5) +
-  v2v::theme_v2v()
+  scale_fill_v2v() +
+  labs(x = "Characters per message", y = "Messages", fill = "Channel type") +
+  theme_v2v()
 ```
+:::
 
-The histogram is a chunk that redraws itself on every render. `echo: false` hides the code
-and shows only the plot.
+- `echo: false` hides the code and shows only the plot
+
+## Figures Produced, Not Pasted (cont.)
+
+[The template, rendered with the course data]{.eyebrow}
+
+![](images/template-rendered-results.png){.r-stretch fig-alt="The Results page of the rendered White Paper template in a web browser. On the left, the chapter list: Abstract, 1 Introduction, 2 Methods, 3 Results, 4 Discussion, Reflection, References, and Appendices with A Codebook. In the middle, the heading 3 Results, the sentence The analysis dataset held 35,267 messages, of which 34,766 carried a channel type, and a histogram of characters per message from 0 to 200, gaming channels in blue far taller than non-gaming in orange, both peaking under 10 characters, captioned Figure 3.1: Message length by channel type. Below it, the sentence Figure 3.1 shows how long messages run in each kind of channel."}
 
 ## Example: The Typed Number
 
 - A draft sentence, typed by hand: "Non-gaming messages averaged 33.7 characters; gaming messages averaged 28.5"
 - Next week the data gain 200 more coded messages
 - Both averages may now be wrong, and nothing in the report warns you
-- Written inline, like the `nrow(analysis)` sentence two slides back, both numbers update on the next render
+- Written inline, like the sentence on the Numbers Computed Inline slide, both numbers update on the next render
 
 ## Why a Reproducible Report Matters
 
@@ -280,27 +290,38 @@ and shows only the plot.
 
 ## The Pre-Flight Checks
 
+[What it printed for the template with the course data, up to the question; render lines cut at …]{.eyebrow}
+
 ```r
 v2v::deploy_portfolio(project)
 ```
 
+```{=html}
+<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
 ```
-── Pre-flight checks ──
+
+::: {.wrap-output}
+```
+── Pre-flight checks ───────────────────────────────────────────
 ℹ No renv.lock found - skipping renv check
 ✔ no uncommitted changes
-✔ _quarto.yml valid
-──────────────────────
-✔ Rendering 9 pages
-Publish to GitHub Pages? [y/N] y
-✔ Publishing to GitHub Pages
-ℹ Published to https://your-username.github.io/your-repository/
-✔ Portfolio live on GitHub Pages.
+✔ _quarto.yml found in '…white-paper'
+✔ quarto R package installed
+────────────────────────────────────────────────────────────────
+ℹ Rendering 8 pages
+…
+✔ Rendering 8 pages [1m 12.1s]
+
+Publish to GitHub Pages? [y/N]
 ```
+:::
+
+- Type `y` and press **Enter** to publish; it ends with `Portfolio live on GitHub Pages.`
 
 ## The Pre-Flight Checks (cont.)
 
 - Commit and push first, or the second check stops you ([Commit and Push with Git](https://aura-lab.siue.edu/v2v-hub/guides/mc451/12-commit-and-push-with-git.html))
-- Three checks run first. Only if none fails does the book render
+- The checks run first. Only if none fails does the book render
 - It publishes only after you click in the R terminal, type `y`, and press **Enter**
 - The renv check is skipped here because the course scaffold has no `renv.lock`
 

@@ -199,6 +199,7 @@ None of these tools costs money. Setup walkthroughs are on the course site.
 This is a full analysis, start to finish:
 
 ```r
+library(tidyverse)
 library(v2v)
 chat <- twitch_chat()
 
@@ -210,6 +211,35 @@ chat %>%
 
 Read it out loud: take the chat data, group it by channel, count the messages, and sort from
 most to least. **Code is instructions in order, and that is all it is.**
+
+## What R Looks Like (cont.)
+
+[What the last command printed]{.eyebrow}
+
+```{=html}
+<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
+```
+
+::: {.wrap-output}
+```
+# A tibble: 50 × 2
+   channel         messages
+   <chr>              <int>
+ 1 animeilluminati     1000
+ 2 asmongold           1000
+ 3 bobross             1000
+ 4 bustaj              1000
+ 5 chemicaldragoon     1000
+ 6 clintstevens        1000
+ 7 crayator            1000
+ 8 cuppcaake           1000
+ 9 dakotaz             1000
+10 danteh              1000
+# ℹ 40 more rows
+```
+:::
+
+- Every channel in the course data has 1,000 messages, so the sort leaves them in alphabetical order
 
 ## What Quarto Gives You
 
