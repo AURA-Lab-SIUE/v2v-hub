@@ -310,7 +310,7 @@ carried a channel type.
 #| label: fig-length
 #| echo: false
 #| fig-cap: "Message length by channel type."
-#| fig-alt: "A histogram of message length by channel type: most messages run under 25 characters, and gaming messages far outnumber non-gaming ones."
+#| fig-alt: "Histogram: most messages in both channel types run under 25 characters."
 analysis %>%
   filter(!is.na(channel_type), message_length <= 200) %>%
   ggplot(aes(x = message_length, fill = channel_type)) +
