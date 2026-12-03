@@ -61,6 +61,15 @@ format:
 | `index.qmd` and `references.qmd` | Abstract and references |
 | `05-reflection.qmd` | Reflection |
 
+## What a Render Looks Like
+
+[[No Man's Sky White Paper](https://aura-lab-siue.github.io/no-mans-sky-white-paper/)]{.eyebrow}
+
+- A finished paper, built from the White Paper template
+- Your render should look like it: a website with a PDF download
+- Its tables and figures carry numbers, such as Table 3.1
+- Its [project repository](https://github.com/AURA-Lab-SIUE/no-mans-sky-white-paper) shows the files behind it
+
 ## Introduction, 30 Points
 
 - **Full points:** the question and why it is worth asking, set in the literature
