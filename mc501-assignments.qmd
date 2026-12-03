@@ -496,6 +496,8 @@ The final deliverable: your study written up in IMRaD, rendered to PDF, publishe
 
 **Template:** [white-paper-mc501.zip](starters/white-paper-mc501.zip), your White Paper and the poster, already laid out as a set of files, one for each rubric row, with a note in each on what goes there. Unzip it into your workspace's top folder; Step 2 of the worksheet below walks each click.
 
+**Example:** [the No Man's Sky White Paper](https://aura-lab-siue.github.io/no-mans-sky-white-paper/), a finished paper built from this template and published the same way yours will be. Compare your own render against it: the website, its PDF download, and the numbered tables and figures. Its [project repository](https://github.com/AURA-Lab-SIUE/no-mans-sky-white-paper) shows the files behind it, including the pre-registration its Methods cites by commit.
+
 **Worksheet:** [14-publishing-your-paper.qmd](starters/14-publishing-your-paper.qmd){download="14-publishing-your-paper.qmd"}, run in class, takes your project from Results to a live site.
 
 **Poster:** [Build Your Conference Poster](guides/mc501/18-build-your-conference-poster.md) walks through the 48 by 36 inch slide, the QR code to your site, and the PDF.

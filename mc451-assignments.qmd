@@ -521,6 +521,8 @@ The final deliverable: your study written up in IMRaD, reporting the quantitativ
 
 **Template:** [white-paper-mc451.zip](starters/white-paper-mc451.zip), your White Paper as a set of files, one for each rubric row, with a note in each on what goes there. Unzip it into your workspace's top folder; Step 2 of the worksheet below walks each click.
 
+**Example:** [the No Man's Sky White Paper](https://aura-lab-siue.github.io/no-mans-sky-white-paper/), a finished paper built from the White Paper template and published the same way yours will be. Compare your own render against it: the website, its PDF download, and the numbered tables and figures. It was built from the MC 501 template, which has the same files as yours and renders the same way; some section headings differ, so follow your own template's headings. Its [project repository](https://github.com/AURA-Lab-SIUE/no-mans-sky-white-paper) shows the files behind it.
+
 **Worksheet:** [14-publishing-your-paper.qmd](starters/14-publishing-your-paper.qmd){download="14-publishing-your-paper.qmd"}, run in class, takes your project from Results to a live site.
 
 **How-to:** [Render a Quarto document](guides/mc451/11-render-a-quarto-document.md), [Commit and push](guides/mc451/12-commit-and-push-with-git.md), and [Publish your site](guides/mc451/13-publish-your-site.md) step-by-step guides.
