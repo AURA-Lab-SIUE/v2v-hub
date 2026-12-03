@@ -166,7 +166,7 @@ analysis %>%
     - The codebook, the sampling record, and the wrangling log are documents too
 - They become chapters of one Quarto book, not one enormous file
 - `_quarto.yml` lists the chapters in order: the five section files, the references, and your codebook as an appendix
-- Rendering the project builds every chapter into one website and one PDF: Step 10 of the Chapter 14 starter file runs it
+- Rendering the project builds every chapter into one website and one PDF: Step 10 of the Chapter 14 starter file, **Check the PDF before you commit**, runs it
 
 ## Publishing Is More Than a Paper
 

@@ -160,39 +160,6 @@ nrow(analysis)                                   # one row per message
 - It **renders**: it runs every chunk and builds the finished page
 - Get `index.qmd` rendering first, even if it is mostly headings
 
-## Render the Whole Paper
-
-[Chapter 14 starter, Steps 10 and 11]{.eyebrow}
-
-```r
-quarto::quarto_render(project)
-
-browseURL(file.path(project, "docs", "white-paper.pdf"))
-```
-
-- The first line builds every chapter into the website and the PDF
-- The second opens the PDF, which is what you upload
-
-## Render the Whole Paper (cont.)
-
-[What the render printed for the template with the course data, its last lines]{.eyebrow}
-
-```
-Rendering PDF
-running lualatex - 1
-  This is LuaHBTeX, Version 1.22.0 (TeX Live 2025)
-   restricted system commands enabled.
-
-running lualatex - 2
-  This is LuaHBTeX, Version 1.22.0 (TeX Live 2025)
-   restricted system commands enabled.
-
-
-Output created: docs\index.html
-```
-
-- A `docs` folder appears inside `white-paper`, holding `white-paper.pdf`
-
 ## Where the 200 Points Sit
 
 - **Introduction and framing:** 25

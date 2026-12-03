@@ -1,6 +1,6 @@
 # Publish Your Site
 
-Render your project and put it live on GitHub Pages, after three checks that catch the common failures.
+Render your project and put it live on GitHub Pages, after four checks that catch the common failures.
 
 ## Steps
 
@@ -29,9 +29,12 @@ To read what the command does before you run it, put your cursor on `deploy_port
 ── Pre-flight checks ──
 ℹ No renv.lock found - skipping renv check
 ✔ no uncommitted changes
-✔ _quarto.yml valid
+✔ _quarto.yml found in '…\twitch-portfolio'
+✔ quarto R package installed
 ──────────────────────
-✔ Rendering 9 pages
+ℹ Rendering 8 pages
+…
+✔ Rendering 8 pages
 Publish to GitHub Pages? [y/N] y
 ✔ Publishing to GitHub Pages
 ℹ Published to https://your-username.github.io/your-repository/
@@ -42,4 +45,4 @@ The first line is normal: the course scaffold has no `renv.lock` file, so the re
 
 ## If it does not work
 
-If a check fails, fix that one thing and run the command again. **_quarto.yml** failing means the name in the quotes does not match your project folder: check its spelling in the Explorer. **no uncommitted changes** failing means you have work to commit and push (guide 12).
+If a check fails, fix that one thing and run the command again. **`_quarto.yml found`** failing means the name in the quotes does not match your project folder: check its spelling in the Explorer. **no uncommitted changes** failing means you have work to commit and push (guide 12).

@@ -230,10 +230,11 @@ below the sentence. It has to come first.
 **If you see `cannot open the connection` in the preview,** the data line in the setup chunk
 does not match where the file is. Compare it with the line from Step 5, which worked.
 
-## Step 10: Render the whole paper
+## Step 10: Check the PDF before you commit
 
-Preview shows one chapter. Rendering builds every chapter into the website and the PDF in one
-pass. Close the preview pane first.
+Preview shows one chapter. This step builds every chapter into the website and the PDF in one
+pass, so you can read the whole paper before you commit. It does not publish; Step 13 does.
+Close the preview pane first.
 
 ```{r}
 quarto::quarto_render(project)
@@ -289,8 +290,8 @@ press Enter. If a GitHub sign-in window opens, sign in; it is the same sign-in a
 push.
 
 **What you should see:** under **Pre-flight checks**, green check marks beside `no uncommitted
-changes` and `_quarto.yml valid` (the line saying no `renv.lock` was found is normal), a render,
-then `Publishing to GitHub Pages` and last `Portfolio live on GitHub Pages.`
+changes`, `_quarto.yml found`, and `quarto R package installed` (the line saying no
+`renv.lock` was found is normal), a render, then `Publishing to GitHub Pages` and last `Portfolio live on GitHub Pages.`
 
 **If you see `uncommitted changes detected`,** the files listed under it are saved but not
 committed. Do Step 12 again, then this step.
