@@ -129,7 +129,7 @@ nrow(analysis)                                   # one row per message
 [What the course data prints]{.eyebrow}
 
 ```{=html}
-<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow-x: hidden; }</style>
+<style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
 ```
 
 ::: {.wrap-output}
