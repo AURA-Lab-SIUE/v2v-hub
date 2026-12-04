@@ -160,6 +160,15 @@ nrow(analysis)                                   # one row per message
 - It **renders**: it runs every chunk and builds the finished page
 - Get `index.qmd` rendering first, even if it is mostly headings
 
+## What a Render Looks Like
+
+[[No Man's Sky White Paper](https://aura-lab-siue.github.io/no-mans-sky-white-paper/)]{.eyebrow}
+
+- A finished paper, built from the White Paper template
+- Your render should look like it: a website, and white-paper.pdf in the docs folder
+- Its tables and figures are numbered, such as Table 3.1
+- Its [project repository](https://github.com/AURA-Lab-SIUE/no-mans-sky-white-paper) shows the files behind it
+
 ## Where the 200 Points Sit
 
 - **Introduction and framing:** 25
