@@ -41,3 +41,5 @@ If Git asks who you are, run these two lines in the terminal with your own name 
 git config --global user.name "Your Name"
 git config --global user.email "you@example.com"
 ```
+
+Type them in a terminal (in the menu bar at the top, **Terminal**, then **New Terminal**) and use an email address attached to your GitHub account, as the [Git setup step in the workspace guide](../../resources/workspace-setup.html#before-your-first-commit-tell-git-who-you-are) explains.
