@@ -274,6 +274,12 @@ write a message such as `Results chapter and first full render`, click **Commit*
 Your commit includes the project's `.gitignore`, which Quarto edits on the first render, and
 the `docs` folder. Commit both.
 
+This same commit and push is how you send your full coded dataset, the White Paper's dated
+step: save your coding sheet in the `data` folder first, and it goes up with everything else.
+That step does not need Step 13. The guide *Commit and Push with Git* shows each click:
+[MC 451](https://aura-lab.siue.edu/v2v-hub/guides/mc451/12-commit-and-push-with-git.html)
+or [MC 501](https://aura-lab.siue.edu/v2v-hub/guides/mc501/12-commit-and-push-with-git.html).
+
 **What you should see:** the Source Control panel empties, and the files appear on your
 repository's page on GitHub.
 
