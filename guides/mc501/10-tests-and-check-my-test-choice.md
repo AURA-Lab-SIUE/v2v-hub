@@ -45,7 +45,7 @@ A message appears at the bottom right of VS Code. For the example's second quest
 
 Had the t-test been chosen for the third question, where `threat` has three groups, the message would say what is missing without naming the answer:
 
-> Does not fit. A t-test needs a number for the outcome and a category with exactly two groups. You have a number compared across a category with three or more groups.
+> Does not fit. In this course: a t-test needs a number for the outcome and a category with exactly two groups. In general: a t-test always compares two means at a time (two groups, or one group against a fixed value), so it cannot take a third group or a number as the predictor. You have a number compared across a category with three or more groups.
 
 **Check:** run it once for each of your four tests, and fix any that do not fit before you go on. The example's four are a chi-square test, a Welch t-test, a one-way ANOVA, and a linear regression, and all four fit.
 
