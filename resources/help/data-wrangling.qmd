@@ -311,6 +311,16 @@ column the join is adding, because `analysis` does not have it yet. Either one m
 - The row count went up: the coding sheet has the same `id` twice.
 - The coded rows add to fewer than 30: an `id` in your coding sheet no longer matches a message.
   Check that the `id` column was not changed when you saved.
+- The last table has a row in it: that `id` belongs to a real message, but not one of your
+  thirty, so its code landed on the wrong message. The counts above can still look right. In the
+  **R (AURA)** terminal, type `coding_sample %>% anti_join(codes, by = "id")` and press **Enter**.
+  It prints the `id` that belongs in its place. Open `coding-form.csv`, type that `id` over the
+  wrong one, and save the file the way you did in [Task 0.3](#task-0-3). Then click **Run Cell**
+  on Task 5.1, Task 5.2, the gray box under **Task 4.2**, and this one. It worked when the last
+  table reads `# A tibble: 0 × 2`.
+- R says `object 'coding_sample' not found`: click **Run Cell** on the Task 0.1 chunk, which
+  draws the same thirty again, and then on this one. It worked when R prints the three results
+  with no error.
 - `names(analysis)` lists `reaction_only.x` and `reaction_only.y`: the join ran twice. Click
   **Run Cell** on the gray box under **Task 4.2**, which builds `analysis` again, and then on
   this one.
