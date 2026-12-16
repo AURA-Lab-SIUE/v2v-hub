@@ -510,6 +510,8 @@ The final deliverable: your study written up in IMRaD, reporting the quantitativ
 
 **Example:** [the No Man's Sky White Paper](https://aura-lab-siue.github.io/no-mans-sky-white-paper/), a finished paper built from the White Paper template and published the same way yours will be. Compare your own render against it: the website, [its PDF](https://aura-lab-siue.github.io/no-mans-sky-white-paper/white-paper.pdf), and the numbered tables and figures. It was built from the MC 501 template, which has the same files as yours and renders the same way; some section headings differ, so follow your own template's headings. Its [project repository](https://github.com/AURA-Lab-SIUE/no-mans-sky-white-paper) shows the files behind it.
 
+**How-to:** the [White Paper walkthrough](https://siue.yuja.com/V/PlayList?node=78276379&a=905713759) videos, seven steps from setting up your workspace to opening your live site.
+
 <details class="syl-policy">
 <summary>What to submit, and the rubric</summary>
 
