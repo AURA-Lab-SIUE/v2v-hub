@@ -487,6 +487,8 @@ The final deliverable: your study written up in IMRaD, rendered to PDF, publishe
 
 **How-to:** the [White Paper walkthrough](https://siue.yuja.com/V/PlayList?node=78276379&a=905713759) videos, seven steps from setting up your workspace to opening your live site.
 
+**Video 1's `.gitignore` lines** fit the example paper's data. In your own `.gitignore` file (not in R), leave out the `mod05-E02` and `nms` lines, keep the two `derived` lines, and add a line for your own data file only if it came with terms that bar sharing it.
+
 <details class="syl-policy">
 <summary>What to submit, and the rubric</summary>
 
