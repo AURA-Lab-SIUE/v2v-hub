@@ -191,6 +191,13 @@ from the **Source Control** panel, because both run the same Git underneath. It 
 two commands in **Before your first commit** above have not been run yet on this computer.
 Run them, then commit again. Nothing you wrote is lost.
 
+If the message still appears when you publish from R, click **R Interactive** in the list on the right of the **Terminal** panel (the one along the bottom of VS Code) and type these two lines there, with your own name and email, keeping every quote mark, and press Enter after each:
+
+```r
+system('git config --global user.name "Your Name"')
+system('git config --global user.email "you@siue.edu"')
+```
+
 ### VS Code opened the wrong folder
 
 Use **File > Open Folder** and select the workspace folder you cloned, not a parent folder above it.
