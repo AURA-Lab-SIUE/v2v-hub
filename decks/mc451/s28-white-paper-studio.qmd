@@ -167,7 +167,7 @@ Which parts of the Results row does this sentence miss?
 - **Full points:** it renders from source to PDF with no errors
 - Every figure, table, and number comes from the code
 - It is live at a public address
-- **Where points go:** one number typed into the prose instead of produced by the code
+- **Where points go:** one number typed into the prose instead of produced by the code, except the test sentence's numbers, which may be typed
 - **Where more go:** several typed numbers, or a figure pasted in
 - How to publish: [Publish Your Site](https://aura-lab.siue.edu/v2v-hub/guides/mc451/13-publish-your-site.html)
 
