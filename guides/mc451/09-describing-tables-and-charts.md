@@ -403,7 +403,9 @@ ggsave("figures/rating-by-threat.png", fig_rating_threat,
 
 ### Chart 3: how one number column spreads out
 
-A histogram splits a number column into bins and draws one bar per bin, as tall as the number of values in it. `binwidth = 0.5` makes each bin half a point wide, and `boundary = 0` starts the bins on whole and half numbers (7 to 7.5, 7.5 to 8), which are easier to read ([geom_histogram() on the ggplot2 cheat sheet](../../resources/cheat-sheets/ggplot2.html#geom_histogram-the-shape-of-one-number)):
+A histogram splits a number column into bins and draws one bar per bin, as tall as the number of values in it. `binwidth = 0.5` makes each bin half a point wide, and `boundary = 0` starts the bins on whole and half numbers (7 to 7.5, 7.5 to 8), which are easier to read ([geom_histogram() on the ggplot2 cheat sheet](../../resources/cheat-sheets/ggplot2.html#geom_histogram-the-shape-of-one-number)).
+
+Half a point suits a rating from 1 to 10. If your column holds large counts, such as views or streams, type `geom_histogram(bins = 30) +` in place of the `geom_histogram()` line below, and take `in bins half a point wide` out of the `x` label. Bins half a point wide on numbers in the millions print a warning and draw no bars.
 
 ```r
 fig_rating_hist <- episodes %>%

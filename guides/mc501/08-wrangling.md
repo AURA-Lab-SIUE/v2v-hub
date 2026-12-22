@@ -102,7 +102,7 @@ The following object is masked from ‘package:janitor’:
 
 ## Step 2: Load your coding sheet under a name you choose
 
-The name on the **left** of `<-` is yours to pick: it is what you call this table in every later line. The example calls its coding sheet `coded`. The file name inside the quotes is **your** file's name, exactly as the Explorer shows it under `data`, with `data/` in front. See [read_csv() on the readr cheat sheet](../../resources/cheat-sheets/readr.html#read_csv-read-a-.csv-into-a-table).
+The name on the **left** of `<-` is yours to pick: it is what you call this table in every later line. The example calls its coding sheet `coded`. The file name inside the quotes is **your** file's name, exactly as the Explorer shows it under `data`, with `data/` in front. To get it without typing, right-click the file under `data` (on a Mac, Control-click or click with two fingers), select **Copy Relative Path**, and paste it between the quotes. On Windows, what you paste has a `\`, as in `data\episode-codes.csv`: change each `\` to `/`, because R does not read `\` as a folder. If you miss one, R may say `unrecognized escape in character string`. See [read_csv() on the readr cheat sheet](../../resources/cheat-sheets/readr.html#read_csv-read-a-.csv-into-a-table).
 
 ```r
 coded <- read_csv("data/episode-codes.csv")
@@ -395,6 +395,21 @@ coded %>%
 
 Zero is what you want. A number above zero means some keys in your coding sheet are spelled differently in your second table: usually capitals, a space, or a typo. Drop the `nrow()` line to see which rows they are.
 
+**If Check 1 shows more rows than before,** your second table may have more than one row for each key. A table of songs with one row for each song in each month does this: matched by song alone, each video gets a row for every month of its song. Name both columns, in the join and in Check 2 (`songs`, `song_title`, and `month` stand for your own table and columns):
+
+```r
+coded_songs <- coded %>%
+  left_join(songs, by = join_by(song_title, month))
+```
+
+```r
+coded %>%
+  anti_join(songs, by = join_by(song_title, month)) %>%
+  nrow()
+```
+
+Both tables need both columns, with the same names and with the values written the same way, such as `2026-06`. If Step 6b dropped the second one from your second table, add it to the `select()` line there and run that line again first. Check 1 then shows your own row count again, and Check 2 shows `0`.
+
 **The R Companion shortcut, once you have typed it yourself:** **AURA: Write R code**, then under **R2 Data**, **Join two tables by a shared column**. Answer its three questions (the table you keep every row of: `coded`; the table you take columns from: `seasons`; the shared column: type `season_title`), then select **Keep every row of coded**. It writes this same `left_join()` with both checks, and names the result `coded_seasons`.
 
 **In the worksheet (Twitch):** Part 4 has two joins. Task 4.1 matches each message to its stream by channel and nearest earlier time (R Companion: **Join two tables by a key and nearest earlier time (left_join)**): `[1] 35267`, then `FALSE` `35256` and `TRUE` `11`. Task 4.2 joins the channel labels by `channel` (R Companion: **Label each channel by its top category**, then **Join the channel labels onto the messages**). Task 5.3 joins your codes by `id`: `[1] 35267`, your coded rows adding to `30`, and `NA` with `35237`.
@@ -627,7 +642,7 @@ The line you ran tells R to open a file inside the folder named `data` in your c
 1. **Close every folder in the Explorer.** Under the word **EXPLORER** at the top of this list, a line in capital letters shows the name of your course workspace. Do not click that line. Below it, each folder has a small arrow in front of its name. The arrow points right, like `>`, when the folder is closed, and points down, like `v`, when it is open. Click the name of every folder whose arrow points down, so that every arrow points right. Every folder is now closed, and the list is short. You should see `03_Project`, `04_Resources`, and `README.md` in it. If those three are not in the short list, VS Code has a different folder open: open your course workspace with [guide 02](02-open-your-course-workspace.md), then start this check again.
 2. **Look for `data` in the short list.** If no line reads `data`, make the folder with steps 3 and 4 of [Before you start](#before-you-start-put-both-files-in-your-data-folder), then come back to check 3.
 3. **Find out whether your file is inside `data`.** Your file's name is the same as, or close to, the name after `data/` in your red message. Read the short list, with `data` still closed. If your file's name is in it, the file is outside `data`: drag its name onto the word `data` and let go, and if a box asks whether to move it, select **Move**. Then click the word `data` once, so that its arrow points down. The names that appear right below `data` when you click are the files inside it. You should see your file's name among them. If it is not there, bring it in from Downloads with steps 5 to 8 of [Before you start](#before-you-start-put-both-files-in-your-data-folder), using your file where those steps name the example files, then come back here and run your line again.
-4. **Compare the two names, letter by letter.** One is your file's name below `data` in the Explorer. The other is in `wrangle.R`, the file you type your lines into: in the line you ran, it is the part between `data/` and the next quote mark. Every letter, every `-` and `_`, every capital letter, and the ending `.csv` must be the same in both. If they differ, retype that part of your line to match the Explorer, and leave `"data/` in front of it as it is.
+4. **Compare the two names, letter by letter.** One is your file's name below `data` in the Explorer. The other is in `wrangle.R`, the file you type your lines into: in the line you ran, it is the part between `data/` and the next quote mark. Every letter, every `-` and `_`, every capital letter, and the ending `.csv` must be the same in both. If they differ, retype that part of your line to match the Explorer, and leave `"data/` in front of it as it is. Or paste it again with **Copy Relative Path**, as in Step 2. On Windows, a `\` left in the line can print this same red message, so change each `\` to `/`.
 
 **The same red message after all four checks?** Then email your instructor a picture of the whole VS Code window, with the list on the left and the red message at the bottom both showing (a photo taken with your phone is fine).
 
