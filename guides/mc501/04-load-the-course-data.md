@@ -2,7 +2,7 @@
 
 Write the commented code that loads the tidyverse, the course package, and the Twitch data, then run it.
 
-Prefer to watch first? The walkthrough video [Wrangling and the reliability grid](https://siue.yuja.com/V/Video?v=17490319&a=95173025) shows these steps.
+Prefer to watch first? The wrangling part of this walkthrough video shows these steps: [Load and wrangle the course data](https://siue.yuja.com/V/Video?v=17490319&a=95173025). The same video has a part on reliability, and that part shows an older menu. To compare your two rounds of coding, follow [Guide 07: Check Your Reliability in R](07-reliability-grid.md) instead.
 
 ## Steps
 

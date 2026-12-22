@@ -93,6 +93,11 @@ the same steps on another dataset:
 [Describing Data risks guide](../risks/describing-data.qmd) shows the traps on this job.
 The walkthrough video [Describing data](https://siue.yuja.com/V/Video?v=17490672&a=193714265) shows the same steps.
 
+When you describe your own data and one of your columns is a count, such as views or votes, use the
+guide *Describe a Coded Category Against Counts and Source Measures*:
+[MC 451](../../guides/mc451/16-describe-counts-and-source-measures.md) or
+[MC 501](../../guides/mc501/16-describe-counts-and-source-measures.md).
+
 ### Setup {#setup}
 
 The chunk loads the table you saved in Data Wrangling. With the instructor's codes the two coded

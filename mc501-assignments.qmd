@@ -113,7 +113,7 @@ Download the [Syllabus Contract (PDF)](resources/Syllabus_Contract_MC501.pdf), f
 
 **25 points. Due Monday, September 7, 11:59 PM.** *(Week 2)*
 
-Create a professional GitHub account with:
+Create a professional GitHub account with a username, a photo, and a short introduction to you and your research.
 
 <details class="syl-policy">
 <summary>Full requirements</summary>
@@ -129,7 +129,7 @@ Create a professional GitHub account with:
 
 **50 points. Due Monday, September 21, 11:59 PM.** *(Week 4)*
 
-Meet with a SIUE librarian to identify and evaluate a data archive for your research project. **You arrange this meeting yourself; no librarian visits MC 501.** You meet ours in **MC 500**. If you need more than that, book a subject librarian at [Lovejoy Library](https://www.siue.edu/lovejoy-library/). Write a report documenting:
+Meet with a SIUE librarian to identify and evaluate a data archive for your research project. **You arrange this meeting yourself; no librarian visits MC 501.** You meet ours in **MC 500**. If you need more than that, book a subject librarian at [Lovejoy Library](https://www.siue.edu/lovejoy-library/). Write a report with the four parts listed under **Full requirements**.
 
 <details class="syl-policy">
 <summary>Full requirements</summary>
@@ -393,7 +393,7 @@ Design your sampling strategy (search terms, date range, method) and pilot test 
 
 **Help page:** [Data Wrangling worksheet help](resources/help/data-wrangling.qmd). Help for each task in the worksheet: what each blank needs, where to click in VS Code, and what to do when R prints an error. It also holds the key terms.
 
-**How-to:** [Load the course data](guides/mc501/04-load-the-course-data.md), [Code data in the data viewer](guides/mc501/05-data-viewer-and-coding-columns.md), and [Wrangling](guides/mc501/08-wrangling.md) step-by-step guides, and the [Wrangling and the reliability grid](https://siue.yuja.com/V/Video?v=17490319&a=95173025) walkthrough video.
+**How-to:** [Load the course data](guides/mc501/04-load-the-course-data.md), [Code data in the data viewer](guides/mc501/05-data-viewer-and-coding-columns.md), and [Wrangling](guides/mc501/08-wrangling.md) step-by-step guides, and the wrangling part of the [Load and wrangle the course data](https://siue.yuja.com/V/Video?v=17490319&a=95173025) walkthrough video.
 
 </details>
 
@@ -430,7 +430,7 @@ Design your sampling strategy (search terms, date range, method) and pilot test 
 
 **Help page:** [Describing Data worksheet help](resources/help/describing-data.qmd). Help for each task in the worksheet: what each blank needs, where to click in VS Code, and what to do when R prints an error. It also holds the key terms.
 
-**How-to:** [Tables and charts](guides/mc501/09-describing-tables-and-charts.md) step-by-step guide, and the [Describing data](https://siue.yuja.com/V/Video?v=17490672&a=193714265) walkthrough video.
+**How-to:** the [Tables and charts](guides/mc501/09-describing-tables-and-charts.md) and [Describe a coded category against counts](guides/mc501/16-describe-counts-and-source-measures.md) step-by-step guides, and the [Describing data](https://siue.yuja.com/V/Video?v=17490672&a=193714265) walkthrough video.
 
 </details>
 
@@ -463,7 +463,7 @@ Design your sampling strategy (search terms, date range, method) and pilot test 
 
 **Help page:** [Inferencing Data worksheet help](resources/help/inferencing-data.qmd). Help for each task in the worksheet: what each blank needs, where to click in VS Code, and what to do when R prints an error. It also holds the key terms.
 
-**How-to:** [Tests](guides/mc501/10-tests-and-check-my-test-choice.md) step-by-step guide, and the [Tests](https://siue.yuja.com/V/Video?v=17490908&a=168993969) walkthrough video.
+**How-to:** the [Choose your test and write it in APA](guides/mc501/17-choose-your-test-and-write-it-in-apa.md) and [Tests](guides/mc501/10-tests-and-check-my-test-choice.md) step-by-step guides, and the [Tests](https://siue.yuja.com/V/Video?v=17490908&a=168993969) walkthrough video.
 
 </details>
 
