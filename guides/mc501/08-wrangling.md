@@ -102,7 +102,7 @@ The following object is masked from ‘package:janitor’:
 
 ## Step 2: Load your coding sheet under a name you choose
 
-The name on the **left** of `<-` is yours to pick: it is what you call this table in every later line. The example calls its coding sheet `coded`. The file name inside the quotes is **your** file's name, exactly as the Explorer shows it under `data`, with `data/` in front. To get it without typing, right-click the file under `data` (on a Mac, Control-click or click with two fingers), select **Copy Relative Path**, and paste it between the quotes. On Windows, what you paste has a `\`, as in `data\episode-codes.csv`: change each `\` to `/`, because R does not read `\` as a folder. See [read_csv() on the readr cheat sheet](../../resources/cheat-sheets/readr.html#read_csv-read-a-.csv-into-a-table).
+The name on the **left** of `<-` is yours to pick: it is what you call this table in every later line. The example calls its coding sheet `coded`. The file name inside the quotes is **your** file's name, exactly as the Explorer shows it under `data`, with `data/` in front. To get it without typing, right-click the file under `data` (on a Mac, Control-click or click with two fingers), select **Copy Relative Path**, and paste it between the quotes. On Windows, what you paste has a `\`, as in `data\episode-codes.csv`: change each `\` to `/`, because R does not read `\` as a folder. If you miss one, R may say `unrecognized escape in character string`. See [read_csv() on the readr cheat sheet](../../resources/cheat-sheets/readr.html#read_csv-read-a-.csv-into-a-table).
 
 ```r
 coded <- read_csv("data/episode-codes.csv")
@@ -408,7 +408,7 @@ coded %>%
   nrow()
 ```
 
-Both tables need both columns, with the same names and with the values written the same way, such as `2026-06`. Check 1 then shows your own row count again, and Check 2 shows `0`.
+Both tables need both columns, with the same names and with the values written the same way, such as `2026-06`. If Step 6b dropped the second one from your second table, add it to the `select()` line there and run that line again first. Check 1 then shows your own row count again, and Check 2 shows `0`.
 
 **The R Companion shortcut, once you have typed it yourself:** **AURA: Write R code**, then under **R2 Data**, **Join two tables by a shared column**. Answer its three questions (the table you keep every row of: `coded`; the table you take columns from: `seasons`; the shared column: type `season_title`), then select **Keep every row of coded**. It writes this same `left_join()` with both checks, and names the result `coded_seasons`.
 
