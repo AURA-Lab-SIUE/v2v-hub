@@ -77,7 +77,9 @@ file.exists(file.path(project, "_quarto.yml"))     # TRUE means R found it
 
 **If you see `[1] FALSE`,** the `white-paper` folder is not in your workspace's top folder.
 Check the Explorer panel: `white-paper` should sit next to `README.md`, not inside another
-folder. Move it there and run the step again.
+folder. Move it there and run the step again. If the top line of the Explorer reads
+`UNTITLED (WORKSPACE)`, the folder is beside your workspace: Step 1 of the template's `README.md`
+shows how to move it in.
 
 The template's own `README.md`, inside `white-paper`, lists which file each part of your paper
 goes in.
