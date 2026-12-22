@@ -379,10 +379,13 @@ nrow(analysis)  # still one row per message
 
 analysis %>%
   count(reaction_only)
+
+codes %>%
+  anti_join(coding_sample, by = "id")  # codes whose id is not one of your thirty
 ```
 
 **What you should see:** `[1] 35267`, then your two coded groups adding to `30`, and `NA` with
-`35237`.
+`35237`. Last, `# A tibble: 0 × 2`: every code sits on one of your thirty messages.
 [Help with Task 5.3](https://aura-lab.siue.edu/v2v-hub/resources/help/data-wrangling.html#task-5-3)
 
 ## Part 6: Missing values
