@@ -88,6 +88,12 @@ $code-block-font-size: 0.8em;
   font-size: 0.68em; line-height: 1.2; white-space: pre-wrap; overflow: visible; max-height: none;
 }
 .reveal pre.term.tall { font-size: 0.58em; }
+// a .tall block with two wrapped bullets under it runs past the slide: add .snug, which closes up
+// the line spacing and the gaps around the block and its bullets. Text sizes do not change.
+//   ```{.term .tall .snug code-line-numbers="false" step="22-read-form"}
+.reveal pre.term.snug { line-height: 1.1; margin: 0.1em 0 0.3em; }
+.reveal pre.term.snug + ul { margin-top: 0; margin-bottom: 0; }
+.reveal pre.term.snug + ul > li { margin: 0.25em 0; }
 .reveal pre.term::before {
   content: "TERMINAL"; display: block; margin: 0 -0.8em 0.45em; padding: 0.3em 0.8em 0.22em;
   font-size: 0.82em; letter-spacing: 0.08em; color: #3b3b3b; background: #f3f3f3;

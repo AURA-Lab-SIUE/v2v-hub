@@ -1,5 +1,5 @@
 ---
-title: "R Quick Reference {.unnumbered}"
+title: "R Quick Reference"
 execute:
   eval: false
   echo: true

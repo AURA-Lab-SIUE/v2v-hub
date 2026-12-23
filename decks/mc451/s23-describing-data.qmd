@@ -89,7 +89,7 @@ read_csv("data/coding-form.csv") %>%
 
 ## Check the Coding Sheet: Output
 
-```{.term .tall code-line-numbers="false" step="22-read-form"}
+```{.term .tall .snug code-line-numbers="false" step="22-read-form"}
 > read_csv("data/coding-form.csv") %>%
 +   glimpse()
 Rows: 30 Columns: 5
