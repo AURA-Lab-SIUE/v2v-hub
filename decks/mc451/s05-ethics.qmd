@@ -178,11 +178,11 @@ Before any of that, there is a prior question: **is this human subjects research
 - **Beneficence:** the risk is minimal. **Justice:** no group bears a disproportionate burden
 - You run the same walkthrough on the source you choose, and your answers may differ
 
-## This Determination Has Been Made Twice
+## How the Example Dataset Was Filed
 
-- **This is not hypothetical.** Michigan State University formally determined the Twitch data **not human subjects research**, and SIUE determined the Twitter data from the NSF work the same way
+- **This is not hypothetical.** The dissertation research that collected the Twitch data was filed with Michigan State University as **not involving human subjects**, with no IRB protocol
 - **Your project is expected to land in the same place:** a content analysis of public broadcast content is not human subjects research
-- **The university makes that call, never the researcher.** You file nothing for this course, because the determination already exists for this data
+- **The university makes that call, never the researcher.** You file nothing for this course
 - If you carry work like this past the course, into a thesis or a job, requesting the determination becomes your job
 - You still complete CITI, because the training is what lets you make the argument, and because the next dataset you meet may not be this clean
 
