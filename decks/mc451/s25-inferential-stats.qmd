@@ -153,7 +153,7 @@ mean in group FALSE  mean in group TRUE
 ## What the p-value Means
 
 ::: {.define}
-**p-value:** how likely a gap at least this big would be if the null hypothesis were true. Below .05 is called *statistically significant*.
+**p-value:** how likely a pattern at least this big would be if the null hypothesis were true. Below .05 is called *statistically significant*.
 :::
 
 - If the two groups truly had the same mean length,
