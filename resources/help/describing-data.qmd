@@ -26,11 +26,12 @@ section below. The first three sections apply to every task.
 - **Your answer:** where the worksheet says **Write:**, type on the empty line under
   *Your answer:* and leave that line as it is.
 - **Terminal panel:** the panel along the bottom of VS Code. R prints its answers there, in the
-  terminal named **R (AURA)**. When the worksheet says "what R prints", look there. Scroll up in
-  that panel if the answer has already gone past.
+  terminal named **R**. When the worksheet says "what R prints", look there. Scroll up in
+  that panel if the answer has already gone past. (The terminal was named **R (AURA)** before
+  R Companion 0.7.7, and older videos show that name.)
 - **Command Palette:** select **View**, then **Command Palette...**. A box opens at the top of
   VS Code. Type the name of a command, such as `AURA: Write R code`, and press **Enter**.
-- **Check what R has loaded:** click in the **R (AURA)** terminal, type `ls()`, and press
+- **Check what R has loaded:** click in the **R** terminal, type `ls()`, and press
   **Enter**. R prints the names of the tables it has loaded.
 
 ![](../../guides/mc451/img/worksheet-in-workspace.png){fig-alt="VS Code with the Explorer on the left showing the workspace folder v2v-workspace. The folder named data and the file 11-wrangling-data.qmd sit in the list at the same level as README.md, and the worksheet is open in the editor on the right."}
@@ -103,7 +104,9 @@ guide *Describe a Coded Category Against Counts and Source Measures*:
 The chunk loads the table you saved in Data Wrangling. With the instructor's codes the two coded
 groups are `commentary` `17` and `reaction` `13`; yours may differ by a few.
 
-R Companion menu: **R2 Data**, then **Load your saved analysis (RDS)**.
+R Companion menu: **R2 Data**, then **Load your saved analysis (RDS)**. If a list asks
+which saved file to load, select `data/twitch_analysis.RDS`, the file in the `data` folder
+inside the folder you opened in VS Code.
 
 When the chunk runs, R may print a block headed `Conflicts`, with two lines marked by a red X.
 That block is normal. It prints even when everything works, and there is nothing to fix in it.

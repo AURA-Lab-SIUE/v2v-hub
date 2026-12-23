@@ -122,7 +122,7 @@ In file(filename, "r", encoding = encoding) :
 
 The AURA Lab R Companion's **Write R code** command (Command Palette: Ctrl+Shift+P, or Command+Shift+P on a Mac) can also write lines for you: it adds a block to the script you have open, at your cursor, with a comment above each line saying what it does, then offers to run it in the R terminal. Read each line it adds the way you read a starter's. Open your own script (for example `week2.R`) before you use it, so the lines do not land inside a starter.
 
-Select **Run it** first. After that, **Ctrl+Enter** (**Command+Return** on a Mac) runs the line your cursor is on in the same R terminal, **R (AURA)**, where your tables are loaded. If VS Code asks **Choose where to run the selected code**, press **Esc**: your R Companion is older than 0.6.0. Update it in the Extensions view (**Ctrl+Shift+X**, or **Command+Shift+X** on a Mac), and until then select **Run my steps from the top** in the AURA Lab R Companion panel.
+Select **Run it** first. After that, **Ctrl+Enter** (**Command+Return** on a Mac) runs the line your cursor is on in the same R terminal, **R**, where your tables are loaded. If VS Code asks **Choose where to run the selected code**, press **Esc**: your R Companion is older than 0.6.0. Update it in the Extensions view (**Ctrl+Shift+X**, or **Command+Shift+X** on a Mac), and until then select **Run my steps from the top** in the AURA Lab R Companion panel.
 
 Watch it step by step: [R Companion: set up for your course (video)](https://siue.yuja.com/V/Video?v=17489654&a=114591092); from Module 5, [R Companion: describe (video)](https://siue.yuja.com/V/Video?v=17490672&a=193714265) and [R Companion: tests (video)](https://siue.yuja.com/V/Video?v=17490908&a=168993969).
 

@@ -81,9 +81,9 @@ dir.create("figures", showWarnings = FALSE)
 > dir.create("figures", showWarnings = FALSE)
 ```
 
-**Check:** both lines print nothing, and a `figures` folder appears in the Explorer. To see that `episodes` is there, click in the **R (AURA)** terminal, type `nrow(episodes)`, and press **Enter**: R prints `[1] 120`, its number of rows. If you see `cannot open the connection`, the file name in the quotes does not match the one under `data`: check the spelling and the capital letters.
+**Check:** both lines print nothing, and a `figures` folder appears in the Explorer. To see that `episodes` is there, click in the **R** terminal, type `nrow(episodes)`, and press **Enter**: R prints `[1] 120`, its number of rows. If you see `cannot open the connection`, the file name in the quotes does not match the one under `data`: check the spelling and the capital letters.
 
-**The R Companion:** its **Load your saved analysis (RDS)** loads the course's Twitch file only, so type these lines yourself, as above.
+**The R Companion:** its **Load your saved analysis (RDS)** can load your own file, but it always names the table `analysis`. This guide calls the table `episodes`, so type these lines yourself, as above.
 
 **In the worksheet (Twitch):** the Setup chunk runs these same lines on `data/twitch_analysis.RDS`, named `analysis`, then counts `reaction_only`. **What you should see** there: your two coded groups adding to `30`, and `NA` with `35237`.
 

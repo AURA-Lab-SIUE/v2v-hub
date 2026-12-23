@@ -43,7 +43,9 @@ If the render stops at a chunk, the Terminal names the chunk and the line. Run t
 
 Why moving it works: when you render, R begins in the folder that holds the worksheet, so `data/` in your lines leads to a folder named `data` inside that folder, and there is none. Once the worksheet is outside every folder, it sits next to `data`, and `data/` leads to the right place. When you highlight lines and run them with a right-click, R begins in your course workspace wherever the worksheet is, so the same lines can work that way and still stop a render.
 
-If you press **Run Cell** (the ▷ at the top right of a code cell) and your code lands in a terminal named **powershell** (**zsh** on a Mac) instead of **R (AURA)**, it did not run in R. Select **R (AURA)** in the list of terminals at the right of the Terminal panel, then press **Run Cell** again. (Keyboard: click inside the cell and press **Ctrl+Shift+Enter**, or **Cmd+Shift+Enter** on a Mac; it switches to **R (AURA)** before it runs the cell.)
+If pressing **Run Cell** (the ▷ at the top right of a code cell) opens a box titled **Choose where to run the selected code**, press **Esc**. Do not pick **New R Interactive window** or **Create R terminal**: both start a new R that has none of your tables. Instead, click the **AURA Lab R Companion** icon on VS Code's left edge and select **Run my steps from the top**. It runs your file from the first line, in the same R as **Run it**.
+
+If your code lands in a terminal named **powershell** (**zsh** on a Mac), it did not run in R, and your R Companion is older than 0.7.7. Select the Extensions icon in the bar at the far left of VS Code, select **AURA Lab R Companion**, and select **Update**. Then press **Run Cell** again.
 
 ## Submit your work as one ZIP file
 

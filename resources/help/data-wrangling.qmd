@@ -26,11 +26,12 @@ every task.
 - **Your answer:** where the worksheet says **Write:**, type on the empty line under
   *Your answer:* and leave that line as it is.
 - **Terminal panel:** the panel along the bottom of VS Code. R prints its answers there, in the
-  terminal named **R (AURA)**. When the worksheet says "what R prints", look there. Scroll up in
-  that panel if the answer has already gone past.
+  terminal named **R**. When the worksheet says "what R prints", look there. Scroll up in
+  that panel if the answer has already gone past. (The terminal was named **R (AURA)** before
+  R Companion 0.7.7, and older videos show that name.)
 - **Command Palette:** select **View**, then **Command Palette...**. A box opens at the top of
   VS Code. Type the name of a command, such as `AURA: Write R code`, and press **Enter**.
-- **Check what R has loaded:** click in the **R (AURA)** terminal, type `ls()`, and press
+- **Check what R has loaded:** click in the **R** terminal, type `ls()`, and press
   **Enter**. R prints the names of the tables it has loaded.
 
 ![](../../guides/mc451/img/worksheet-in-workspace.png){fig-alt="VS Code with the Explorer on the left showing the workspace folder v2v-workspace. The folder named data and the file 11-wrangling-data.qmd sit in the list at the same level as README.md, and the worksheet is open in the editor on the right."}
@@ -164,7 +165,7 @@ page: it names the three loading commands in the course package and says what ea
 
 R Companion menu: **R2 Data**, then **Load the course Twitch corpus**.
 
-To check that it worked, click in the **R (AURA)** terminal, type `ls()`, and press **Enter**.
+To check that it worked, click in the **R** terminal, type `ls()`, and press **Enter**.
 R prints `"chat"` and `"streams"` among the names.
 
 ### Task 1.2: First look {#task-1-2}
@@ -301,7 +302,7 @@ worked when R prints a small table with a `commentary` row and a `reaction` row 
 The blank is the name of the column both tables share. Only your thirty messages carry a code;
 every other message is `NA` on this variable, and that is correct.
 
-To see a table's column names, click in the **R (AURA)** terminal, type `names(codes)`, and press
+To see a table's column names, click in the **R** terminal, type `names(codes)`, and press
 **Enter**; then do the same with `names(analysis)`. The key is the name on both lists. It is never
 a label such as `commentary`, which is a value inside a column, and never `reaction_only`, the
 column the join is adding, because `analysis` does not have it yet. Either one makes R print
@@ -313,7 +314,7 @@ column the join is adding, because `analysis` does not have it yet. Either one m
   Check that the `id` column was not changed when you saved.
 - The last table has a row in it: that `id` belongs to a real message, but not one of your
   thirty, so its code landed on the wrong message. The counts above can still look right. In the
-  **R (AURA)** terminal, type `coding_sample %>% anti_join(codes, by = "id")` and press **Enter**.
+  **R** terminal, type `coding_sample %>% anti_join(codes, by = "id")` and press **Enter**.
   It prints the `id` that belongs in its place. Open `coding-form.csv`, type that `id` over the
   wrong one, and save the file the way you did in [Task 0.3](#task-0-3). Then click **Run Cell**
   on Task 5.1, Task 5.2, the gray box under **Task 4.2**, and this one. It worked when the last
@@ -338,8 +339,10 @@ The first blank is the readr function that saves a table as an `.RDS` file (the
 file name. Describing Data and Inferencing Data both read that exact name. An `.RDS` file keeps
 every column exactly as you built it; a `.csv` would lose the order of small, medium, and large.
 
-R Companion menu: **R2 Data**, then **Save a table as an RDS file**. A box asks for the file
-name: leave `data/twitch_analysis.RDS` and press **Enter**.
+R Companion menu: **R2 Data**, then **Save a table as an RDS file**. A list asks
+**Which table do you save?** Select `analysis`, the first name. A box then asks for the file name:
+leave `data/twitch_analysis.RDS` (it saves into the `data` folder inside the folder you
+opened in VS Code) and press **Enter**.
 
 ### Render and submit {#before-you-submit}
 
