@@ -72,6 +72,9 @@ project:
 
 website:
   title: "V2V Hub"
+  # Two addresses serve this site. site-url makes the sitemap, and canonical-url (under format: html)
+  # tells search engines which address to list.
+  site-url: https://aura-lab.siue.edu/v2v-hub/
   page-footer:
     center: "© 2026 Alex P. Leith. Text and course materials are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) unless noted."
   # Quarto's own search is off (2026-11-14): tools/course-layer.ts builds a Pagefind index, which
@@ -110,6 +113,7 @@ format:
     # variant of every token in custom-styling.scss; until then light-only is
     # the honest state, and matches the book.
     theme: [cosmo, custom-styling.scss, syllabus-styling.scss, course-layer.scss]
+    canonical-url: true
     toc: true
     code-fold: false
     # Head script: which course's bar a shared page shows (2026-11-14). It replaced two preconnect
