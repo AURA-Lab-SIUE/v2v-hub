@@ -48,7 +48,7 @@ VS Code), and run the line below. Answer no to any question about updating other
 then open VS Code again and rerun this step.
 
 ```{r}
-remotes::install_github("AURA-Lab-SIUE/v2v-r", upgrade = "never")
+remotes::install_github("AURA-Lab-SIUE/v2v-r@v1.0.0", upgrade = "never")
 ```
 
 ## Step 2: Set up the White Paper template
