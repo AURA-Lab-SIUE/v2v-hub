@@ -1,10 +1,12 @@
 ---
-title: "Glossary {.unnumbered}"
+title: "Glossary"
 execute:
   eval: false
   echo: true
 ---
 
+
+For the key terms in MC 451 and MC 501, see the [course Glossary](../glossary.qmd).
 
 Key terms from this workbook, defined in plain English.
 
