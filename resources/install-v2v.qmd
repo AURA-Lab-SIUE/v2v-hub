@@ -22,7 +22,7 @@ You install from the repository and then load the package, so the two names appe
 two different commands and they are deliberately different:
 
 ```r
-remotes::install_github("AURA-Lab-SIUE/v2v-r", upgrade = "never")   # the REPOSITORY
+remotes::install_github("AURA-Lab-SIUE/v2v-r@v1.0.0", upgrade = "never")   # the REPOSITORY
 library(v2v)                                      # the PACKAGE
 ```
 
@@ -54,8 +54,10 @@ install.packages("remotes", repos = "https://cloud.r-project.org")
 ### Step 2. Install `v2v` from GitHub
 
 ```r
-remotes::install_github("AURA-Lab-SIUE/v2v-r", upgrade = "never")
+remotes::install_github("AURA-Lab-SIUE/v2v-r@v1.0.0", upgrade = "never")
 ```
+
+The `@v1.0.0` part asks for version 1.0.0, the one the 3rd edition of the textbook was written for.
 
 This takes a few minutes the first time. Text scrolls past, some of it red. Red text in
 R is not automatically an error; it is just how R writes to the console. What matters is
@@ -143,7 +145,7 @@ The package works but its help files did not install cleanly, so `?twitch_chat` 
 `?v2v::common_errors` come back empty. Reinstall with `force = TRUE`:
 
 ```r
-remotes::install_github("AURA-Lab-SIUE/v2v-r", force = TRUE, upgrade = "never")
+remotes::install_github("AURA-Lab-SIUE/v2v-r@v1.0.0", force = TRUE, upgrade = "never")
 ```
 
 Then restart R. Help files load once per session, so a reinstall without a restart looks
@@ -151,18 +153,15 @@ like it did nothing.
 
 ---
 
-## Updating during the semester
+## Get the version this edition uses {#updating-during-the-semester}
 
-The package is updated as the course runs. When you are told a new version is out:
+The 3rd edition of the textbook uses version 1.0.0 of the package. To see which version you have, run `packageVersion("v2v")`. If it shows a different number, run:
 
 ```r
-remotes::install_github("AURA-Lab-SIUE/v2v-r", force = TRUE, upgrade = "never")
+remotes::install_github("AURA-Lab-SIUE/v2v-r@v1.0.0", force = TRUE, upgrade = "never")
 ```
 
-Then **restart R**. `force = TRUE` reinstalls even when the version number has not
-changed, which matters because a fix does not always bump the version.
-
-Check what you have with `packageVersion("v2v")`.
+Then **restart R**. `force = TRUE` tells R to install the package even if a copy is already there.
 
 ---
 

@@ -107,7 +107,7 @@ had, and the course package then refused to build because one of them was too ol
 4. Then run this one. The ending matters, so copy the whole line:
 
    ```r
-   remotes::install_github("AURA-Lab-SIUE/v2v-r", upgrade = "never")
+   remotes::install_github("AURA-Lab-SIUE/v2v-r@v1.0.0", upgrade = "never")
    ```
 
    `upgrade = "never"` is what stops R offering that list again.

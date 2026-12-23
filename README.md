@@ -73,7 +73,7 @@ The workbook lives inside the site at `workbook/` with a docked sidebar. The lab
 
   ```r
   # install.packages("remotes")
-  remotes::install_github("AURA-Lab-SIUE/v2v-r", upgrade = "never")
+  remotes::install_github("AURA-Lab-SIUE/v2v-r@v1.0.0", upgrade = "never")
   ```
 
 ### Render the site
