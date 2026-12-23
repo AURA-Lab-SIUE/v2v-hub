@@ -342,7 +342,7 @@ seasons <- seasons_raw %>%
   select(season_title, season_num, producer)
 ```
 
-This prints nothing. A line that makes a table with `<-` is silent; the table is there. To see it, click in the **R (AURA)** terminal, type `seasons`, and press **Enter**.
+This prints nothing. A line that makes a table with `<-` is silent; the table is there. To see it, click in the **R** terminal, type `seasons`, and press **Enter**.
 
 ### 6c. Join, then check the join two ways
 
@@ -603,7 +603,7 @@ $ producer      <fct> Disney, Saban, Disney, Saban, Saban/Disney, Disney, Saban,
 $ desc_length   <int> 225, 396, 369, 574, 125, 482, 136, 177, 416, 91, 427, 288, 92, 181…
 ```
 
-**The R Companion shortcut, once you have typed it yourself:** **AURA: Write R code**, then under **R2 Data**, **Save a table as an RDS file**. Type your file name in the box (it starts as `data/twitch_analysis.RDS`, so change it) and press **Enter**. It writes these same two blocks for a table named `analysis`, so change `analysis` in its first line to your table's name (`coded_seasons` here) before you run it.
+**The R Companion shortcut, once you have typed it yourself:** click on an empty line at the end of your script, then choose **AURA: Write R code**, then under **R2 Data**, **Save a table as an RDS file**. A list asks **Which table do you save?** Select your table's name (`coded_seasons` here). Next, a box asks for the file name. It starts as `data/coded_seasons.RDS`, which saves into the `data` folder inside the folder you opened in VS Code. Keep `data/` and `.RDS`, change the part between them to the file name you want (`episodes_analysis` here), and press **Enter**. It writes these same two blocks for your table.
 
 **In the worksheet (Twitch):** Part 7 saves `analysis` as `data/twitch_analysis.RDS`, the exact name the next two worksheets read: `[1] 35267`.
 
