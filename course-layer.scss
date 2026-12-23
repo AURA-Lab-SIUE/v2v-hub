@@ -170,6 +170,19 @@ main .v2v-crumbs a:not(.btn) { color: var(--v2v-red); }
   .v2v-week dd, #v2v-this-week dd { margin-bottom: 0.6rem; }
 }
 
+// ---------- glossary ----------
+.v2v-letters { max-width: var(--v2v-measure); }
+.v2v-letters ul { display: flex; flex-wrap: wrap; gap: 0.25rem; list-style: none; padding: 0; margin: 0; }
+.v2v-letters li { margin: 0; }
+.v2v-letters a {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 44px; min-height: 44px; font-weight: 700;
+}
+.v2v-glossary h2, .v2v-glossary dt span[id] { scroll-margin-top: 6rem; }
+.v2v-glossary dt { color: var(--v2v-ink); margin-top: 1.5rem; }
+.v2v-glossary dd { margin-left: 0; overflow-wrap: break-word; }
+.v2v-glossary dd p { margin-bottom: 0.35rem; }
+
 // Course doors on the site home.
 .v2v-doors {
   display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin: 1.5rem 0 2rem;

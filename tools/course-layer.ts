@@ -129,6 +129,7 @@ function classify(rel: string, s: string): Info {
     const crumbs: Crumb[] = rel === "workbook/index.html" ? [help, [h1, null]] : [help, ["R Workbook", "workbook/index.html"], [h1, null]];
     return { ...base, kind: "Reference", courses: BOTH, crumbs, current: "help" };
   }
+  if (rel === "glossary.html") return { ...base, kind: "Reference", courses: BOTH, crumbs: [help, [h1, null]], current: "help" };
   if (rel.startsWith("examples/")) return { ...base, kind: "Reference", courses: BOTH, crumbs: [help, [h1, null]], current: "help" };
   const start: Crumb = ["Getting started", "setup.html"];
   if (rel === "setup.html") return { ...base, kind: "Setup", crumbs: [["Getting started", null]], current: "start" };

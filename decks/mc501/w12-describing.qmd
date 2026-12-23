@@ -964,7 +964,7 @@ Missing values detected. NAs dropped.
 [Example data: episodes_analysis.RDS, Power Rangers episodes coded for threat and focus](https://aura-lab.siue.edu/v2v-hub/resources/examples/own-study-walkthrough/episodes_analysis.RDS)
 
 ::: {.define}
-**Cross-tabulation:** a grid that counts every combination of two categories.
+**Cross-tabulation:** a table that counts how often each combination of two categorical variables occurs.
 :::
 
 ```r

@@ -249,7 +249,7 @@ to least. Code is instructions in order, and you will read far more of it than y
 ## Reading a *p*-Value
 
 ::: {.define}
-**p-value:** how likely a gap at least this big would be if the null hypothesis were true. Below .05 is called *statistically significant*.
+**p-value:** how likely a pattern at least this big would be if the null hypothesis were true. Below .05 is called *statistically significant*.
 :::
 
 - A *p* of 0.001 says the old story is untenable, not merely unlikely
