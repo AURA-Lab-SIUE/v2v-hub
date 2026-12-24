@@ -105,6 +105,7 @@ coding_sample %>%
 
 **What you should see:** two rows, `bobross` with `15` and `giantwaffle` with `15`.
 [Help with Task 0.1](https://aura-lab.siue.edu/v2v-hub/resources/help/data-wrangling.html#task-0-1)
+[What `twitch_chat()` does](https://aura-lab-siue.github.io/v2v-r/reference/twitch_chat.html)
 
 ### Task 0.2: Write the coding sheet
 

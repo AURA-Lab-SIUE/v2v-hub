@@ -56,6 +56,7 @@ setup()
 **What you should see:** the R Companion prints `RESULT: everything this course needs is
 installed.` The chunk shows green check marks under **Required R packages**, and green checks
 for the Quarto CLI and Git under **Command-line tools**.
+[What `setup()` does](https://aura-lab-siue.github.io/v2v-r/reference/setup.html)
 
 **If something is missing,** run **AURA: Install what is missing** from the Command Palette. Without
 the R Companion, `setup()` prints the exact command that fixes it under **What to do
@@ -100,6 +101,7 @@ if (dir.exists(project)) {
 **What you should see:** a green check and the line `V2V White Paper scaffolded at`, followed
 by the folder it made. A new folder with your project's name appears in the VS Code
 **Explorer** panel on the left.
+[What `new_portfolio()` does](https://aura-lab-siue.github.io/v2v-r/reference/new_portfolio.html)
 
 **If you see `Already made: using the folder you have.`,** you built this folder before. That
 is fine: nothing was changed. Carry on to Step 5.
@@ -165,6 +167,7 @@ streams <- v2v::twitch_streams()
 
 **What you should see:** a short list of attached packages after the first line, then nothing
 for the other two. `chat` and `streams` now appear in the **R** panel's list of objects.
+[What `twitch_chat()` does](https://aura-lab-siue.github.io/v2v-r/reference/twitch_chat.html) and [what `twitch_streams()` does](https://aura-lab-siue.github.io/v2v-r/reference/twitch_streams.html)
 
 **If you see `there is no package called 'tidyverse'`,** run `install.packages("tidyverse", repos = "https://cloud.r-project.org")`
 in the R console, wait for it to finish, then run this chunk again.

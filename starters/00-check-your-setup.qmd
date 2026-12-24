@@ -126,6 +126,7 @@ install line under **What to do next** adds them.
 setup steps yet: Quarto CLI and Git. Everything under **Required R packages** should be
 green. If a required package is red, `setup()` prints the exact command to fix it: copy
 that command, paste it into the console, press Enter, then run `setup()` again.
+[What `setup()` does](https://aura-lab-siue.github.io/v2v-r/reference/setup.html)
 
 ## Step 6: Prove it can actually get data
 
@@ -138,6 +139,7 @@ twitch_chat(n = 5)
 
 **What you should see:** a small table, five rows, with columns of usernames and message
 text.
+[What `twitch_chat()` does](https://aura-lab-siue.github.io/v2v-r/reference/twitch_chat.html)
 
 ## You are done
 

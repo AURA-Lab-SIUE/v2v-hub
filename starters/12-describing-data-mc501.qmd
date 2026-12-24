@@ -262,6 +262,7 @@ ggsave("figures/band-by-type.png", fig_band_type, width = 7, height = 4.5, dpi =
 
 **What you should see:** three bars of equal height, and `band-by-type.png` in `figures/`.
 [Help with Task 4.1](https://aura-lab.siue.edu/v2v-hub/resources/help/describing-data.html#task-4-1)
+[What `scale_fill_v2v()` does](https://aura-lab-siue.github.io/v2v-r/reference/scale_v2v.html) and [what `theme_v2v()` does](https://aura-lab-siue.github.io/v2v-r/reference/theme_v2v.html)
 
 **Write:** the disclosure sentence, then two to three sentences of interpretation.
 
@@ -291,6 +292,7 @@ ggsave("figures/length-by-reaction.png", fig_length_reaction, width = 6, height 
 
 **What you should see:** two boxes, and `length-by-reaction.png` in `figures/`.
 [Help with Task 4.2](https://aura-lab.siue.edu/v2v-hub/resources/help/describing-data.html#task-4-2)
+[What `theme_v2v()` does](https://aura-lab-siue.github.io/v2v-r/reference/theme_v2v.html)
 
 **Write:** the disclosure sentence, then two to three sentences of interpretation.
 
@@ -303,6 +305,7 @@ labels, and caption, and keep the `fig_own <-` and `ggsave()` lines so the figur
 the code the menu writes begins with its own `analysis %>%` line, delete that line: the
 `fig_own <- analysis %>%` line already names the table.
 [Help with Task 4.3](https://aura-lab.siue.edu/v2v-hub/resources/help/describing-data.html#task-4-3)
+[What `theme_v2v()` does](https://aura-lab-siue.github.io/v2v-r/reference/theme_v2v.html)
 
 ```{r}
 #| label: fig-own
