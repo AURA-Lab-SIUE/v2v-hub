@@ -42,4 +42,4 @@ git config --global user.name "Your Name"
 git config --global user.email "you@example.com"
 ```
 
-Type them in a terminal (in the menu bar at the top, **Terminal**, then **New Terminal**) and use an email address attached to your GitHub account, as the [Git setup step in the workspace guide](../../resources/workspace-setup.html#before-your-first-commit-tell-git-who-you-are) explains.
+Type them in the terminal: in the menu bar at the top, select **View**, then **Terminal**. If the panel's last line is only `>`, that is R. Click the **+** at the top right of the panel first. Use an email address attached to your GitHub account, as the [Git setup step in the workspace guide](../../resources/workspace-setup.html#before-your-first-commit-tell-git-who-you-are) explains.

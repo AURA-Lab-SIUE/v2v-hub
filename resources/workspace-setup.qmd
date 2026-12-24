@@ -107,7 +107,8 @@ in.
 
 Do this once per computer, before anything below. Git stamps every commit with a name and
 an email address, and it refuses to commit until it has them. In a VS Code terminal
-(**Terminal, New Terminal**):
+(**View**, then **Terminal**; if the panel's last line is only `>`, that is R, so click the **+**
+at the top right of the panel first):
 
 ```bash
 git config --global user.name "Your Name"
