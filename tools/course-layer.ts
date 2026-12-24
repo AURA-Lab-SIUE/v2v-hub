@@ -41,6 +41,7 @@ interface Info {
   bar: boolean;
   deck: boolean;
   current?: string; // which course-bar item is this page
+  term?: string; // an archived page of a past term ("Fall 2026"): its own bar, and never searched
 }
 
 const BOTH = ["MC 451", "MC 501"];
@@ -71,6 +72,11 @@ function classify(rel: string, s: string): Info {
   if ((m = rel.match(/^(mc451|mc501)\/index\.html$/))) {
     const c = m[1] as Course;
     return { ...base, course: c, courses: [NAME[c]], kind: "Course page", crumbs: [[NAME[c], null]], title: `${NAME[c]} course home`, current: "week" };
+  }
+  if ((m = rel.match(/^archive\/([a-z]+)-(\d{4})\/(mc451|mc501)-.+\.html$/))) {
+    const c = m[3] as Course;
+    const term = `${m[1][0].toUpperCase()}${m[1].slice(1)} ${m[2]}`;
+    return { ...base, course: c, courses: [NAME[c]], kind: "Archive", crumbs: [], title: h1, term };
   }
   if (rel === "syllabus.html" || rel === "mc501-syllabus.html") {
     const c: Course = rel === "syllabus.html" ? "mc451" : "mc501";
@@ -179,6 +185,13 @@ function bar(p: string, which: Course | "none", current: string | undefined, sha
     searchForm(p, which, which === "mc427" ? null : which) + `</div></nav>`;
 }
 
+// An archived page swaps the course bar for one that stays on screen, so a link into the middle of
+// the page still shows which term it is from.
+function archiveBar(p: string, c: Course, term: string): string {
+  return `<aside class="v2v-archivebar" aria-label="${term} archive"><p><strong>${term} archive.</strong> ` +
+    `<a href="${p}${c}-assignments.html">Current ${NAME[c]} assignments</a></p></aside>`;
+}
+
 function crumbsHtml(p: string, crumbs: Crumb[]): string {
   if (!crumbs.length) return "";
   return `<nav class="v2v-crumbs" aria-label="Breadcrumb"><ol>` + crumbs.map(([l, h]) =>
@@ -206,7 +219,7 @@ function layer(rel: string, s: string): string {
   const info = classify(rel, s);
   const depth = rel.split("/").length - 1;
   const p = "../".repeat(depth);
-  let out = s.replace("</head>", `${MARK}\n</head>`);
+  let out = s.replace("</head>", `${MARK}\n${info.term ? '<meta name="robots" content="noindex">\n' : ""}</head>`);
   if (info.title !== undefined) {
     out = out.replace(/<title>[^<]*<\/title>/, `<title>${esc(info.title)} – V2V Hub</title>`);
   }
@@ -216,13 +229,15 @@ function layer(rel: string, s: string): string {
       `<div class="reveal"${a} data-pagefind-body data-pagefind-weight="0.3">${tags(info, s)}`);
   }
   if (info.bar) {
-    const bars = info.course
+    const bars = info.term && info.course
+      ? archiveBar(p, info.course, info.term)
+      : info.course
       ? bar(p, info.course, info.current, false)
       : bar(p, "none", info.current, true) + bar(p, "mc451", info.current, true) + bar(p, "mc501", info.current, true);
     out = out.replace(/(<header id="quarto-header"[\s\S]*?<\/header>)/, `$1\n${bars}`);
   }
   const main = /<main([^>]*)>/;
-  const searchable = rel !== "search.html";
+  const searchable = rel !== "search.html" && !info.term;
   out = out.replace(main, (_m, a) =>
     `<main${a}${searchable ? " data-pagefind-body" : ""}>${crumbsHtml(p, info.crumbs)}${searchable ? tags(info, s) : ""}`);
   const steps = stepsHtml(out);
