@@ -2,6 +2,8 @@
 
 Each guide is a numbered click path. Commands run from the Command Palette: **View**, then **Command Palette...**, or **Ctrl+Shift+P** (**Cmd+Shift+P** on a Mac). Guides marked (video) also have a walkthrough video, linked at the top of the guide.
 
+These videos are narrated by an AI clone of Alex P. Leith's voice, built from recordings of prior lectures.
+
 1. [Check Your Setup](01-check-your-setup.md) (video)
 2. [Open Your Course Workspace](02-open-your-course-workspace.md)
 3. [Explain an R Error](03-explain-an-r-error.md)
