@@ -23,6 +23,8 @@
 //   7. No page has an <a> with aria-label but no href or role (axe aria-prohibited-attr,
 //      WCAG 4.1.2; added 2026-11-25 after Quarto 1.11.9 wrote one on every code line of
 //      every deck). CI pins Quarto to 1.9.38 for this reason.
+//   8. Archived assignment pages (archive/, 2026-12-24) are unchanged since they were frozen, are marked
+//      as past-term pages, and every link on them still opens (tools/archive-check.ts).
 //
 // Budgets (2026-11-06). The artifact was 238 MB, 194 MB of it in 44 decks that each
 // carried about 3 MB of unused Source Sans Pro. With that stripped the site is about
@@ -33,6 +35,7 @@
 // Raise a budget only on purpose, in this file, with the reason beside it.
 
 import { downloads, findDownloadLinkProblems } from "./absolute-download-links.ts";
+import { checkArchive } from "./archive-check.ts";
 import { checkCourses } from "./deck-overlap.ts";
 
 const TOTAL_BUDGET_MB = 150;
@@ -185,6 +188,11 @@ for (const c of ["mc451", "mc501"]) {
   console.log(`${c} course home: ${weeks} weeks listed`);
   if (weeks < 10) failures.push(`${OUT_DIR}/${c}/index.html lists ${weeks} weeks; the course layer did not build them`);
 }
+
+// 8. Past-term assignment pages, kept for resubmissions.
+const archive = await checkArchive("archive", OUT_DIR);
+console.log(`Archived pages checked: ${archive.pages}, links: ${archive.links}`);
+failures.push(...archive.failures);
 
 if (failures.length) {
   console.error(`\nFAIL: ${failures.length} problem(s)`);

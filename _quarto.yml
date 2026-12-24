@@ -38,6 +38,9 @@ project:
     - "decks/**/*.qmd"
     # Ungraded weekly self-checks on key terms, linked from the decks (2026-10-22).
     - "self-checks/*.qmd"
+    # Assignment pages of past terms (2026-12-24), kept for resubmissions. tools/archive-check.ts holds
+    # them to the day they were frozen; tools/course-layer.ts marks them and keeps them out of search.
+    - "archive/*/*.qmd"
     # Starter files are handed to students as SOURCE, never built. Listing them under
     # resources: below is not enough on its own - Quarto still picks a .qmd up as a
     # render target, tries the knitr engine on its R chunks, and the CI runner has no
@@ -67,6 +70,8 @@ project:
     - "resources/examples/twitch-demo/*"
     # The No Man's Sky study as field documents (S28, 2026-11-30): standalone pages, not rendered.
     - "resources/examples/track-versions/field/*"
+    # The files the archived assignment pages hand out, as they stood when the pages were frozen (2026-12-24).
+    - "archive/*/files/**"
     # Self-hosted fonts (2026-11-14), loaded by course-layer.scss; licence files beside them.
     - "assets/fonts/*"
 

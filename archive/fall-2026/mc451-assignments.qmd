@@ -1,0 +1,544 @@
+---
+title: "MC 451 Assignments: Fall 2026 Archive"
+---
+
+:::{.phase-header}
+# MC 451 Assignments: Fall 2026 Archive
+
+**Every assignment in this course, grouped by phase, with what it asks for and when it is due.**
+
+Each assignment shows a short description. Open the section under it for what to submit and the printable rubric, which lists what to include, how long, and what earns full credit.
+:::
+
+::: {.callout-important}
+## This page is from Fall 2026
+
+It keeps the Fall 2026 instructions, due dates, and files for students resubmitting Fall 2026 work. Taking MC 451 in a later term? Go to [the current MC 451 assignments](../../mc451-assignments.qmd).
+:::
+
+::: {.callout-note}
+## How to turn work in
+
+**Submit everything in Blackboard**, under the assignment for that week. Keep your work in your course workspace and commit it to GitHub as usual for the backup and the history, but **committing is not submitting**: grading happens from the Blackboard submission. Get the AURA Lab R Companion from its [Marketplace listing](https://marketplace.visualstudio.com/items?itemName=aura-lab-siue.r-companion). Two assignments also ask you to paste a GitHub link into the submission; the link goes in the submission, it does not replace it. If you share a link to a file instead of uploading it (Google Docs, Sheets, Slides, OneDrive, or a video), set it so I can open, download, and copy it; I save a copy of every submission, and a link I cannot download cannot be graded.
+
+Everything is due at **11:59 PM** on the **Friday** listed.
+
+Submit when your work is ready to be graded. If you upload the wrong file, submit again with the right file before the deadline.
+
+**More than one file goes in as one ZIP file.** When an assignment asks for two or more files, the AI-use log included, put them in one folder, pack that folder into a single ZIP file, and upload the ZIP. That way no file gets left out. You may also upload a file beside the ZIP. [How to make the ZIP](../../guides/mc451/11-render-a-quarto-document.md#submit-your-work-as-one-zip-file).
+
+**AI-use log:** where an assignment asks for it, the AURA Lab R Companion's output (its setup check, its error explanations, and any code its menus write) is not AI use and is not logged; Copilot is, including any answer Copilot gives using the R Companion's tools.
+:::
+
+
+## Everything at a glance
+
+| Due | Assignment | Phase | Points |
+|---|---|---|---:|
+| Friday, August 28 | [Syllabus Contract](#syllabus-contract) | Phase II | 25 |
+| Friday, September 4 | [GitHub Profile](#github-profile) | Phase II | 25 |
+| Friday, September 11 | [Project Setup](#project-setup) | Phase II | 25 |
+| Friday, September 18 | [Librarian Visit Report](#librarian-visit-report) | Phase II | 50 |
+| Friday, September 25 | [CITI Ethics Certification](#citi-ethics-certification) | Phase III | 25 |
+| Friday, September 25 | [Annotated Manuscript](#annotated-manuscript) | Phase III | 25 |
+| Friday, October 2 | [Topic Selection and Research Questions](#topic-selection-and-research-questions) | Phase III | 25 |
+| Friday, October 9 | [Project Prospectus](#project-prospectus) | Phase III | 25 |
+| Friday, October 16 | [Definitions Practice](#definitions-practice) | Phase III | 25 |
+| Friday, October 30 | [Codebook and Qualitative Memo](#codebook-and-qualitative-memo) | Phase III | 50 |
+| Friday, November 6 | [Sampling Plan and Pilot](#sampling-plan-and-pilot) | Phase III | 75 |
+| Friday, November 13 | [Data Wrangling in R](#data-wrangling-in-r) | Phase IV | 50 |
+| Friday, November 20 | [Describing Data in R](#describing-data-in-r) | Phase IV | 75 |
+| Friday, December 4 | [Inferencing Data in R](#inferencing-data-in-r) | Phase IV | 100 |
+| Friday, December 18 | [White Paper](#white-paper) | Phase V | 250 |
+| Every week | [Weekly reading journal](#weekly-reading-journal), 14 entries | Phase I | 140 |
+| End of term | Journal consistency | Phase I | 10 |
+
+**Total: 1000 points.**
+
+---
+
+## Phase I: The Journalist {#phase-i-the-journalist}
+
+*Foundation.* The habit that runs the whole term. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/01_journalist/?edition=mc451)
+
+### Weekly reading journal {#weekly-reading-journal}
+
+**10 points each, 14 entries, plus 10 points for consistency. 150 points total.** Due every Friday at 11:59 PM.
+
+Each week, write a 250 to 300 word reflection on the assigned chapter, using one of three thinking paths: the Connector, the Troubleshooter, or the Critic.
+
+<details class="syl-policy">
+<summary>What to submit, the rubric, and the fourteen due dates</summary>
+
+**What you submit:** one entry each week, uploaded to Blackboard under that week's journal.
+
+**Rubric:** [Weekly reading journal rubric (PDF)](files/resources/rubrics/MC451-rubric-weekly-reading-journal.pdf). It describes the three thinking paths and the length, and gives the points for each entry and for consistency across the term.
+
+#### The fourteen entries
+
+There is **no Week 14**, because of Thanksgiving.
+
+| Week | Due |
+|---|---|
+| Week 1 | Friday, August 28 |
+| Week 2 | Friday, September 4 |
+| Week 3 | Friday, September 11 |
+| Week 4 | Friday, September 18 |
+| Week 5 | Friday, September 25 |
+| Week 6 | Friday, October 2 |
+| Week 7 | Friday, October 9 |
+| Week 8 | Friday, October 16 |
+| Week 9 | Friday, October 23 |
+| Week 10 | Friday, October 30 |
+| Week 11 | Friday, November 6 |
+| Week 12 | Friday, November 13 |
+| Week 13 | Friday, November 20 |
+| Week 15 | Friday, December 4 |
+
+</details>
+
+---
+
+## Phase II: The Architect {#phase-ii-the-architect}
+
+*Planning.* Get the tools working and the project pointed at something answerable. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/02_architect/?edition=mc451)
+
+### Syllabus Contract {#syllabus-contract}
+
+**25 points. Due Friday, August 28, 11:59 PM.** *(Week 1)*
+
+Download the [Syllabus Contract (PDF)](files/resources/Syllabus_Contract_MC451.pdf), fill it in, sign it, and upload it to Blackboard.
+
+**What you submit:** the completed and signed Syllabus Contract as one file: the PDF, or a photo or scan of a printed copy.
+
+### GitHub Profile {#github-profile}
+
+**25 points. Due Friday, September 4, 11:59 PM.** *(Week 2)*
+
+Create a professional GitHub account with a username, a photo, and a short introduction to you and your research.
+
+<details class="syl-policy">
+<summary>Full requirements</summary>
+
+- A professional username and profile photo
+- A profile README introducing yourself and your research interests
+
+[GitHub Setup Guide](https://aura-lab.siue.edu/v2v-hub/resources/github-setup.html)
+
+</details>
+
+### Project Setup {#project-setup}
+
+**25 points. Due Friday, September 11, 11:59 PM.** *(Week 3)*
+
+Create your course workspace from the class template, clone it onto your laptop, and push a commit back. This proves VS Code, GitHub, and git all work together.
+
+<details class="syl-policy">
+<summary>Full requirements</summary>
+
+1. On the [course workspace template](https://github.com/AURA-Lab-SIUE/v2v-workspace), click **Use this template**, then **Create a new repository**
+2. Name it `mc451-workspace` and leave it **Public**
+3. Clone it into VS Code: `Ctrl+Shift+P` (`Cmd+Shift+P` on a Mac), then **Git: Clone**, then paste your repository URL
+4. Make a commit ("Initial workspace setup") and push it
+5. Submit your repository URL to Blackboard
+
+From this point forward you commit and push your journal entries each week, building a git habit before R enters the picture.
+
+[Workspace Setup Guide](https://aura-lab.siue.edu/v2v-hub/resources/workspace-setup.html)
+
+</details>
+
+### Librarian Visit Report {#librarian-visit-report}
+
+**50 points. Due Friday, September 18, 11:59 PM.** *(Week 4)*
+
+Meet with a SIUE librarian to identify and evaluate a data archive for your research project. **You arrange this meeting yourself; no librarian visits class.** Go to [Lovejoy Library](https://www.siue.edu/lovejoy-library/) and ask for the Mass Communications subject librarian by name. Write a report with the four parts listed under **Full requirements**.
+
+<details class="syl-policy">
+<summary>Full requirements</summary>
+
+1. **The archive**: name, type, scope
+2. **What you learned**: date range, searchability, export options
+3. **Feasibility**: can this source answer your research questions?
+4. **Librarian consultation**: what did the librarian recommend?
+
+Submit it as a PDF.
+
+</details>
+
+---
+
+## Phase III: The Builder {#phase-iii-the-builder}
+
+*Operationalization.* Turn concepts into an instrument a stranger could apply. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/03_builder/?edition=mc451)
+
+### CITI Ethics Certification {#citi-ethics-certification}
+
+**25 points. Due Friday, September 25, 11:59 PM.** *(Week 5)*
+
+Complete the CITI Program's Social and Behavioral Research training and submit your completion certificate. It is due early because it gates the human-subjects reasoning you apply for the rest of the term.
+
+<details class="syl-policy">
+<summary>Full requirements</summary>
+
+**What you submit:** one PDF, the completion certificate as CITI issues it. Do not retype it, screenshot it, or submit the completion report in place of the certificate.
+
+**Requirements**
+
+1. The course completed is **Social and Behavioral Research**, the student version. It is not Responsible Conduct of Research, which does not satisfy this.
+2. The institution on the certificate reads **Southern Illinois University Edwardsville**.
+3. Your name on the certificate matches your enrolled name.
+4. The completion date falls on or before the due date.
+5. The certificate carries its verification ID.
+
+**How it is graded.** 5 points per item above. It is a checklist, so a certificate that meets all five earns 25 and one that names the wrong course earns 0 on item 1 regardless of effort.
+
+**Where it comes from.** Session 5 and Chapter 3. **What it feeds:** every later decision about what your data is and whether the people in it needed to consent.
+
+**How this loses points.** Taking Responsible Conduct of Research by mistake is the single most common failure; it appears near the Social and Behavioral course in the CITI menu. Starting it the night before is the second: the modules take two to three hours and the site does not save partial quizzes indefinitely.
+
+</details>
+
+### Annotated Manuscript {#annotated-manuscript}
+
+**25 points. Due Friday, September 25, 11:59 PM.** *(Week 5)*
+
+Find and annotate one peer-reviewed research article related to your topic, then say what it means for your project.
+
+<details class="syl-policy">
+<summary>Full requirements</summary>
+
+**Worked example:** [Annotated manuscript example (PDF)](files/resources/annotation-example.pdf).
+
+**What you submit:** one PDF of the article carrying your highlights and comments, plus a one-page document holding items 2 through 8 below. Two files packed into one ZIP file, or one file if your annotations and notes are in the same PDF.
+
+**Requirements**
+
+1. The article is **peer reviewed** and reports original research. A trade piece, a magazine feature, or a literature review with no data of its own does not qualify.
+2. **The gap the authors claim**, in one or two sentences: what they say was missing before their study.
+3. **The theoretical framework**, named. If the article uses none, write that it uses none, which is itself a finding.
+4. **The method**, with the unit of analysis, the sample and how the key construct was measured.
+5. **The finding**, in one sentence, with the **effect size and the sample size** if the article reports them. If it reports neither, say so.
+6. **The limitation the authors admit**, and one they do not.
+7. **A connection statement**, 100 to 150 words: what this article gives your project, and what it leaves for you to do.
+8. A full **reference** for the article, in the citation style you will use for the White Paper.
+
+**How it is graded.** Items 2 through 6 are 3 points each. The connection statement is 5. The reference and the peer-reviewed requirement are 5 between them.
+
+**Where it comes from.** Session 7 and Chapter 4. **What it feeds:** the Project Prospectus, which rests on gaps you can only name from articles you have read this way.
+
+**How this loses points.** Summarizing the article instead of extracting these six things is the usual one: a good summary that never names the gap scores low. Choosing an article because it shares your topic rather than your design is the other; a survey about streaming helps you less than a content analysis of anything.
+
+</details>
+
+### Topic Selection and Research Questions {#topic-selection-and-research-questions}
+
+**25 points. Due Friday, October 2, 11:59 PM.** *(Week 6)*
+
+Commit to a topic and write the questions your study will answer.
+
+<details class="syl-policy">
+<summary>Full requirements</summary>
+
+**What you submit:** one document, roughly one page.
+
+**Requirements**
+
+1. **A topic statement** of two to three sentences naming the phenomenon, the population and the context.
+2. **One to three research questions or hypotheses**, numbered. Three is a maximum, not a target.
+3. **Why that form**, two to three sentences. Write **hypotheses** (H1, H2, each stated as a directional relationship between two variables) when a theory predicts the direction, and name the theory and what it predicts. Write **research questions** when you are describing or exploring, or when the literature will not support a direction. Neither form is the better answer. An unjustified hypothesis and a question that ducks a clear theoretical prediction lose the same points.
+4. **A variable preview**: for each question, name what you would measure and on which unit. Two columns is enough.
+5. **A justification**, 100 to 150 words, of why the answer would matter to someone who is not you.
+6. **The five-criteria check** for criteria 1 through 4, one line per criterion per question. Criterion 5 is what your justification above already answers, so do not write it twice.
+
+**How it is graded.** Topic 3, questions or hypotheses 6, why that form 3, variable preview 5, why it matters 4, five-criteria check 4.
+
+
+**Where it comes from.** Sessions 9 and 10, Chapters 5 and 6. **What it feeds:** the Prospectus a week later, which is these questions with a method attached.
+
+**How this loses points.** Submitting a topic where a question was asked is the most common failure: "parasocial interaction on Twitch" is a subject, not a question. Writing five questions is the next, because it usually means none of them has been chosen.
+
+**The five criteria, in full**
+
+**Run every question past these before you submit it:**
+
+1. **Specific.** Name the platform, specify the outcome, bound the population. "How does
+   social media influence politics?" leaves all three undefined.
+2. **Measurable.** Some concepts resist operationalization. "Do authentic streamers build
+   better communities?" cannot be studied until *authentic* and *better* become something
+   you can record.
+3. **Answerable within your constraints.** Decades of data or hundreds of interviews is
+   not a semester project.
+4. **Not already answered.** Your literature review tells you whether the question is
+   genuinely open.
+5. **It matters.** A question can be answerable and still be trivia.
+
+Two of these you can check yourself. **Not already answered** and **it matters** are
+judgments you make from your reading, and the check asks you to state the judgment, not
+to prove it.
+
+</details>
+
+### Project Prospectus {#project-prospectus}
+
+**25 points. Due Friday, October 9, 11:59 PM.** *(Week 7)*
+
+Put the whole study on one page.
+
+The [Project Prospectus template](mc451-prospectus-template.qmd) goes through each section with its points, the checks that cost points on Topic Selection, and a weaker and a stronger example. The template's section-by-section points are the rubric.
+
+<details class="syl-policy">
+<summary>Full requirements</summary>
+
+**What you submit:** one document, about one page, roughly 250 to 400 words. Seven headed sections.
+
+**Worked example:** [Project Prospectus worked example (PDF)](files/resources/examples/MC451-example-project-prospectus.pdf). A finished submission, so you can see the form before you write yours.
+
+**Requirements**
+
+1. **A descriptive title** that hints at your key variables.
+2. **Research questions or hypotheses**, one to three, carried over from last week and revised if the reading changed them.
+3. **A theoretical framework**, two to three sentences: which lens, and what it predicts you will see.
+4. **The gap**, two to three sentences, resting on the sources you annotated rather than on an assertion that nobody has studied this.
+5. **A method overview**, three to four sentences: unit of analysis, where the data comes from, roughly how much of it, and how you will measure the key construct.
+6. **The expected contribution**, one to two sentences.
+7. **A rough timeline** to the end of term, by assignment rather than by week.
+
+**How it is graded.** Four points each for questions, theory, gap and method. Three each for title and contribution. Three for the timeline.
+
+**Where it comes from.** Session 11 and Chapter 6. **What it feeds:** everything. The Definitions Practice operationalizes the constructs named here, and the codebook implements them.
+
+**How this loses points.** Writing more than a page is the commonest, and it is a diagnostic rather than a formatting complaint: if you cannot state the project on one page you do not yet understand it well enough to begin. Naming a theory in the framework section and never using it again is the other.
+
+**What a prospectus is.** Roughly one page: what you are studying, why it matters, and
+how you will do it. The model prospectus in Chapter 6 runs about 250 words. It is a
+diagnostic, not busywork: if you cannot state the project clearly on one page, you do
+not yet understand it well enough to begin.
+
+**The six components, with the length each should run:**
+
+| Component | Length |
+|---|---|
+| Descriptive title hinting at key variables | one line |
+| Research questions or hypotheses | 1 to 3, not 10 |
+| Theoretical framework | 2 to 3 sentences |
+| Gap in the literature | 2 to 3 sentences |
+| Method overview | 3 to 4 sentences |
+| Expected contribution | 1 to 2 sentences |
+
+Draft all six, even badly, then cut.
+
+</details>
+
+### Definitions Practice {#definitions-practice}
+
+**25 points. Due Friday, October 16, 11:59 PM.** *(Week 8)*
+
+Turn your constructs into things a stranger could measure.
+
+<details class="syl-policy">
+<summary>What to submit, and the rubric</summary>
+
+**What you submit:** one document with one entry per variable, at least four variables, uploaded to Blackboard under Definitions Practice.
+
+**Rubric:** [Definitions Practice rubric (PDF)](files/resources/rubrics/MC451-rubric-definitions-practice.pdf). It lists the five parts every variable needs and the points for each.
+
+**Worked example:** [Definitions Practice worked example (PDF)](files/resources/examples/MC451-example-definitions-practice.pdf). A finished submission, so you can see the form before you write yours.
+
+</details>
+
+### Codebook and Qualitative Memo {#codebook-and-qualitative-memo}
+
+**50 points. Due Friday, October 30, 11:59 PM.** *(Week 10)*
+
+Build the instrument, and write down what watching taught you. The qualitative reading looks different for every project, depending on your platform and your variables, and it is how you build and solidify the categories, definitions, and edge rules of your quantitative codebook.
+
+**Your coding sheet.** The codebook and the coding sheet work together: the codebook is the document that says what each variable means and which values it can take, and the coding sheet is the spreadsheet you actually code in. Start your coding sheet now so it is ready for the pilot. It has one row for each item you will code (a message, a post, an article) and one column for each variable, named exactly as the variable is named in your codebook. Keep an `id` column so every code can be matched back to its item, and a `coder_notes` column for anything you were unsure about. Download the [coding sheet template (CSV)](files/resources/templates/coding-sheet-template.csv), rename the `variable_` columns to your own variables (add or delete columns until there is one per variable), and save it in your workspace as `data/coding-sheet.csv`. The coding sheet is not graded with this assignment; you fill it in for the Sampling Plan and Pilot. For a finished one, open `vr-sample.csv` in [the VR codebook](../../examples/vr-codebook/mc451-vr-codebook-walkthrough.html).
+
+<details class="syl-policy">
+<summary>What to submit, and the rubric</summary>
+
+**What you submit:** the codebook and a 200 to 300 word qualitative memo, as two documents or one document with two headed parts, uploaded to Blackboard under Codebook and Qualitative Memo. Two documents go in as one ZIP file.
+
+**Length:** The codebook 800 to 1,500 words, counting its variable and example tables, and the memo 200 to 300 words. Word counts cover your own writing, not the title, headings, tables, references, figure captions, code, or output, and writing more than the range never costs points.
+
+**Part of the White Paper:** the codebook is a draft of the Methods section's measures, and the memo a draft of the qualitative themes its Results section reports.
+
+**AI-use log:** submit the [AI-use log (.docx)](files/resources/AI-use-log.docx) with this assignment, with an entry for each time an AI tool shaped it, or with the no-AI box checked.
+
+**Rubric:** [Codebook and Qualitative Memo rubric (PDF)](files/resources/rubrics/MC451-rubric-codebook-and-qualitative-memo.pdf). It lists the six parts of the codebook, what the memo has to show, and the points for each.
+
+**Starter:** [09-coding-the-codebook.qmd](files/starters/09-coding-the-codebook.qmd), the Week 9 starter file for coding your codebook in R.
+
+**Worked example:** [Codebook and Qualitative Memo worked example (PDF)](files/resources/examples/MC451-example-codebook-and-qualitative-memo.pdf). A finished submission, so you can see the form before you write yours.
+
+**Second example:** [the VR codebook](../../examples/vr-codebook/mc451-vr-codebook-walkthrough.html), a real published study with its downloads.
+
+**Template:** [Codebook and Qualitative Memo template (Quarto .qmd)](files/resources/templates/MC451-codebook-template.qmd) or [the same template (Word .docx)](files/resources/templates/MC451-codebook-template.docx). Use it directly as your `codebook/codebook.qmd` or as inspiration for your own layout.
+
+</details>
+
+### Sampling Plan and Pilot {#sampling-plan-and-pilot}
+
+**75 points. Due Friday, November 6, 11:59 PM.** *(Week 11)*
+
+Decide what you will code, then prove the codebook survives contact with it. The pilot is your first quantitative pass: the codebook your close reading built, frozen and applied to real items, with a check on your own consistency.
+
+<details class="syl-policy">
+<summary>What to submit, and the rubric</summary>
+
+**What you submit:** one document with two parts, the sampling plan and the pilot, plus your coded pilot data as a spreadsheet or CSV, uploaded to Blackboard under Sampling Plan and Pilot as one ZIP file. [Guide 07, Check your reliability in R](../../guides/mc451/07-reliability-grid.md), lines your pass 1 and pass 2 codes up in one sheet and computes the stability figure from them. To code the pilot items in VS Code instead of a spreadsheet, **AURA: Open the data viewer** opens your CSV in a grid where you add your coding columns and code each row; your codes save to `data/derived/`, the original file is never changed, and **Insert rebuild code** writes the lines that join the codes back on. Excel and Google Sheets still work.
+
+**Length:** 500 to 900 words across the plan and the pilot write-up, plus 10 to 20 coded items in the spreadsheet. Word counts cover your own writing, not the title, headings, tables, references, figure captions, code, or output, and writing more than the range never costs points.
+
+**Part of the White Paper:** a draft of the Methods section's sampling plan and reliability report.
+
+**AI-use log:** submit the [AI-use log (.docx)](files/resources/AI-use-log.docx) with this assignment, with an entry for each time an AI tool shaped it, or with the no-AI box checked.
+
+**Rubric:** [Sampling Plan and Pilot rubric (PDF)](files/resources/rubrics/MC451-rubric-sampling-plan-and-pilot.pdf). It lists each part of the plan and the pilot with its points, and carries the table for sizing your corpus.
+
+**Worked example:** [Sampling Plan and Pilot worked example (PDF)](files/resources/examples/MC451-example-sampling-plan-and-pilot.pdf), with its [coded pilot data (CSV)](files/resources/examples/MC451-sampling-pilot/MC451-pilot-codes.csv) and [stability script (R)](files/resources/examples/MC451-sampling-pilot/02-pilot-stability.R). A finished submission, so you can see the form before you write yours.
+
+**How-to:** the [Draw your coding sample](../../guides/mc451/06-draw-your-coding-sample.md), [Draw a pilot and make a blind re-code sheet](../../guides/mc451/15-draw-a-pilot-and-make-a-blind-recode-sheet.md), and [Check your reliability in R](../../guides/mc451/07-reliability-grid.md) step-by-step guides.
+
+</details>
+
+---
+
+## Phase IV: The Analyst {#phase-iv-the-analyst}
+
+*Execution.* Draw the sample, wrangle the data, and describe what is there. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/04_analyst/?edition=mc451)
+
+### Data Wrangling in R {#data-wrangling-in-r}
+
+**50 points. Due Friday, November 13, 11:59 PM.** *(Week 12)*
+
+**The case.** You are the data analyst for the channel manager at a small creator agency that represents about a dozen Twitch streamers. The agency is about to pitch a sponsor on how engaged its streamers' chats are, and the manager wants three questions answered with data first: whether chat in gaming and non-gaming channels looks different, whether a bigger audience changes how people write, and how much of chat is reaction and how much is commentary. The raw data cannot answer any of them yet.
+
+**Your job.** Build the analysis-ready table from the raw one. You save it as `twitch_analysis.RDS`, and Describing Data and Inferencing Data both start from that file. The worksheet walks you through it, one part at a time.
+
+<details class="syl-policy">
+<summary>What to submit, and the rubric</summary>
+
+**What you submit:** the filled worksheet, the HTML it renders to, your coded `data/coding-form.csv`, and your finished table, `data/twitch_analysis.RDS`, uploaded to Blackboard under Data Wrangling in R.
+
+**Length:** The worksheet's code, 40 to 120 lines with its comments, plus the 30-row coding sheet. Word counts cover your own writing, not the title, headings, tables, references, figure captions, code, or output, and writing more than the range never costs points.
+
+**AI-use log:** submit the [AI-use log (.docx)](files/resources/AI-use-log.docx) with this assignment, with an entry for each time an AI tool shaped it, or with the no-AI box checked.
+
+**Rubric:** [Data Wrangling in R rubric (PDF)](files/resources/rubrics/MC451-rubric-data-wrangling-in-r.pdf). It lists the eight steps the worksheet carries and the points for each.
+
+**Worksheet:** [Download 11-wrangling-data.qmd](files/starters/11-wrangling-data.qmd){download="11-wrangling-data.qmd"}, the worksheet you fill in and submit. The link saves it in your **Downloads** folder, and nothing opens in your browser, so look for the file there; [Put a Worksheet in Your Workspace](../../guides/mc451/14-put-a-worksheet-in-your-workspace.md) moves it into your workspace's top folder, beside `README.md`. You turn in an R assignment as one ZIP file: your whole course workspace, the folder you have open in VS Code, packed into a single file. [How to make the ZIP](../../guides/mc451/11-render-a-quarto-document.md#submit-your-work-as-one-zip-file).
+
+**Risks guide:** [Data Wrangling risks guide](../../resources/risks/data-wrangling.qmd). The traps on this job, what each looks like, and how to check for it. It shows no answers.
+
+**Help page:** [Data Wrangling worksheet help](../../resources/help/data-wrangling.qmd). Help for each task in the worksheet: what each blank needs, where to click in VS Code, and what to do when R prints an error. It also holds the key terms.
+
+**How-to:** [Load the course data](../../guides/mc451/04-load-the-course-data.md), [Code data in the data viewer](../../guides/mc451/05-data-viewer-and-coding-columns.md), and [Wrangling](../../guides/mc451/08-wrangling.md) step-by-step guides, and the wrangling part of the [Load and wrangle the course data](https://siue.yuja.com/V/Video?v=17490319&a=95173025) walkthrough video.
+
+</details>
+
+### Describing Data in R {#describing-data-in-r}
+
+**75 points. Due Friday, November 20, 11:59 PM.** *(Week 13)*
+
+**The case.** The channel manager from Data Wrangling has not seen a number yet. Your table is built; now you show them what is in it.
+
+**Your job.** Say what is in the data before you test anything.
+
+**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](files/resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](../../guides/mc451/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
+
+<details class="syl-policy">
+<summary>What to submit, and the rubric</summary>
+
+**What you submit:** the filled worksheet and the HTML it renders to, which carries the figures, uploaded to Blackboard under Describing Data in R. The worksheet is part 2 of the Twitch job: it loads `twitch_analysis.RDS` with your hand-coded variable inside, writes the code that is not the point, and leaves blanks for the tables and figures, a prompt after each output for your interpretation, and a closing paragraph that explains this stage to the client: a channel manager at a small creator agency who asked for the study and does not read R. Optional: in the R Companion, **AURA: Write R code**, under **R3 Describe**, writes frequency tables, crosstabs with proportions, grouped summaries, and the bar chart, histogram, histogram comparing two groups, line chart over time, and boxplot in `theme_v2v()`, each chart saved with `ggsave()` and carrying an alt-text line marked YOUR TURN. The alt text, the interpretation, and the paragraph to the client stay your own writing.
+
+**Length:** 300 to 600 words of your own writing (interpretation, alt text, and the paragraph to the client), not counting code or output. Word counts cover your own writing, not the title, headings, tables, references, figure captions, code, or output, and writing more than the range never costs points.
+
+**AI-use log:** submit the [AI-use log (.docx)](files/resources/AI-use-log.docx) with this assignment, with an entry for each time an AI tool shaped it, or with the no-AI box checked.
+
+**Rubric:** [Describing Data in R rubric (PDF)](files/resources/rubrics/MC451-rubric-describing-data-in-r.pdf). It lists the tables, numbers, figures, and interpretation it asks for, and the points for each.
+
+**Worksheet:** [Download 12-describing-data-mc451.qmd](files/starters/12-describing-data-mc451.qmd){download="12-describing-data-mc451.qmd"}, the worksheet you fill in and submit. The link saves it in your **Downloads** folder, and nothing opens in your browser, so look for the file there; [Put a Worksheet in Your Workspace](../../guides/mc451/14-put-a-worksheet-in-your-workspace.md) moves it into your workspace's top folder, beside `README.md`. You turn in an R assignment as one ZIP file: your whole course workspace, the folder you have open in VS Code, packed into a single file. [How to make the ZIP](../../guides/mc451/11-render-a-quarto-document.md#submit-your-work-as-one-zip-file).
+
+**Risks guide:** [Describing Data risks guide](../../resources/risks/describing-data.qmd). The traps on this job, what each looks like, and how to check for it. It shows no answers.
+
+**Help page:** [Describing Data worksheet help](../../resources/help/describing-data.qmd). Help for each task in the worksheet: what each blank needs, where to click in VS Code, and what to do when R prints an error. It also holds the key terms.
+
+**How-to:** the [Tables and charts](../../guides/mc451/09-describing-tables-and-charts.md) and [Describe a coded category against counts](../../guides/mc451/16-describe-counts-and-source-measures.md) step-by-step guides, and the [Describing data](https://siue.yuja.com/V/Video?v=17490672&a=193714265) walkthrough video.
+
+</details>
+
+### Inferencing Data in R {#inferencing-data-in-r}
+
+**100 points. Due Friday, December 4, 11:59 PM.** *(Week 15)*
+
+**The case.** The channel manager has seen how the numbers sit. Now they want to know whether the differences are real or could be chance, and whether they are big enough to put in the sponsor pitch.
+
+**Your job.** Test four relationships, one per test, and report how big each is.
+
+**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](files/resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](../../guides/mc451/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
+
+<details class="syl-policy">
+<summary>What to submit, and the rubric</summary>
+
+**What you submit:** the filled worksheet and the HTML it renders to, uploaded to Blackboard under Inferencing Data in R. The worksheet is part 3 of the Twitch job: four hypotheses written before any code, then four tests, one of them on the thirty messages you hand-coded in Data Wrangling, and a closing paragraph that explains the results and their limits to the same client as Describing Data. Optional: in the R Companion, **AURA: Write R code**, under **R4 Test**, writes the four tests for your settings-block variables as the plain R calls (`chisq.test()`, `t.test()`, `aov()`, `lm()`) with their effect sizes from the `effectsize` package, and its **APA numbers to check your sentence** prints a test's numbers in APA form. The hypotheses, the reason for each test, the four reports, the interpretation, and the paragraph to the client are your own writing.
+
+**Length:** 400 to 700 words of your own writing (hypotheses, the four reports, interpretation, and the paragraph to the client), not counting code or output. Word counts cover your own writing, not the title, headings, tables, references, figure captions, code, or output, and writing more than the range never costs points.
+
+**AI-use log:** submit the [AI-use log (.docx)](files/resources/AI-use-log.docx) with this assignment, with an entry for each time an AI tool shaped it, or with the no-AI box checked.
+
+**Rubric:** [Inferencing Data in R rubric (PDF)](files/resources/rubrics/MC451-rubric-inferencing-data-in-r.pdf). It lists each step from the four hypotheses to what the results do not license, and the points for each.
+
+**Worksheet:** [Download 13-inferencing-data-mc451.qmd](files/starters/13-inferencing-data-mc451.qmd){download="13-inferencing-data-mc451.qmd"}, the worksheet you fill in and submit. The link saves it in your **Downloads** folder, and nothing opens in your browser, so look for the file there; [Put a Worksheet in Your Workspace](../../guides/mc451/14-put-a-worksheet-in-your-workspace.md) moves it into your workspace's top folder, beside `README.md`. You turn in an R assignment as one ZIP file: your whole course workspace, the folder you have open in VS Code, packed into a single file. [How to make the ZIP](../../guides/mc451/11-render-a-quarto-document.md#submit-your-work-as-one-zip-file).
+
+**Risks guide:** [Inferencing Data risks guide](../../resources/risks/inferencing-data.qmd). The traps on this job, what each looks like, and how to check for it. It shows no answers.
+
+**Help page:** [Inferencing Data worksheet help](../../resources/help/inferencing-data.qmd). Help for each task in the worksheet: what each blank needs, where to click in VS Code, and what to do when R prints an error. It also holds the key terms.
+
+**How-to:** the [Choose your test and write it in APA](../../guides/mc451/17-choose-your-test-and-write-it-in-apa.md) and [Tests](../../guides/mc451/10-tests-and-check-my-test-choice.md) step-by-step guides, and the [Tests](https://siue.yuja.com/V/Video?v=17490908&a=168993969) walkthrough video.
+
+</details>
+
+---
+
+## Phase V: The Publisher {#phase-v-the-publisher}
+
+*Inference and Publication.* Test the relationship and publish the result. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/05_publisher/?edition=mc451)
+
+### White Paper {#white-paper}
+
+**250 points. Due Friday, December 18, 11:59 PM.**
+
+The final deliverable: your study written up in IMRaD, reporting the quantitative results from your coded sample along with the qualitative themes from the close reading that built your codebook, rendered to PDF and published to the web.
+
+**Dated step, Friday, December 4, 11:59 PM:** push your full coded dataset to your project repository. Your Methods reports stability from your pilot re-code; there is no second re-code. Nothing about your analysis is due that day.
+
+**Example:** [the No Man's Sky White Paper](https://aura-lab-siue.github.io/no-mans-sky-white-paper/), a finished paper built from the White Paper template and published the same way yours will be. Compare your own render against it: the website, [its PDF](https://aura-lab-siue.github.io/no-mans-sky-white-paper/white-paper.pdf), and the numbered tables and figures. It was built from the MC 501 template, which has the same files as yours and renders the same way; some section headings differ, so follow your own template's headings. Its [project repository](https://github.com/AURA-Lab-SIUE/no-mans-sky-white-paper) shows the files behind it.
+
+**How-to:** the [White Paper walkthrough](https://siue.yuja.com/V/PlayList?node=78276379&a=905713759) videos, seven steps from setting up your workspace to opening your live site.
+
+**Video 1's `.gitignore` lines** fit the example paper's data. In your own `.gitignore` file (not in R), leave out the `mod05-E02` and `nms` lines, keep the two `derived` lines, and add a line for your own data file only if it came with terms that bar sharing it.
+
+<details class="syl-policy">
+<summary>What to submit, and the rubric</summary>
+
+**What you submit:** one ZIP file holding the paper PDF and your AI-use log, plus the live URL of your GitHub Pages site pasted into the submission. Upload the ZIP and paste the URL into the Blackboard submission for White Paper; one without the other is incomplete.
+
+**Length:** 3,500 to 5,000 words from the introduction through the reflection. Word counts cover your own writing, not the title, headings, tables, references, figure captions, code, or output, and writing more than the range never costs points.
+
+**AI-use log:** submit the [AI-use log (.docx)](files/resources/AI-use-log.docx) with this assignment, with an entry for each time an AI tool shaped it, or with the no-AI box checked.
+
+**Rubric:** [White Paper rubric (PDF)](files/resources/rubrics/MC451-rubric-white-paper.pdf). It lists what each section carries, the source and citation requirements, and the points for each.
+
+**Template:** [white-paper-mc451.zip](files/starters/white-paper-mc451.zip), your White Paper as a set of files, one for each rubric row, with a note in each on what goes there. Unzip it into your workspace's top folder; Step 2 of the worksheet below walks each click.
+
+**Worksheet:** [14-publishing-your-paper.qmd](files/starters/14-publishing-your-paper.qmd){download="14-publishing-your-paper.qmd"}, run in class, takes your project from Results to a live site.
+
+**How-to:** [Render a Quarto document](../../guides/mc451/11-render-a-quarto-document.md), [Commit and push](../../guides/mc451/12-commit-and-push-with-git.md), and [Publish your site](../../guides/mc451/13-publish-your-site.md) step-by-step guides.
+
+</details>
+
+---
+
+*Anything here that disagrees with the syllabus is a mistake. Tell me and I will fix it: the syllabus is the contract of record.*
