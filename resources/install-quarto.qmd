@@ -70,7 +70,8 @@ five minutes after a successful install.
 
 A terminal only learns about programs that existed when it opened. If you had a terminal
 open while the installer ran, that terminal has never heard of Quarto and never will. In VS
-Code, click the bin icon on the terminal panel to close it, then **Terminal, New Terminal**.
+Code, click the bin icon on the terminal panel until the panel closes. Then click **View**,
+then **Terminal**.
 
 ---
 

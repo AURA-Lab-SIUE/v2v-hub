@@ -79,7 +79,7 @@ format:
 
 ## Prove All Four Are Really There
 
-Installers fail quietly. Open VS Code, then **Terminal, New Terminal**, and run these two commands:
+Installers fail quietly. Open VS Code, click **View**, then **Terminal**, and run these two commands:
 
 ```bash
 quarto check

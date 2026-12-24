@@ -78,7 +78,7 @@ Optional: install the **AURA Lab R Companion** the same way (Extensions view, se
 
 ## Step 3: Install the helper packages
 
-The R extension talks to R through two small packages. **With the AURA Lab R Companion,** run **AURA: Check my setup** from the Command Palette and choose your course: its **Install what is missing** installs both. **Without it,** open a terminal in VS Code (**Terminal, New Terminal**), type `R` to start an R session, and run:
+The R extension talks to R through two small packages. **With the AURA Lab R Companion,** run **AURA: Check my setup** from the Command Palette and choose your course: its **Install what is missing** installs both. **Without it,** open a terminal in VS Code (**View**, then **Terminal**), type `R` to start an R session, and run:
 
 ```r
 install.packages("languageserver", repos = "https://cloud.r-project.org")  # code completion, diagnostics, help

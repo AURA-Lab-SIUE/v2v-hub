@@ -58,8 +58,8 @@ stays invisible to it.
    On a Mac, press `Cmd+Q`, because closing the window leaves VS Code running. Do not use
    **Reload Window**; it is not the same thing and will not fix this.
 2. Look for the command again. For most people it is now there and you are done.
-3. Still missing? Check whether Git is really installed. In VS Code open **Terminal, New
-   Terminal** and type `git --version`. A version number means Git is fine.
+3. Still missing? Check whether Git is really installed. In VS Code, click **View**, then
+   **Terminal**, and type `git --version`. A version number means Git is fine.
 4. **On Windows,** if that says Git is not recognized, run the Git installer again from
    [git-scm.com](https://git-scm.com/downloads). On the page asking about your PATH, choose
    the **middle** option, *Git from the command line and also from 3rd-party software*. The

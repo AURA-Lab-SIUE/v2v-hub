@@ -90,8 +90,9 @@ Your paper renders to a website and a PDF. The website needs nothing new. The PD
 typesetting program called **TinyTeX**, which most computers do not have. Without it, the
 render stops with `No TeX installation was detected`.
 
-This step is not R code. Open the **Terminal** panel in VS Code (**Terminal**, then **New
-Terminal**), type this line, and press Enter:
+This step is not R code. Open the **Terminal** panel in VS Code (**View**, then
+**Terminal**). If its last line is only `>`, that is R: click the **+** at the top right of the panel.
+Type this line, and press Enter:
 
 ```bash
 quarto install tinytex

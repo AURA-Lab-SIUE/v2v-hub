@@ -47,7 +47,7 @@ above. They do not install them, and having them is not the same as having R and
 your computer. You need both halves of each: the program, and the extension.
 :::
 
-**Verify:** close any open terminal, open a new one in VS Code (**Terminal, New Terminal**),
+**Verify:** close any open terminal, open a new one in VS Code (**View**, then **Terminal**),
 and run `quarto check`. Green check marks under **Quarto** and under **R** mean you are ready.
 
 ---
