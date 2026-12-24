@@ -8,7 +8,9 @@ each question in your head or on paper first, then open the answer under it.
 
 The terms are defined on the slides: [Week 13, Inferencing the Data](../decks/mc501/w13-inferential.html).
 The full explanation is in [Chapter 13](https://aura-lab.siue.edu/v2v/chapters/chapter13.html).
-Question 8 comes from the chapter alone. Every number comes from the book's Twitch data.
+Two questions come from the chapter alone: question 7 from
+[Chapter 13's correlation section](https://aura-lab.siue.edu/v2v/chapters/chapter13.html#two-continuous-variables-correlation),
+and question 8. Every number comes from the book's Twitch data.
 
 ## 1. The variables choose the test
 
@@ -160,7 +162,8 @@ gaming. It is exactly the gap the t-test found.
 
 ## 7. A result above .05
 
-Across the 50 channels, message count and mean message length give *r*(48) = -.14, *p* = .35, 95% CI
+A **correlation** (*r*) is how strongly two numeric variables rise or fall together in a
+straight-line pattern, from -1 to 1. Across the 50 channels, message count and mean message length give *r*(48) = -.14, *p* = .35, 95% CI
 [-.40, .15]. How do you write it up?
 
 - **A.** "There is no relationship between message count and mean message length."

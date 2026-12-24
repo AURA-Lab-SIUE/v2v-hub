@@ -6,10 +6,11 @@ subtitle: "MC 451 · Inferencing: Tests and Effect Sizes"
 Eight questions on this week's terms. **Nothing here is graded and nothing is recorded.** Answer
 each question in your head or on paper first, then open the answer under it.
 
-Every term is defined on the slides: [S25, Inferential: t-test, ANOVA, Regression](../decks/mc451/s25-inferential-stats.html)
+The terms are defined on the slides: [S25, Inferential: t-test, ANOVA, Regression](../decks/mc451/s25-inferential-stats.html)
 and [S26, Inference Lab](../decks/mc451/s26-inference-lab.html). The full explanation is in
-[Chapter 13](https://aura-lab.siue.edu/v2v/chapters/chapter13.html). Every number comes from the
-book's Twitch data.
+[Chapter 13](https://aura-lab.siue.edu/v2v/chapters/chapter13.html). Question 7 is about correlation,
+which comes from [Chapter 13's correlation section](https://aura-lab.siue.edu/v2v/chapters/chapter13.html#two-continuous-variables-correlation).
+Every number comes from the book's Twitch data.
 
 ## 1. The null hypothesis
 
@@ -156,7 +157,8 @@ to 0. The honest sentence states both facts.
 
 ## 7. When p is above .05
 
-Do busier channels have shorter messages? Across the 50 channels, the correlation is *r* = -.14,
+Do busier channels have shorter messages? A **correlation** (*r*) is how strongly two numeric
+variables rise or fall together in a straight-line pattern, from -1 to 1. Across the 50 channels, the correlation is *r* = -.14,
 with *p* = .35. What can you say?
 
 - **A.** There is no relationship between the two.
@@ -170,8 +172,8 @@ with *p* = .35. What can you say?
 channels is a small sample, and a small sample can miss a real but weak relationship.
 
 - **A** goes too far. The data fit a weak relationship, and they also fit none.
-- **C** trusts the minus sign too much. The 95% confidence interval runs from -.40 to .15, so it
-  holds zero and both signs.
+- **C** trusts the minus sign too much. A **confidence interval** is a range around an
+  estimate, and the 95% one here runs from -.40 to .15. It holds zero and both signs.
 - **D** hides a result. A test above .05 is still a finding, and you report it in full: *r*, *p*, and
   the number of channels.
 
