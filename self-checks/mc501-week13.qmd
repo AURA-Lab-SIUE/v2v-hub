@@ -189,7 +189,7 @@ Gaming status can be defined two ways, and the finding depends on which one you 
 
 | How the label is defined | Gaming mean | Non-gaming mean | *p* |
 |:--|--:|--:|--:|
-| The channel's usual category | 28.49 | 33.70 | < .001 |
+| The channel's usual category | 28.49 | 33.70 | <&nbsp;.001 |
 | The category on screen at the time | 29.11 | 28.13 | .18 |
 
 The non-gaming group in the first row is five channels. What should the write-up say?
