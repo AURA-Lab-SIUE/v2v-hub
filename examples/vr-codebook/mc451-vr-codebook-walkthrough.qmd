@@ -1,6 +1,7 @@
 ---
 title: "Worked Example: A Codebook for VR Experiences"
 subtitle: "Foxman et al. (2022), IEEE Transactions on Games"
+html-math-method: plain
 format:
   revealjs:
     theme: [default, ../../decks/aura-reveal.scss]

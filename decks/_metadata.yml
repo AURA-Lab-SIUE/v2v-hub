@@ -9,6 +9,10 @@
 # 2026-11-14: the key is top level, not under format: revealjs, so the two deck index pages can
 # render as ordinary HTML pages (a format key here made them render as decks too, and the two
 # outputs collided). On an HTML page the script finds no viewport lock and no slide menu.
+# No deck uses math, so Quarto's math script is off. With it on, every deck loads MathJax from
+# cdn.jsdelivr.net, and no page here may run another site's script (tools/outside-scripts.ts).
+# A deck that needs a formula shows it as an image with alt text, or as plain text.
+html-math-method: plain
 include-after-body:
   text: |
     <script>
