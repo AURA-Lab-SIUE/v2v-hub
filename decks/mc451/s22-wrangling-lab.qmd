@@ -94,11 +94,11 @@ chat_streams %>%
 ## A Rolling Join, Named
 
 ::: {.define}
-**Rolling join:** a join whose key matches the nearest value instead of an exact one. Example: each message takes the latest snapshot at or before its own time, because no snapshot shares a message's exact second.
+**Rolling join:** a join whose key matches the nearest value instead of an exact one. Example: each message takes the latest snapshot at or before its own time, because no snapshot shares a message's exact millisecond.
 :::
 
 - `closest(ts >= snapshot_ts)` is the rolling part: the snapshot time closest to the message time, without passing it
-- It is needed because snapshots come every few minutes and messages every second
+- It is needed because snapshots come about once a minute, and messages arrive between them
 - More detail: [Chapter 11, Matching each message to its stream](https://aura-lab.siue.edu/v2v/chapters/chapter11.html#matching-each-message-to-its-stream)
 
 ## Step 2, Load the Channel Labels

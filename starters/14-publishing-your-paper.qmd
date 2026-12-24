@@ -228,6 +228,7 @@ press **Ctrl+Shift+K** (Windows) or **Cmd+Shift+K** (Mac).
 
 **What you should see:** after a few seconds, a preview pane with the guidance text, your
 sentence with the real counts in it, and the histogram with its caption underneath.
+[What `scale_fill_v2v()` does](https://aura-lab-siue.github.io/v2v-r/reference/scale_v2v.html) and [what `theme_v2v()` does](https://aura-lab-siue.github.io/v2v-r/reference/theme_v2v.html)
 
 **If you see `object 'analysis' not found`,** the setup chunk from Step 6 is missing or sits
 below the sentence. It has to come first.
@@ -303,6 +304,7 @@ push.
 **What you should see:** under **Pre-flight checks**, green check marks beside `no uncommitted
 changes`, `_quarto.yml found`, and `quarto R package installed` (the line saying no
 `renv.lock` was found is normal), a render, then `Publishing to GitHub Pages` and last `Portfolio live on GitHub Pages.`
+[What `deploy_portfolio()` does](https://aura-lab-siue.github.io/v2v-r/reference/deploy_portfolio.html)
 
 **If you see `uncommitted changes detected`,** the files listed under it are saved but not
 committed. Do Step 12 again, then this step.

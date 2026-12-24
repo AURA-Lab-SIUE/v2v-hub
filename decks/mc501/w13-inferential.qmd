@@ -305,7 +305,7 @@ A large enough sample detects a difference far too small to care about.
 > Wasserstein & Lazar (2016, p. 131)
 
 - A p-value of .049 and one of .051 describe almost identical evidence
-- Ten tests run without correction produce one false positive on average
+- At .05, twenty tests with nothing to find produce one false positive on average
 - Declare your tests and your correction for multiple tests in advance
 
 ## Exercise: Justify the Alpha {.discuss}
@@ -686,7 +686,7 @@ F-statistic: 49.79 on 1 and 34760 DF,  p-value: 1.747e-12
 ```
 
 - `Multiple R-squared: 0.00143` is the share of the variation the model explains
-- `505 observations deleted` are the unlabeled messages
+- `505 observations deleted` are 501 unlabeled messages and 4 with no text to measure
 
 ## The Standardized Slope
 
@@ -810,6 +810,7 @@ All three are the general linear model, wearing three different names.
 ## Before Week 15 (cont.)
 
 - Click by click: [Run a Test and Check Your Test Choice](https://aura-lab.siue.edu/v2v-hub/guides/mc501/10-tests-and-check-my-test-choice.html) and its [walkthrough video](https://siue.yuja.com/V/Video?v=17490908&a=168993969)
+- **Check yourself on this week's terms:** [Week 13 self-check](https://aura-lab.siue.edu/v2v-hub/self-checks/mc501-week13.html), ungraded, with the answer after each question
 - No class in Week 14, for Thanksgiving break
 - Read [Chapter 14, The One-Click Report](https://aura-lab.siue.edu/v2v/chapters/chapter14.html)
     - Plus the assigned article: **Wasserstein and Lazar (2016)**

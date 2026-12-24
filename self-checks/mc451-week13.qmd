@@ -1,0 +1,202 @@
+---
+title: "Week 13 Self-Check"
+subtitle: "MC 451 · Inferencing: Tests and Effect Sizes"
+---
+
+Eight questions on this week's terms. **Nothing here is graded and nothing is recorded.** Answer
+each question in your head or on paper first, then open the answer under it.
+
+The terms are defined on the slides: [S25, Inferential: t-test, ANOVA, Regression](../decks/mc451/s25-inferential-stats.html)
+and [S26, Inference Lab](../decks/mc451/s26-inference-lab.html). The full explanation is in
+[Chapter 13](https://aura-lab.siue.edu/v2v/chapters/chapter13.html). Question 7 is about correlation,
+which comes from [Chapter 13's correlation section](https://aura-lab.siue.edu/v2v/chapters/chapter13.html#two-continuous-variables-correlation).
+Every number comes from the book's Twitch data.
+
+## 1. The null hypothesis
+
+Gaming channels averaged 28.49 characters per message. Non-gaming channels averaged 33.70. Which
+sentence is the **null hypothesis** for a test of that gap?
+
+- **A.** Gaming channels have shorter messages than non-gaming channels.
+- **B.** Gaming and non-gaming chat have the same true average length.
+- **C.** The two averages in this sample are the same.
+- **D.** The gap is real, but too small to matter.
+
+<details class="tmpl-section"><summary>Show the answer to question 1</summary>
+
+**B.** The **null hypothesis** is the claim that there is no real difference or relationship, only
+chance. The test starts there, then asks how surprising a five-character gap would be if that
+claim were true.
+
+- **A** is the difference you suspect is real. The test starts from its opposite.
+- **C** is about the sample, and it is false: 28.49 and 33.70 are different. The null hypothesis is
+  about chat in general, which the sample stands in for.
+- **D** says the gap is real, and the null hypothesis says it is not. Whether a gap matters is a
+  question for the effect size.
+
+</details>
+
+## 2. Discrete or continuous
+
+Which of these variables is **continuous**?
+
+- **A.** Gaming status, gaming or non-gaming
+- **B.** Viewer band, which is small, medium, or large
+- **C.** Message length, in characters
+- **D.** Your hand codes, 0 for commentary and 1 for reaction
+
+<details class="tmpl-section"><summary>Show the answer to question 2</summary>
+
+**C.** A **continuous** variable is one where each value is a measured number and an average makes
+sense. The average message length is 29.0 characters, and that means something.
+
+- **A** is **discrete**: each value is a category you count, not a number you average.
+- **B** is discrete too. The bands have an order, but each one is still a category.
+- **D** is discrete, even though the codes are stored as numbers. The 0 and the 1 are labels for two
+  kinds of message.
+
+</details>
+
+## 3. The variables choose the test
+
+You want to know whether average message length differs between gaming and non-gaming channels.
+Which test fits?
+
+- **A.** Chi-square test
+- **B.** t-test
+- **C.** ANOVA
+- **D.** Correlation
+
+<details class="tmpl-section"><summary>Show the answer to question 3</summary>
+
+**B.** A **t-test** is a test of whether the averages of two groups differ by more than chance would
+explain. Message length is a number, and gaming status splits the messages into two groups.
+
+- **A** is for two **categorical variables**, such as gaming status and whether a message has an
+  at-mention. Message length is a number.
+- **C** is for three or more groups, such as Fortnite, Hearthstone, Just Chatting, and League of
+  Legends. Here there are only two.
+- **D** is for two numbers, such as how many messages a channel has and how long they are on average.
+  Gaming status is a category.
+
+</details>
+
+## 4. Reading the p-value
+
+R prints `p-value = 8.077e-07` for the gap in message length. You report it as *p* < .001. What does
+it tell you?
+
+- **A.** There is less than a 1 in 1,000 chance that the null hypothesis is true.
+- **B.** There is less than a 1 in 1,000 chance that the result is a fluke.
+- **C.** The gap between the two kinds of channel is large.
+- **D.** If the two kinds of chat truly had the same average, a gap at least this big would turn up
+  less than one time in a thousand.
+
+<details class="tmpl-section"><summary>Show the answer to question 4</summary>
+
+**D.** The **p-value** is how likely a pattern at least this big would be if the null hypothesis
+were true. Below .05 is called *statistically significant*, so this gap is.
+
+- **A** turns the p-value into a statement about the null hypothesis. The null hypothesis is either
+  true or false. The p-value is a statement about the data.
+- **B** is the same mistake in other words. The p-value is worked out by assuming that only chance is
+  at work, so it cannot also tell you how likely that is.
+- **C** is a question about size. A small p-value says the gap is probably not zero. It says nothing
+  about whether the gap is big.
+
+</details>
+
+## 5. Significant and small
+
+The same gap has *p* < .001 and an **effect size** of Cohen's *d* = 0.13. The test used 34,762
+messages. How can a gap this small be statistically significant?
+
+- **A.** With a sample this large, a test can pick up a difference too small to care about.
+- **B.** It cannot. One of the two numbers must be wrong.
+- **C.** A *p*-value below .001 means that the effect is large.
+- **D.** The gap is about 15 percent of the non-gaming average, so it is not small.
+
+<details class="tmpl-section"><summary>Show the answer to question 5</summary>
+
+**A.** An **effect size** is how big a difference or a relationship is, on a scale that does not
+grow with the sample. A large enough sample will make almost any difference statistically
+significant, so you report both numbers.
+
+- **B** treats significance and size as one question. They are two questions, and big samples pull
+  them apart.
+- **C** reads size from the *p*-value. Size comes from *d*, and 0.13 is below 0.2, the mark for a
+  small effect.
+- **D** has the percentage right, but it leaves out how much messages vary. The standard deviations
+  are 38.5 and 60.7 characters. Next to that much spread, five characters is a ripple.
+
+</details>
+
+## 6. Two categories
+
+At-mentions appear in about 10 percent of gaming messages and about 7 percent of non-gaming
+messages. The chi-square test gives *p* < .001 and Cramer's *V* = .03. Which sentence reports this
+honestly?
+
+- **A.** Gaming status and at-mentions are strongly associated.
+- **B.** Gaming status and at-mentions are not associated.
+- **C.** Gaming status and at-mentions are associated, and the association is negligible.
+- **D.** Gaming makes people use more at-mentions.
+
+<details class="tmpl-section"><summary>Show the answer to question 6</summary>
+
+**C.** The p-value says the pattern is hard to explain by chance alone. **Cramer's *V*** says how
+strongly the two categories go together, from 0 for none to 1 for complete, and .03 is very close
+to 0. The honest sentence states both facts.
+
+- **A** calls the link strong because *p* is tiny. Strength comes from *V*.
+- **B** drops the test result. The association is very weak, but the test did detect one.
+- **D** claims a cause. The study observed two variables and asked whether they go together. It
+  cannot show what makes anything happen.
+
+</details>
+
+## 7. When p is above .05
+
+Do busier channels have shorter messages? A **correlation** (*r*) is how strongly two numeric
+variables rise or fall together in a straight-line pattern, from -1 to 1. Across the 50 channels, the correlation is *r* = -.14,
+with *p* = .35. What can you say?
+
+- **A.** There is no relationship between the two.
+- **B.** The study cannot tell whether busier channels have shorter messages.
+- **C.** Busier channels do have shorter messages, because *r* is below zero.
+- **D.** The test failed, so leave it out of the paper.
+
+<details class="tmpl-section"><summary>Show the answer to question 7</summary>
+
+**B.** A result above .05 means a relationship was not detected, not that none exists. Fifty
+channels is a small sample, and a small sample can miss a real but weak relationship.
+
+- **A** goes too far. The data fit a weak relationship, and they also fit none.
+- **C** trusts the minus sign too much. A **confidence interval** is a range around an
+  estimate, and the 95% one here runs from -.40 to .15. It holds zero and both signs.
+- **D** hides a result. A test above .05 is still a finding, and you report it in full: *r*, *p*, and
+  the number of channels.
+
+</details>
+
+## 8. A dummy variable in a regression
+
+You run `lm(message_length ~ is_gaming, data = analysis)`. R codes non-gaming as 0 and gaming as 1.
+The row `is_gamingTRUE` shows an estimate of -5.21. What does that number mean?
+
+- **A.** Gaming messages average 5.21 characters.
+- **B.** Message length drops by 5.21 characters for each extra gaming channel.
+- **C.** Being on a gaming channel causes people to write shorter messages.
+- **D.** Gaming channels average 5.21 fewer characters per message than non-gaming channels.
+
+<details class="tmpl-section"><summary>Show the answer to question 8</summary>
+
+**D.** A **dummy variable** is a category recoded as 0 and 1 so a regression can use it. Going from 0
+to 1 means going from non-gaming to gaming, so the slope is the gap between the two averages, the
+same gap the t-test found.
+
+- **A** reads the slope as an average. The gaming average is 28.49 characters.
+- **B** treats the 0 and 1 as a count of channels. They are labels for two groups.
+- **C** claims a cause. A regression slope describes an association.
+
+</details>
