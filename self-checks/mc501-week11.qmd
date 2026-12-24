@@ -76,7 +76,7 @@ then `as_datetime()` turns the seconds into a date and time.
 
 ## 5. A rolling join
 
-Chat messages arrive every second; stream snapshots come every few minutes. Why can the two
+Chat messages arrive every second; stream snapshots come about once a minute. Why can the two
 tables not be joined on an exact time, and what does the rolling join match instead?
 
 <details class="tmpl-section"><summary>Show the answer to question 5</summary>

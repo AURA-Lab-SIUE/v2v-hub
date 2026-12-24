@@ -420,7 +420,7 @@ The work left is assembly and honesty, not starting over.
 :::
 
 ::: {.define}
-**Continuous (numeric):** each value is a measured number where an average makes sense. Example: message length in characters, the hour of the day.
+**Continuous (numeric):** each value is a measured number where an average makes sense. Example: message length in characters.
 :::
 
 - Ask: would "the average ______" make sense? Yes means continuous; no means discrete
@@ -489,6 +489,7 @@ You should now have, in your worksheet:
 ## Before Next Time
 
 - Due Friday, November 20, 11:59 PM: [Describing Data in R](https://aura-lab.siue.edu/v2v-hub/mc451-assignments.html#describing-data-in-r), 75 points
+- **Check yourself on this week's terms:** [Week 13 self-check](https://aura-lab.siue.edu/v2v-hub/self-checks/mc451-week13.html), ungraded, with the answer after each question
 - Read Chapter 14, "The one-click report," before Tuesday
 - Tuesday is The Publisher: bring your figures and your test output
 - Start thinking about your title

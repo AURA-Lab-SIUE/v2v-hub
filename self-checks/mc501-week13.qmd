@@ -1,0 +1,213 @@
+---
+title: "Week 13 Self-Check"
+subtitle: "MC 501 · Inferencing the Data"
+---
+
+Eight questions on this week's terms. **Nothing here is graded and nothing is recorded.** Answer
+each question in your head or on paper first, then open the answer under it.
+
+The terms are defined on the slides: [Week 13, Inferencing the Data](../decks/mc501/w13-inferential.html).
+The full explanation is in [Chapter 13](https://aura-lab.siue.edu/v2v/chapters/chapter13.html).
+Question 8 comes from the chapter alone. Every number comes from the book's Twitch data.
+
+## 1. The variables choose the test
+
+You want to know whether average message length differs across Fortnite, Hearthstone, Just
+Chatting, and League of Legends. Which test fits, and why?
+
+- **A.** Six t-tests, one for each pair of categories
+- **B.** Chi-square test
+- **C.** Pearson correlation
+- **D.** ANOVA
+
+<details class="tmpl-section"><summary>Show the answer to question 1</summary>
+
+**D.** Message length is a number, and there are four groups. **ANOVA** asks one question of all the
+groups together: is any of these means different enough from the rest that chance is an
+unconvincing explanation?
+
+- **A** runs six separate tests. Each one carries its own chance of a **false positive**, which is
+  concluding that an effect exists when it does not, and those chances pile up.
+- **B** is for two **categorical variables**. Using it here would mean cutting message length into
+  categories and throwing away most of what was measured.
+- **C** is for two numeric variables. The game category is not a number.
+
+</details>
+
+## 2. Reading the p-value
+
+For gaming against non-gaming message length, R prints `p-value = 8.077e-07`. Which reading is
+right?
+
+- **A.** If the two kinds of chat truly had the same mean length, a gap at least this large would
+  turn up less than one time in a thousand.
+- **B.** The null hypothesis has less than a 1 in 1,000 chance of being true.
+- **C.** Chance alone has less than a 1 in 1,000 probability of being the explanation.
+- **D.** The result is much stronger evidence of an important difference than *p* = .04 would be.
+
+<details class="tmpl-section"><summary>Show the answer to question 2</summary>
+
+**A.** The **p-value** is how likely a pattern at least this big would be if the null hypothesis
+were true. It describes the data under an assumption.
+
+- **B** puts a probability on the null hypothesis, which is either true or false. The p-value is a
+  statement about data, not about hypotheses.
+- **C** is the same error in other words: it reads *p* as the probability that the result is a fluke.
+- **D** slides from surprise to importance. A small p-value says the gap is probably not zero, and
+  nothing about whether it matters. That takes an effect size.
+
+</details>
+
+## 3. The effect size
+
+The same comparison gives Cohen's *d* = 0.13, from 34,762 messages. What do you write about the size
+of the gap?
+
+- **A.** It is large, because *p* < .001.
+- **B.** It is negligible, and the sample was big enough to detect it anyway.
+- **C.** It is about 13 percent of the non-gaming mean.
+- **D.** It would shrink if the study collected more messages.
+
+<details class="tmpl-section"><summary>Show the answer to question 3</summary>
+
+**B.** An **effect size** is how big a difference or a relationship is, on a scale that does not grow
+with the sample. By Cohen's benchmarks, 0.2 is small, so 0.13 is negligible. A large enough sample
+will make almost any difference statistically significant.
+
+- **A** takes size from the p-value. Significance and size are different questions.
+- **C** reads *d* as a percentage. ***d*** is the difference between two group averages, measured in
+  standard deviations. As a share of the non-gaming mean, the gap is about 15 percent.
+- **D** confuses *d* with *p*. More messages would make the estimate more precise. They would not
+  push *d* in one direction.
+
+</details>
+
+## 4. The confidence interval
+
+The 95% **confidence interval** for the difference in means runs from 3.14 to 7.28 characters. What
+does it tell you?
+
+- **A.** 95 percent of messages differ in length by 3.14 to 7.28 characters.
+- **B.** There is a 95 percent chance that this one interval holds the true difference.
+- **C.** The method that built this range captures the true difference in 95 of 100 repeated
+  samples.
+- **D.** The gap is large, because the interval does not include zero.
+
+<details class="tmpl-section"><summary>Show the answer to question 4</summary>
+
+**C.** A **confidence interval** is a range around an estimate, built by a method that captures the
+true value in a stated share of repeated samples, such as 95 in 100. This one pins the gap down
+tightly, to somewhere near three to seven characters.
+
+- **A** describes single messages. The interval is about the difference between two means. Single
+  messages vary far more, with standard deviations of 38.5 and 60.7 characters.
+- **B** is the most common misreading. The 95 percent belongs to the method over many samples. This
+  one interval either holds the true difference or it does not.
+- **D** reads size from the wrong place. Leaving out zero goes with *p* below .05. Size is in the
+  numbers themselves, and in *d*.
+
+</details>
+
+## 5. What F lets you say
+
+The ANOVA on the four categories gives *F*(3, 13429) = 92.26, *p* < .001, η² = .02. Which sentence
+does that result support by itself?
+
+- **A.** The four categories do not all share one mean length.
+- **B.** All six pairs of categories differ from each other.
+- **C.** Game category explains most of the variation in message length.
+- **D.** Just Chatting and Hearthstone have different mean lengths.
+
+<details class="tmpl-section"><summary>Show the answer to question 5</summary>
+
+**A.** *F* compares the variation between the group means against the variation within the groups. If
+the four categories shared one mean, *F* would sit near one. A significant *F* says that some pair of
+means differs.
+
+- **B** needs a follow-up test. Tukey's HSD corrects for the multiple looks, and it finds that five
+  of the six pairs differ.
+- **C** misreads η², the share of the total variation that the category accounts for. Here it is .02,
+  about two percent.
+- **D** names one pair from *F* alone. It is also the one pair Tukey's HSD does not separate
+  (*p* = .26).
+
+</details>
+
+## 6. Reading the regression
+
+You run `lm(message_length ~ is_gaming, data = analysis)`. The intercept is 33.70, the slope on
+`is_gamingTRUE` is -5.21, and *R*² is .001. What is the -5.21?
+
+- **A.** The mean length of a gaming message
+- **B.** The gap between the gaming mean and the non-gaming mean
+- **C.** The typical **residual**
+- **D.** The number of characters that gaming takes off a message
+
+<details class="tmpl-section"><summary>Show the answer to question 6</summary>
+
+**B.** Gaming status enters the model as a **dummy variable**, a category recoded as 0 and 1 so a
+regression can use it. The intercept is the non-gaming mean, and the slope is the adjustment for
+gaming. It is exactly the gap the t-test found.
+
+- **A** skips the intercept. The model's mean for gaming is the baseline plus the slope, which gives
+  28.49 characters.
+- **C** names something else. A **residual** is the gap between a real value and the value the model
+  predicts for it. Each message has its own, and here they run from -32.70 to 471.51.
+- **D** claims a cause. A regression slope describes an association, and the *R*² of .001 says gaming
+  status accounts for almost none of the variation.
+
+</details>
+
+## 7. A result above .05
+
+Across the 50 channels, message count and mean message length give *r*(48) = -.14, *p* = .35, 95% CI
+[-.40, .15]. How do you write it up?
+
+- **A.** "There is no relationship between message count and mean message length."
+- **B.** "Busier channels have shorter messages, although the result is not significant."
+- **C.** Leave it out, because it is not significant.
+- **D.** "Message count and mean message length were not detectably associated," with *r*, *p*, and
+  the interval.
+
+<details class="tmpl-section"><summary>Show the answer to question 7</summary>
+
+**D.** With only 50 channels, the study cannot tell whether a weak association exists. The interval
+shows why: it includes zero and both signs.
+
+- **A** is the common mistake. A result above .05 means a relationship was not detected, not that
+  none exists.
+- **B** reports the direction as if it had been found. The data fit a weak positive *r* as well as a
+  negative one.
+- **C** hides a result. A null result is reported in full, and the interval tells the reader how much
+  the study could not rule out.
+
+</details>
+
+## 8. When the label changes
+
+Gaming status can be defined two ways, and the finding depends on which one you use.
+
+| How the label is defined | Gaming mean | Non-gaming mean | *p* |
+|:--|--:|--:|--:|
+| The channel's usual category | 28.49 | 33.70 | < .001 |
+| The category on screen at the time | 29.11 | 28.13 | .18 |
+
+The non-gaming group in the first row is five channels. What should the write-up say?
+
+- **A.** Report the first row only, because it is significant.
+- **B.** The first row is wrong, because the second row disagrees with it.
+- **C.** Report both, and state the finding for the five mostly non-gaming channels in this sample.
+- **D.** The result is safe either way, because the test used 34,762 messages.
+
+<details class="tmpl-section"><summary>Show the answer to question 8</summary>
+
+**C.** Running the analysis again under another defensible choice is a **robustness check**. Here the
+gap reverses direction and falls to about one character, so the finding has to be stated at the
+level it was measured, along with the fact that it does not survive the other label.
+
+- **A** hides the check that failed. You report whether the finding holds under the other choice.
+- **B** treats the two rows as rivals. Neither calculation is wrong. They answer different questions.
+- **D** counts messages when the label belongs to channels. The question that matters is whether five
+  channels could have produced this gap by chance, and thousands of messages do not answer it.
+
+</details>
