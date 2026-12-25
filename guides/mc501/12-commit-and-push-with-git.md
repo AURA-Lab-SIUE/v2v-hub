@@ -35,7 +35,9 @@ The **Changes** list empties after you commit, and **Sync Changes** goes away on
 
 ## If it does not work
 
-If Git asks who you are, run these two lines in the terminal with your own name and email, then commit again:
+**A page named `COMMIT_EDITMSG` opens.** The **Message** box was empty when you selected **Commit**. Close that page, and select **Don't Save** if VS Code asks. Then type your message in the **Message** box and select **Commit** again.
+
+**A box says `Make sure you configure your "user.name" and "user.email" in git.`** Git does not know who you are yet. Select **Cancel**. Run these two lines in the terminal with your own name and email, then select **Commit** again:
 
 ```
 git config --global user.name "Your Name"

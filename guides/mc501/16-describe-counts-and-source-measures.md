@@ -511,9 +511,22 @@ episodes %>%
 
 ## If it does not work
 
-If running a line opens a box titled **Choose where to run the selected code**, press **Esc**. Do not pick **New R Interactive window** or **Create R terminal**: both start a new R that has none of your tables. Instead, click the **AURA Lab R Companion** icon on VS Code's left edge and select **Run my steps from the top**.
+If running a line opens a box titled **Run R code**, press **Esc**. Do not pick **New R Interactive window** or **Create R terminal**: both start a new R that has none of your tables. Instead, open the Command Palette, type `AURA: Run my steps from the top`, and press **Enter**. It runs your script from the first line.
 
-**`Transformation introduced infinite values in continuous x-axis`** (or `y-axis`), and some items are missing from a log-scale chart. At least one count is 0, and a log scale cannot show 0. Say in your caption how many items have 0, and chart the rest, or add 1 to every count first: `mutate(total_votes_plus1 = total_votes + 1)`, then chart the new column and say so in the caption.
+**The Command Palette lists no `AURA` commands.** VS Code does not trust the folder yet. Do step 4 of [guide 02](02-open-your-course-workspace.md#steps), then try again.
+
+If the terminal prints a message that starts with `vscode-R could not prepare optional jdv`, or lines that end with `was built under R version` and a number, nothing is wrong. Your code still ran.
+
+**`cannot open the connection` on `read_rds()`.** The file name in the quotes does not match a file in `data`. Look under `data` in the Explorer and copy the name exactly, capital letters included. If the file is not there, run your script from [guide 08](08-wrangling.md), which saves it.
+
+**The mean, median, or maximum prints `NA`.** At least one item has a blank count. Add `na.rm = TRUE` inside each one, such as `mean(total_votes, na.rm = TRUE)`, to leave the blanks out, and say in your write-up how many there were.
+
+**`log-10 transformation introduced infinite values`**, and some items are missing from a log-scale chart. At least one count is 0, and a log scale cannot show 0. Say in your caption how many items have 0, and chart the rest, or add 1 to every count first with the lines below, then chart the new column and say so in the caption.
+
+```r
+episodes <- episodes %>%
+  mutate(total_votes_plus1 = total_votes + 1)
+```
 
 **`could not find function "n_distinct"`** (or `read_rds`, `%>%`, or any other function). The `library()` lines have not run in this R session. Select them, run them, and run your line again.
 
