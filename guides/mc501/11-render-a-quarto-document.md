@@ -15,7 +15,7 @@ Prefer to watch first? The walkthrough video [Render a Quarto Document](https://
 
 5. Wait for the Terminal panel to finish. The rendered page opens in a panel beside your file.
 
-    ![](img/quarto-preview.png){fig-alt="VS Code with pilot-summary.qmd open on the left and a Quarto Preview panel on the right showing the rendered page: the title Pilot summary, the code, a table counting messages by tone, and a bar chart. The Terminal panel below shows the render finishing."}
+    ![](img/quarto-preview.png){fig-alt="VS Code with pilot-summary.qmd open on the left and a Quarto Preview panel on the right showing the rendered page: the title Pilot summary, the code, a table counting messages by tone, and the top of a bar chart. The file sits in the workspace's top folder. The Terminal panel below shows the render finishing."}
 
 6. After each change, save the file again, then run **Quarto: Preview** again from the Command Palette, as in steps 3 and 4. Saving alone does not refresh the preview.
 7. To build the final file, first close the **Quarto Preview** tab. Then run **Quarto: Render Document** from the Command Palette. If a list of formats opens, select **Render HTML**.

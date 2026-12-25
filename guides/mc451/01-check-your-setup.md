@@ -17,9 +17,9 @@ Prefer to watch first? The walkthrough video [Setup](https://siue.yuja.com/V/Vid
 
 ## What you should see
 
-![](img/check-setup.png){fig-alt="The list that opens at the top of VS Code after Check my setup. Its title reads MC 451 Research Methods: everything is installed. Under the actions Copy this report, Make a help report, and Show the full report, every row says OK: R 4.6.1, then the required R packages tidyverse, janitor, likert, rmarkdown, languageserver, httpgd, remotes, v2v, and effectsize, each with its version."}
+![](img/check-setup.png){fig-alt="The list that opens at the top of VS Code after Check my setup. Its title reads MC 451 Research Methods: everything is installed. Under the actions Copy this report, Make a help report, and Show the full report, every row says OK: R 4.6.1, the required R packages tidyverse, janitor, likert, rmarkdown, languageserver, httpgd, remotes, v2v, and effectsize, then quarto under Recommended R packages, the programs Quarto and Git, and the Quarto and R extensions for VS Code."}
 
-A list opens at the top of VS Code. Its title reads **MC 451 Research Methods: everything is installed**, and every row says **OK**. Your version numbers may be newer, and your list may have more rows. If it also offers **Install the recommended packages too**, you can select it, but the course works without them. Press **Esc** to close the list; the same report stays in the Output panel.
+A list opens at the top of VS Code. Its title reads **MC 451 Research Methods: everything is installed**, and every row says **OK**. Your version numbers may be newer, and your list may have more rows. If it also offers **Install the recommended packages too**, select it, then run **AURA: Check my setup** again. One of those packages, `quarto`, is the one you need to publish your White Paper. Press **Esc** to close the list; the same report stays in the Output panel.
 
 ## On a Mac
 

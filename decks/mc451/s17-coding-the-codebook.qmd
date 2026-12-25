@@ -148,7 +148,7 @@ Loading your own source from a file uses a different first line, `read_csv()`; e
 
 ## The Companion Writes This Block
 
-![](images/companion-write-r-code-load.png){fig-alt="VS Code editor showing a script named wrangle.R. The R Companion inserted a commented block: library(tidyverse), library(v2v), chat <- twitch_chat(), streams <- twitch_streams(), glimpse(chat), and glimpse(streams)." width="100%"}
+![](images/companion-write-r-code-load.png){fig-alt="VS Code editor showing the commented block the R Companion inserted: library(tidyverse), library(v2v), options(scipen = 10), chat <- twitch_chat(), streams <- twitch_streams(), glimpse(chat), and glimpse(streams)." width="100%"}
 
 - **Write R code** in the R Companion, then **Load the course Twitch corpus**
 - The block arrives with its comments, ready to run

@@ -15,7 +15,7 @@ Prefer to watch first? The wrangling part of this walkthrough video shows these 
 
 ## What you should see
 
-![](img/write-r-code-load.png){fig-alt="VS Code editor showing a script named wrangle.R with a commented block the R Companion inserted: library(tidyverse), library(v2v), chat <- twitch_chat(), streams <- twitch_streams(), glimpse(chat), and glimpse(streams)."}
+![](img/write-r-code-load.png){fig-alt="VS Code editor showing the commented block the R Companion inserted: library(tidyverse), library(v2v), options(scipen = 10), chat <- twitch_chat(), streams <- twitch_streams(), glimpse(chat), and glimpse(streams)."}
 
 The terminal lists the columns of `chat` (35,267 rows) and `streams` (32,276 rows). Scroll up in the terminal if the counts have already passed.
 

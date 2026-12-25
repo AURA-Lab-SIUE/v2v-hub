@@ -160,7 +160,7 @@ streams <- v2v::twitch_streams()
 
 ## The Companion Writes the Loading Block
 
-![](images/companion-write-r-code-load.png){fig-alt="VS Code editor showing a script named wrangle.R. The R Companion inserted a commented block: library(tidyverse), library(v2v), chat <- twitch_chat(), streams <- twitch_streams(), glimpse(chat), and glimpse(streams)." width="100%"}
+![](images/companion-write-r-code-load.png){fig-alt="VS Code editor showing the commented block the R Companion inserted: library(tidyverse), library(v2v), options(scipen = 10), chat <- twitch_chat(), streams <- twitch_streams(), glimpse(chat), and glimpse(streams)." width="100%"}
 
 - The block arrives with its comments, so it can sit in a graded script
 - It ends with `glimpse()` on each table, the look at the data the next slides read

@@ -18,9 +18,9 @@ Open your own copy of the course workspace, the folder that holds your journal, 
 
 4. If a bar at the top says **Restricted Mode**, select **Manage**, then **Trust**. Then close the trust page with the **×** at its top right. Do not select **Don't Trust**, the blue button that is left. Until you trust the folder, R does not run, and the R Companion's icon and its AURA commands are missing.
 
-    ![](img/restricted-mode-bar.png){fig-alt="The bar across the top of VS Code reads: Restricted Mode is intended for safe code browsing. Trust this folder to enable all features. It ends with the links Manage and Learn More."}
+    ![](img/restricted-mode-bar.png){fig-alt="The bar across the top of VS Code reads: Restricted Mode is intended for safe code browsing. Trust this folder to enable all features. It ends with the links Manage and Learn More. Below it, the Explorer lists the workspace folders."}
 
-    ![](img/workspace-trust.png){fig-alt="The Workspace Trust page that Manage opens. Under In a Trusted Folder is the blue Trust button; beside it, In Restricted Mode lists the features that stay off."}
+    ![](img/workspace-trust.png){fig-alt="The Workspace Trust page that Manage opens. Under In a Trusted Folder is the blue Trust button; beside it, In Restricted Mode lists the features that stay off. The × that closes the page is at the top right."}
 
 ## What you should see
 
