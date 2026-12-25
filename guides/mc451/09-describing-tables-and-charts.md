@@ -35,7 +35,7 @@ Your analysis file is the same shape: one row per item you coded, your code colu
 ## Step 1: Open a script, load the packages, and load your analysis file
 
 1. In the Explorer, right-click (on a Mac, Control-click or click with two fingers) the empty space below the file list and select **New File...**. Type `describe.R` and press **Enter**.
-2. Open an R terminal: **View**, then **Command Palette...** (or **Ctrl+Shift+P**; **Cmd+Shift+P** on a Mac), type `AURA: Open an R terminal`, and press **Enter**. Wait for the `>` prompt.
+2. Open an R terminal if one is not open: **View**, then **Command Palette...** (or **Ctrl+Shift+P**; **Cmd+Shift+P** on a Mac), type `AURA: Open an R terminal`, and press **Enter**. Wait for the `>` prompt.
 
 Type these lines into `describe.R`, select them, then right-click them (on a Mac, Control-click or click with two fingers) and select **Run the selected lines in R** (keyboard: **Ctrl+Enter**, or **Cmd+Enter** on a Mac):
 
@@ -171,7 +171,7 @@ episodes %>%
 
 **Check:** `focus` has an `<NA>` row with 1 episode: the blank cell [guide 08](08-wrangling.md) found and left blank. Keep it in the table and say so in your write-up. In `producer`, `Saban/Disney` has only 5 episodes. A group that small gives shaky percents and averages, so watch it in every later step.
 
-**The R Companion shortcut:** click the **AURA Lab R Companion** icon on VS Code's left edge. Under **Describe**, click **Frequency table**, then **Choose columns from a data file**. A window opens: double-click the `data` folder, click your analysis file (`episodes_analysis.RDS` here), and click **Open**. Then click the column you want. The Companion writes the lines for a table named `analysis`, so in the first line it writes, change `analysis` to your table's name (`episodes` here). It writes `count(threat, sort = TRUE)`, which lists the biggest group first instead of in your factor order. Its comment line says "Count each channel type" whatever column you pick, so change the comment to match your column.
+**The R Companion shortcut:** click the **AURA Lab R Companion** icon on VS Code's left edge. Click **Describe**, near the bottom of the list, to open it. Click **Frequency table**, then **Choose columns from a data file**. A window opens: double-click the `data` folder, click your analysis file (`episodes_analysis.RDS` here), and click **Open**. Then click the column you want. The Companion writes the lines for a table named `analysis`, so in the first line it writes, change `analysis` to your table's name (`episodes` here). Do not select **Run it** until you have made that change. It writes `count(threat, sort = TRUE)`, which lists the biggest group first instead of in your factor order. Its comment line says "Count each channel type" whatever column you pick, so change the comment to match your column.
 
 **In the worksheet (Twitch):** Tasks 1.1, 1.2, and 1.3. **What you should see** for Task 1.1: `gaming` `31309` (88.8%), `non-gaming` `3457` (9.8%), and `NA` `501` (1.4%). Task 1.3 adds a `filter(!is.na(...))` line first, because only thirty messages have your code.
 
@@ -269,7 +269,7 @@ episodes %>%
 
 **Check:** the `n` column adds up to your rows (119 for `focus`, after the blank one is dropped). Monster episodes average about half a point lower (7.16) than villain (7.71) or no-threat episodes (7.79). The three `focus` groups sit within 0.15 of each other. A description can say how big a gap is; whether it is bigger than chance is a test, in [guide 10](10-tests-and-check-my-test-choice.md).
 
-**The R Companion shortcut:** under **R3 Describe**, **Summary by group**, then **Choose the table and the columns**. It asks for the column to group by, then the number column, and writes the same lines with a `filter(!is.na(...))` line and `na.rm = TRUE` added.
+**The R Companion shortcut:** under **Describe**, **Summary by group**, then **Choose the table and the columns**. Pick your table (`episodes` here). It then asks for the column to group by, then the number column, and writes the same lines with a `filter(!is.na(...))` line and `na.rm = TRUE` added.
 
 **In the worksheet (Twitch):** Tasks 2.1 and 2.2. **What you should see** for Task 2.1: `n` `35263`, `mean` `29.0`, `median` `17`, `sd` `41.2`. There the mean is far above the median, the opposite of the ratings here.
 
@@ -329,7 +329,7 @@ episodes %>%
 
 **Check:** the grid's cells add up to your rows (120). The shares table has 11 rows, not 12: `Saban/Disney` has no `none` row, because `count()` prints only the combinations it finds. The grid shows that missing combination as `0`. Read across a producer's rows: villain episodes are 0.742 of Disney's episodes, and no-threat episodes are 0.5 of Saban Brands'.
 
-**The R Companion shortcut:** under **R3 Describe**, **Crosstab with proportions**, then **Choose the table and the two columns**. It writes both tables, with a `filter()` line that drops rows missing either column.
+**The R Companion shortcut:** under **Describe**, **Crosstab with proportions**, then **Choose the table and the two columns**. Pick your table, then the two columns. It writes both tables, with a `filter()` line that drops rows missing either column.
 
 **In the worksheet (Twitch):** Tasks 3.1 and 3.2, viewer band by channel type. **What you should see** in Task 3.2: non-gaming is `0.088` of the small band and `0.2` of the medium band, and the large band has no non-gaming row at all.
 
@@ -397,9 +397,9 @@ ggsave("figures/rating-by-threat.png", fig_rating_threat,
 
 ![](img/own-09-rating-by-threat.png){fig-alt="Rating by threat: monster episodes lowest, villain and no threat near 7.8."}
 
-**Check:** the thick lines match the medians from Step 3 (7.1, 7.75, and 7.8). One monster dot sits above the end of its whisker, near 9: an outlier, found by name in the MC 501 diagnostics below.
+**Check:** the thick lines match the medians from Step 3 (7.1, 7.75, and 7.8). One monster dot sits above the end of its whisker, near 9: an outlier, a value far from the rest of its group.
 
-**The R Companion shortcut:** under **R3 Describe**, **Boxplot**, then **Choose the table and the columns**. It asks for the number column, then the column to group by, and writes a plain boxplot with `YOUR TURN` lines in `labs()` for the title, the axis labels, and the alt text. Add the `geom_jitter()` line yourself if you want every item shown.
+**The R Companion shortcut:** under **Describe**, **Boxplot**, then **Choose the table and the columns**. Pick your table. It then asks for the number column, then the column to group by, and writes a plain boxplot with `YOUR TURN` lines in `labs()` for the title, the axis labels, and the alt text. Add the `geom_jitter()` line yourself if you want every item shown.
 
 ### Chart 3: how one number column spreads out
 
@@ -430,13 +430,15 @@ ggsave("figures/rating-histogram.png", fig_rating_hist,
 
 **Check:** the bars add up to your rows (120). The bin width is a choice you made, so name it in your disclosure sentence: wider bins smooth the shape, narrower ones show more bumps.
 
-**The R Companion shortcut:** under **R3 Describe**, **Histogram**, then **Choose the table and the columns**. It writes `geom_histogram(bins = 30)`, thirty bins whatever the range. Change it to a `binwidth` that suits your column.
+**The R Companion shortcut:** under **Describe**, **Histogram**, then **Choose the table and the columns**. Pick your table, then the number column. It writes `geom_histogram(bins = 30)`, thirty bins whatever the range. Change it to a `binwidth` that suits your column.
 
 **In the worksheet (Twitch):** Part 4, Tasks 4.1 (a filled bar chart like Chart 1), 4.2 (a boxplot with jitter like Chart 2), and 4.3 (a chart of your own choice, such as a histogram). There the alt text goes on each chunk's `#| fig-alt:` line, the Quarto way to attach it. In your own `.qmd`, put the same sentence on that line. After each chart, the worksheet asks for one sentence disclosing a choice you made and two to three sentences of interpretation.
 
 ## If it does not work
 
-If running a line opens a box titled **Choose where to run the selected code**, press **Esc**. Do not pick **New R Interactive window** or **Create R terminal**: both start a new R that has none of your tables. Instead, click the **AURA Lab R Companion** icon on VS Code's left edge and select **Run my steps from the top**. It runs your file from the first line, in the same R as **Run it**.
+If running a line opens a box titled **Run R code**, press **Esc**. Do not pick **New R Interactive window** or **Create R terminal**: both start a new R that has none of your tables. Instead, open the Command Palette, type `AURA: Run my steps from the top`, and press **Enter**. It runs your script from the first line. In a worksheet that still has blanks (`__`), it stops at the first blank, so use the steps in [guide 04](04-load-the-course-data.md#if-it-does-not-work) there.
+
+**A red notice says `Backend 'lintr' requires lintr`.** Close it. It is about an extra this course does not use, and your lines still run.
 
 **`cannot open the connection` on `read_rds()`.** The file name in the quotes does not match a file in `data`. Look under `data` in the Explorer and copy the name exactly, capital letters included.
 
@@ -451,6 +453,6 @@ Error in read_rds("data/episodes_analysis.RDS") :
 
 R does not know that function yet, because the `library()` lines at the top of your file have not run in this R session. That happens after R restarts, or when you run a line from the middle of your file first. Select the `library()` lines, right-click them (on a Mac, Control-click or click with two fingers), select **Run the selected lines in R**, and run your line again the same way. `read_csv()`, `read_rds()`, `glimpse()`, `pull()`, and `%>%` come from `library(tidyverse)`; `theme_v2v()` and `scale_fill_v2v()` come from `library(v2v)`. If the `library()` lines have run, check the spelling: R reads `Read_csv` and `read_csv` as two different names.
 
-**A chart does not appear, or R prints a `+` and waits.** Check that every `+` sits at the end of a line, not at the start of the next one, and that every `(` has its `)`. Press **Esc** in the terminal to stop the waiting, fix the line, and run the chart again.
+**A chart does not appear, or R prints a `+` and waits.** Check that every `+` sits at the end of a line, not at the start of the next one, and that every `(` has its `)`. To stop the waiting, click in the terminal and press **Ctrl+C** (on a Mac too, **Control+C**). The `>` comes back. Then fix the line and run the chart again.
 
 **The rows of a table come out in alphabetical order.** The column is text, not a factor. Go back to [guide 08](08-wrangling.md), Step 7, set the factor order, and save the analysis file again.
