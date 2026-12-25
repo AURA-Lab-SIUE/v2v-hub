@@ -135,15 +135,15 @@ Krippendorff's alpha for each variable, computed on a re-code of the same titles
 
 Alpha of .80 or higher for each variable, the level Lombard et al. (2002) call acceptable in most situations; .67 to .79 is reported as tentative. A stability figure is a weaker claim than agreement between two coders, so it is reported as stability and never as intercoder agreement.
 
-## The stability procedure and a fresh sample
+## The stability procedure and its sample
 
-Code a seeded random sample of 20 titles, wait at least one week without looking at the first codes, then code the same 20 again from the store pages on a fresh copy of the sheet with no code columns. Compare the two passes variable by variable. Twenty is about 14 percent of the 139 titles, above the 10 percent minimum.
+Code a seeded random sample of 20 titles, wait at least one week without looking at the first codes, then code the same 20 again from the store pages on a fresh copy of the sheet with no code columns. Compare the two passes variable by variable. These 20 titles are the pilot, and in this course the pilot re-code is the stability test for the whole study. A published study re-codes 10 to 20 percent of its items; 20 is about 14 percent of the 139 titles.
 
 Draw the 20 after the codebook is frozen, from titles that played no part in building it: the 20 store pages read for the memo are excluded. Write the seed in the script so the draw can be repeated.
 
 ## When it fails, and reporting a disappointing number
 
-Revise the decision rules for the failing variable, write down what changed, and re-code a fresh seeded sample of 20. Change only the rules, never a genre's definition, and date the revised rules before opening any new page, so the codebook does not bend toward your own habits.
+Revise the decision rules for the failing variable, write down what changed, and say in the Methods that the figure comes from before the change. Change only the rules, never a genre's definition, and date the revised rules before opening any new page, so the codebook does not bend toward your own habits.
 
 Report every alpha, for every variable and every round, including any below .80. For a low figure, say that your own reading of that variable shifted between passes, name the result that rests on it, and call that result tentative.
 

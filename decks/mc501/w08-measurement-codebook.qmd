@@ -26,7 +26,7 @@ Each student's own version of these points, with examples from their own topic, 
 ## Research Proposals: Fixes for Your Coding Plan
 
 - **What you code:** name the unit you code (for example, one post or one comment) and the fixed categories each item can receive
-- **Recode check:** code about 10 percent of your items again, 48 or more hours later, with your first codes hidden; rewrite the rule behind any code that changed
+- **Recode check:** code your pilot items again, 48 or more hours later, with your first codes hidden; rewrite the rule behind any code that changed
 - **Comparison:** for each research question, say what you will compare, and match it to the level of measurement of each variable
 
 ::: {.notes}
@@ -212,7 +212,7 @@ unmeasurable definition.
 :::
 
 ::: {.define}
-**Stability:** how closely your own codes match when you code the same items a second time, after a gap. Example: re-coding 10 percent of the messages 48 hours later and comparing the two passes.
+**Stability:** how closely your own codes match when you code the same items a second time, after a gap. Example: re-coding your pilot messages 48 hours later and comparing the two passes.
 :::
 
 ## Validity Means Accuracy
@@ -285,7 +285,7 @@ Your study has one coder, so intercoder reliability cannot be established. Discu
 - In your study you are both researcher and coder
     - Question: what specific risk does that create, and what would catch it? A good answer names one way your expectations could change a code and one check that would reveal it
 - A codebook pilot of about 30 units is the usual rule of thumb (Lombard et al., 2002)
-- The reliability sample you report needs at least 50 units or 10 percent of the sample, and rarely more than 300 (Lombard et al., 2002)
+- A published study's reliability sample needs at least 50 units or 10 percent of the sample, and rarely more than 300 (Lombard et al., 2002)
 
 ## The Standard Two-Coder Protocol, Steps 1 and 2
 
@@ -342,7 +342,7 @@ In step 1 you may not explain what you meant; the codebook must work on its own.
 ## Reliability Thresholds
 
 - State your threshold, with its source, before you compute the statistic
-    - Kappa of 0.70 or higher is the course floor (Landis & Koch, 1977)
+    - Kappa of 0.70 or higher is the course floor (Lombard et al., 2002, for exploratory studies)
     - 0.90 nearly always acceptable, 0.80 in most situations, 0.70 in some exploratory studies (Lombard et al., 2002)
     - Alpha of 0.80, or 0.667 for tentative conclusions (Krippendorff, 2018)
 - If the result is below your threshold, revise the codebook; a caveat is not enough
@@ -352,7 +352,8 @@ compute kappa before comparing the result with the 0.70 floor.
 
 ## Reliability Sample Size and Computing Kappa
 
-- The reliability sample needs at least 50 coded units
+- In this course, your 20 to 30 pilot items are the reliability sample
+- In a published study, it needs at least 50 coded units
     - If some categories are rare, 100 or more units are preferred
 - `v2v::reliability()` computes kappa and labels its strength, such as "substantial"
 
@@ -361,21 +362,21 @@ compute kappa before comparing the result with the 0.70 floor.
 You have no second coder, so you report **stability** (intracoder reliability), and your
 protocol uses that word.
 
-1. **Re-code at least 10 percent** of your coded items, **48 hours or more** later, with your
-   first codes **hidden**
-2. Draw that sample **fresh**, at random from items you did not use to build or revise the codebook
+1. **Re-code your pilot items**, **48 hours or more** later, with your first codes **hidden**
+2. Draw the pilot at random, from items you did not use to build the codebook
 3. **Report the statistic even if it is lower than you hoped**, with the revision rule you would apply
 4. Name **three safeguards** against your coding drifting over time, and write the second-coder counterfactual
 
 ## Stability Compared with Two-Coder Agreement
 
-In this course, 10 percent is enough to practice; published studies re-code 10 to 20 percent.
+In this course the pilot re-code is the stability test for the whole study, and there is no
+second re-code. Published studies re-code 10 to 20 percent of their items.
 
 Stability is weaker evidence than agreement between two coders. Following the four steps of
 the one-coder protocol makes your stability report honest.
 
 ::: {.notes}
-In this course about 10 percent is enough to practice the mechanics; a study meant for publication re-codes 10 to 20 percent of its items. The reported reliability sample is no fewer than 50 units or 10 percent of the full sample (Lombard, Snyder-Duch, & Bracken, 2002).
+In this course the pilot re-code is the stability test for the whole study; a study meant for publication re-codes 10 to 20 percent of its items. In a published study, the reliability sample is no fewer than 50 units or 10 percent of the full sample (Lombard, Snyder-Duch, & Bracken, 2002).
 :::
 
 ## If Your Reliability Falls Below the Threshold
@@ -388,7 +389,7 @@ In this course about 10 percent is enough to practice the mechanics; a study mea
 - Keep a record so the codebook does not drift toward your habits
     - Log every change with its date and reason
     - Re-code the affected items under the new version
-- **Report the first number anyway**, and explain what it showed you about the codebook
+- **Report the first number anyway**, say it comes from before your codebook changes, and explain what it showed you
 
 ## Five Safeguards: Use at Least Three
 

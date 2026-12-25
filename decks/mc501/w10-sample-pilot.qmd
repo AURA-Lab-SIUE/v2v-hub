@@ -377,7 +377,7 @@ v2v::reliability(
     - It adds your coding columns beside the sampled CSV and never changes the original file
 - **Reliability grid:** saves your two passes as a CSV and writes the `reliability()` call, with `method = "alpha"` or `"kappa"`
 
-![](images/companion-data-viewer.png){fig-alt="The R Companion data viewer showing the Twitch chat sample, 35,267 rows. Row 5 has channel xqcow and a message beginning @xQcOW PLAY JACKBOX. Row 1 is a string of question marks and row 2 repeats TriEasy Clap." width="62%"}
+![](images/companion-data-viewer.png){fig-alt="The R Companion data viewer showing the Twitch chat sample, 35,267 rows. Row 5 has channel xqcow and a message beginning @xQcOW PLAY JACKBOX. Row 1 is a string of question marks and row 2 repeats TriEasy Clap. The sender column shows viewer_1 to viewer_6 in place of the real account names." width="62%"}
 
 ## A Worked Failure
 
@@ -447,7 +447,8 @@ Due Monday, November 9, 11:59 PM. Submit the plan and the pilot together as one 
 8. **Every codebook revision the pilot required**, with the wording before and after
 9. **One paragraph on the full coding run:** how long it will take and what you will change
 
-Include a few hard items on purpose, so the pilot tests the rules most likely to need a revision.
+To test the rules most likely to need a revision, code a few hard items on purpose in a separate
+set, and leave them out of the stability statistic.
 
 ## Unit of Analysis and Key
 

@@ -203,7 +203,7 @@ format:
 - **Frame:** the 50-channel working corpus, balanced by category
 - **Sample:** 1,500 messages, stratified
 - **Measurement:** directed, broadcast, or unclassifiable
-- **Reliability:** one coder, so a 10 percent re-code after 48 hours
+- **Reliability:** one coder, so the pilot messages are re-coded after 48 hours
     - Reported as stability, never as agreement
 - **Analysis, committed now:** proportions compared by category, with effect size
 
@@ -214,7 +214,7 @@ format:
 :::
 
 ::: {.define}
-**Stability:** how closely your own codes match when you code the same items a second time, after a gap. Example: re-coding 10 percent of the messages 48 hours later and comparing the two passes.
+**Stability:** how closely your own codes match when you code the same items a second time, after a gap. Example: re-coding your pilot messages 48 hours later and comparing the two passes.
 :::
 
 - One coder can show stability, and agreement needs a second coder
