@@ -81,9 +81,9 @@ analysis %>%
 **On your data:** `ggplot(your_data, aes(x = group, fill = category)) + geom_bar(position = "fill")`
 
 **If it breaks:** giving `geom_bar()` a `y` as well gives
-`Problem while computing stat`. Drop the `y`, or switch to `geom_col()`. If no names appear and R
-says `The following aesthetics were dropped during statistical transformation: label`, `geom_label()`
-is missing its `group =`.
+`Problem while computing stat`. Drop the `y`, or switch to `geom_col()`. If R says
+`geom_label() requires the following missing aesthetics: label`, the part that is missing is
+`group =`: add `group = channel_type` after the `label`.
 
 ## `geom_histogram()`: the shape of one number
 

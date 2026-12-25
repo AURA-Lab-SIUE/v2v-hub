@@ -370,6 +370,8 @@ ggsave("figures/threat-by-producer.png", fig_threat_producer,
 
 **Check:** four bars of the same height, a name in every part, in your factor order, and `threat-by-producer.png` in `figures`. On the `Disney` bar, the name `none` is taller than its part, because that part is 1 episode. A bar stretched to 100 percent hides how many episodes it holds: the `Saban/Disney` bar is 5 episodes. Say so in the sentence that discloses your choices.
 
+If your own column has blank cells, they make a part with no name. Add the `filter(!is.na(...)) %>%` line from Step 3 under the first line, with your column's name inside, and say in the same sentence how many rows you left out.
+
 **The R Companion:** its **Bar chart** counts one column at a time, so type this chart yourself, as the worksheet does.
 
 ### Chart 2: a number column compared across groups
