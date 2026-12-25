@@ -310,7 +310,7 @@ both_passes %>%
 
 The number to report is the `Kappa` line: 0.746 for `threat` and 0.844 for `focus`. "Subjects" is your items, and "Raters = 2" is your two passes; it says raters because kappa was built for two coders, but here both are you. Leave the z and the p-value out of your write-up: they test whether kappa is above zero, which is not what a stability check asks.
 
-**Read the number against the course floor:** kappa of 0.70 or higher is good enough to go on, and 0.80 is comfortable. Below 0.70, fix the codebook rule behind the disagreements from Step 7 and pilot again before you code your full sample. In the example, `threat` clears the floor and `focus` is comfortable. The [threshold table on the reliability cheat sheet](../../resources/cheat-sheets/reliability.html#read-the-number-against-the-threshold) has the details.
+**Read the number against the course floor:** kappa of 0.70 or higher is good enough to go on, and 0.80 is comfortable. Below 0.70, fix the codebook rule behind the disagreements from Step 7 and pilot again on new items before you code your full sample. In the example, `threat` clears the floor and `focus` is comfortable. The [threshold table on the reliability cheat sheet](../../resources/cheat-sheets/reliability.html#read-the-number-against-the-threshold) has the details.
 
 ### If your codebook calls for Krippendorff's alpha
 

@@ -248,7 +248,7 @@ You should now have:
 
 ## Before Next Time
 
-- Revise the codebook against your disagreement list, then re-pilot
+- Revise the codebook against your disagreement list; if your number was below 0.70, pilot again
 - Read [Chapter 11, Wrangling the Data](https://aura-lab.siue.edu/v2v/chapters/chapter11.html)
 - Next week you work in R on the data itself
     - Unreadable timestamps, missing variables, and two tables that need joining
