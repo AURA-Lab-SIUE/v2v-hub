@@ -288,11 +288,12 @@ Wait at least 48 hours after pass 1. Do not open your pass 1 codes. Then code ev
 **Do not run Step 5 again once you start.** It writes a new, empty `pilot-recode.csv` over the old one, and any codes typed in that file are gone. Do not use Excel for this step: it can change long ids.
 
 1. In a web browser, go to `sheets.google.com` and sign in. Click **Blank spreadsheet**.
-2. Click **File**, then **Import**. Click the **Upload** tab, then **Browse**, and choose `pilot-recode.csv` in your workspace's `data` folder.
-3. In the **Import file** box, set **Import location** to **Replace spreadsheet**. Uncheck **Convert text to numbers, dates, and formulas**, so long ids stay text. Click **Import data**.
-4. Type a code in the `threat_p2` cell of every row.
-5. Click **File**, then **Download**, then **Comma Separated Values (.csv)**.
-6. Open your Downloads folder (File Explorer on Windows, Finder on a Mac) and drag the downloaded file onto the `data` folder in VS Code's Explorer. Right-click it there (on a Mac, Control-click or click with two fingers), select **Rename...**, type `pilot-recode-done.csv`, and press **Enter**. If VS Code says that name already exists, delete the older `pilot-recode-done.csv` first.
+2. Go back to VS Code. In the Explorer, open the `data` folder, right-click `pilot-recode.csv`, and select **Copy Path** (not **Copy Relative Path**). Nothing changes on screen.
+3. In the browser again, click **File**, then **Import**. Click the **Upload** tab, then **Browse**. A window for choosing a file opens. Click its **File name** box at the bottom, press **Ctrl+V**, and press **Enter**. On a Mac, press **Command+Shift+G**, then **Command+V**, then **Return**, and click **Open**.
+4. In the **Import file** box, set **Import location** to **Replace spreadsheet**. Uncheck **Convert text to numbers, dates, and formulas**, so long ids stay text. Click **Import data**.
+5. Type a code in the `threat_p2` cell of every row.
+6. Click **File**, then **Download**, then **Comma Separated Values (.csv)**.
+7. Open your Downloads folder (File Explorer on Windows, Finder on a Mac) and drag the downloaded file onto the `data` folder in VS Code's Explorer. Right-click it there (on a Mac, Control-click or click with two fingers), select **Rename...**, type `pilot-recode-done.csv`, and press **Enter**. If VS Code says that name already exists, delete the older `pilot-recode-done.csv` first.
 
 For the example, use the practice file `pilot-recode-done.csv` from the example data list.
 
