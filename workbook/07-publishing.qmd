@@ -105,11 +105,11 @@ Install the PDF tool first: follow Step 3 of `14-publishing-your-paper.qmd`. The
 
 1. **Opening hook** (2 to 3 sentences): why should anyone care about your topic? Start with a concrete example or a surprising fact.
 2. **Background** (1 to 2 paragraphs): what do we already know? Cite your sources in the text in the style you chose, and add each one to `references.qmd`.
-3. **Theory** (1 paragraph): which communication theory frames your study, and how does it connect to your variables? The rubric asks for a lens that is doing work rather than decoration, so the theory has to set up something your study can actually deliver.
+3. **Theory** (1 paragraph): which communication theory frames your study, and how does it connect to your variables? Your theory has to do a job: it sets up something your study can show.
 4. **Research Questions** (list): state both RQs exactly as you wrote them in your Topic Selection & RQs assignment.
 
 ::: {.undergraduate-only}
-Aim for roughly 500 to 700 words. That is guidance for pacing, not a graded threshold; the rubric scores whether the question is clear and the lens is load-bearing.
+Aim for roughly 500 to 700 words. That is guidance for pacing, not a graded threshold; the rubric scores whether the question is clear and whether your theory does its job.
 :::
 
 ::: {.graduate-extension}
@@ -131,11 +131,11 @@ The rubric standard is repeatability: enough detail that another researcher coul
 5. **Wrangling** (1 paragraph): the steps between raw file and analysis-ready data.
 
 ::: {.undergraduate-only}
-Aim for roughly 400 to 600 words. Methods carries the single largest block of points in the rubric, so specificity pays here more than anywhere else in the paper.
+Aim for roughly 400 to 600 words. Methods is worth more points than any other section, so be specific here.
 :::
 
 ::: {.graduate-extension}
-Methods carries three **transparency markers**, and each is checked explicitly:
+Methods includes three **transparency markers**, and each one is checked:
 
 1. **A data provenance statement**: the source, the access method, and the collection window, stated so a reader can reconstruct the dataset.
 2. **A coder reliability report**: your intracoder stability figure, the re-code procedure that produced it, and the threshold you applied before coding the full sample. You are the only coder, so name the single-coder limitation as such.
@@ -217,7 +217,7 @@ Write this **last**. The abstract summarizes all four IMRaD sections in one para
 On its own line below the abstract, name your citation style in one sentence.
 
 ::: {.graduate-extension}
-Graduate submissions carry an **executive summary** in addition to the abstract. The abstract is written for a researcher deciding whether to read the paper; the executive summary is written for a client or editor deciding what to do about it. Lead with the finding and its practical consequence, not with the method.
+Graduate submissions include an **executive summary** in addition to the abstract. The abstract is written for a researcher deciding whether to read the paper; the executive summary is written for a client or editor deciding what to do about it. Lead with the finding and its practical consequence, not with the method.
 :::
 
 ## Reproducibility: No Pasted Numbers
@@ -291,7 +291,7 @@ If `v2v::deploy_portfolio()` stops with a message the two fixes above do not cov
 ::: {.graduate-extension}
 - [ ] Executive summary included alongside the abstract
 - [ ] Literature review draws on 15 or more sources
-- [ ] Methods carries all three transparency markers, including the pre-registration file cited by path and commit
+- [ ] Methods includes all three transparency markers, including the pre-registration file cited by path and commit
 - [ ] Power statistics reported with the effect sizes
 - [ ] **Conference poster** PDF added to the ZIP file (a separate requirement, shared with MC 500)
 :::

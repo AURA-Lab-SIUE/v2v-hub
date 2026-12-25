@@ -85,7 +85,7 @@ Key terms from this workbook, defined in plain English.
 : R's native file format for saving data. Unlike CSV, RDS preserves factor levels, data types, and column attributes. Always save cleaned data as RDS.
 
 **Standardized Residual**
-: A number showing how much a specific cell in a contingency table deviates from what you'd expect under the null hypothesis. Values above +2 or below -2 indicate cells that are notably different from expected; these are the combinations "driving" your chi-square result.
+: A number showing how much a specific cell in a contingency table deviates from what you'd expect under the null hypothesis. Values above +2 or below -2 indicate cells that are clearly different from expected; these are the combinations "driving" your chi-square result.
 
 **Statistical Significance**
 : A result is "statistically significant" when the p-value falls below a chosen threshold (usually .05). It means the pattern would be surprising if there were nothing going on. It does NOT mean the finding is important, meaningful, or large.

@@ -230,7 +230,7 @@ pokemon_clean %>%
 ::: {.callout-tip}
 ## The `TRUE ~` Catch-All
 
-The `TRUE ~ NA_character_` line handles anything that didn't match above, including any remaining `NA` values. Without it, unmatched rows silently become `NA`, which is confusing to debug. Always include a catch-all.
+The `TRUE ~ NA_character_` line handles anything that didn't match above, including any remaining `NA` values. Without it, unmatched rows turn into `NA` with no warning, which is hard to spot. Always include a catch-all.
 :::
 
 ### Create a size class

@@ -134,7 +134,7 @@ Notice what did not happen. There was no file path to get wrong, no download ste
 
 ### Step 5: Check your environment with `v2v::setup()`
 
-The course package carries its own diagnostic:
+The course package has its own check:
 
 ```r
 v2v::setup()
@@ -152,7 +152,7 @@ Note the `v2v::` in front of the function name. It tells R, and tells you, that 
 
 ## Quarto documents (.qmd)
 
-All of your R assignments are written in **Quarto documents**, files ending in `.qmd`. A Quarto document mixes text and code in a single file. When you "render" it, Quarto runs your R code, captures the output (tables, charts, numbers), and produces a polished PDF or HTML document.
+All of your R assignments are written in **Quarto documents**, files ending in `.qmd`. A Quarto document mixes text and code in a single file. When you "render" it, Quarto runs your R code, puts the output (tables, charts, numbers) under it, and makes a finished PDF or HTML document.
 
 ### The structure of a .qmd file
 
@@ -186,7 +186,7 @@ chat <- twitch_chat()
 When you click **Render** in the Quarto preview (or press `Ctrl/Cmd+Shift+K`), Quarto:
 
 1. Runs all the R code chunks in order
-2. Captures their output (tables, charts, printed results)
+2. Saves their output (tables, charts, printed results)
 3. Combines the text and output into a finished document
 4. Saves it as an HTML page (a PDF needs one more tool, installed in Chapter 7)
 

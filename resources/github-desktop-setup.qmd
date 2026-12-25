@@ -27,7 +27,7 @@ Your workspace repository already exists: you created it from the template and c
 
 1. Open GitHub Desktop
 2. Click **File > Add Local Repository**
-3. Navigate to your cloned workspace folder and select it
+3. Find your cloned workspace folder and select it
 4. You should now see your workspace files listed in the "Changes" tab
 
 Do not use **File > New Repository**. That makes a second, unconnected repository, and your work would stop matching the URL you submitted.
@@ -51,7 +51,7 @@ Your repository is already on GitHub, and already public, because it came from t
 
 1. Click **Push origin** in the top bar
 2. Refresh your repository page on github.com, and your commit is there
-3. Your workspace lives at `https://github.com/YOUR-USERNAME/mc451-workspace`
+3. The address of your workspace is `https://github.com/YOUR-USERNAME/mc451-workspace`
 
 ---
 

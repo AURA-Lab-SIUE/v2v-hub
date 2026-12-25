@@ -31,7 +31,7 @@ There is not one hypothesis test. There are many, and which one applies depends 
 ::: {.callout-important}
 ## Hypotheses Come First
 
-Write your hypotheses *before* you run any code. This is not optional. It's how science works. You decide what you're testing, then test it. You don't look at the results and then decide what you were testing.
+Write your hypotheses *before* you run any code. You decide what you're testing, then you test it. If you look at the results first, you can no longer say you predicted them.
 :::
 
 Every chi-square test has two hypotheses:
@@ -275,7 +275,7 @@ One more number belongs in the report: how many channels stand behind each group
 
 The American Psychological Association (APA) format is one widely used style for reporting statistical results, and the one this template follows:
 
-> A chi-square test of independence was conducted to examine the relationship between [Variable 1] and [Variable 2]. The analysis revealed a [significant/non-significant] association, χ²([df]) = [X.XX], *p* [< .001 / = .XXX]. The effect size was [small/medium/large] (Cramér's V = [.XXX]). Examination of standardized residuals indicated that [specific finding about which cells deviated from expected values].
+> A chi-square test of independence was conducted to examine the relationship between [Variable 1] and [Variable 2]. The analysis showed a [significant/non-significant] association, χ²([df]) = [X.XX], *p* [< .001 / = .XXX]. The effect size was [small/medium/large] (Cramér's V = [.XXX]). Examination of standardized residuals indicated that [specific finding about which cells deviated from expected values].
 
 To check the numbers in your sentence, run **AURA: Write R code** and, under **R4 Test**, select **APA numbers to check your sentence**, then **Run it**. It prints the test's numbers in APA form.
 
@@ -285,7 +285,7 @@ A t-test result is written up the same compact way. Here is the message-length f
 
 ## Step 7: The Journalist Translation
 
-This is the most important paragraph you'll write in this assignment, and arguably in the entire course. Communication students need to explain statistics to people who have never taken a research methods class.
+This is the most important paragraph you'll write in this assignment. Communication students need to explain statistics to people who have never taken a research methods class.
 
 **The rule:** No jargon. No p-values. No chi-square. No "statistically significant." Just plain English.
 

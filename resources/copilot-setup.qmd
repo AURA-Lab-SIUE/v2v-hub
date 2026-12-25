@@ -2,7 +2,7 @@
 title: "GitHub Education Copilot"
 ---
 
-**A supervised code-completion aid, not a replacement for understanding.**
+**A tool that suggests code. You check every line.**
 
 GitHub Copilot suggests code inside VS Code as you type. For first-time coders it can smooth over syntax you have not memorized yet, letting you focus on the research question. It is optional in this course, and it works best when you treat every suggestion as a draft you check, not an answer you trust.
 

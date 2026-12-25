@@ -30,7 +30,7 @@ By the end of Phase IV, you will:
 
 ## Phase IV Overview
 
-This phase is where your research becomes quantitative. Weeks 11 to 13 each take one chapter, and Inferencing Data is due in Week 15, after Thanksgiving. In MC 451 every week pairs a concept session with a lab session on that chapter, so you practice in class rather than only at home. These three assignments build on each other in sequence: the output of one is the input of the next.
+This phase is where your research becomes quantitative. Weeks 11 to 13 each take one chapter, and Inferencing Data is due in Week 15, after Thanksgiving. In MC 451 every week pairs a concept session with a lab session on that chapter, so you practice in class before you work at home. These three assignments build on each other in sequence: the output of one is the input of the next.
 
 ### Reading map
 
@@ -44,7 +44,7 @@ In MC 451 every assignment is due Friday of the week listed, by 11:59 PM. In MC 
 
 ### R cheat sheets
 
-Keep these open while you work through the three R worksheets. There is one page per package, and each command gets a plain sentence, a worked example on the Twitch data with the exact output R prints, the same call written for your own columns, and the error you are most likely to hit.
+Keep these open while you work through the three R worksheets. There is one page per package. Each command gets a plain sentence and a worked example on the Twitch data, with the exact output R prints. Then you see the same call written for your own columns, and the error you are most likely to see.
 
 [R cheat sheets](../../resources/cheat-sheets/index.qmd){.btn .btn-primary}
 
@@ -64,7 +64,7 @@ Using the Twitch data from the course package, `v2v`:
 This assignment teaches the full data pipeline, from raw input to analysis-ready output. The R Companion writes the load, date, join, and save steps for you (optional): **AURA: Write R code**, under **R2 Data**. Save the result as an RDS file, not a CSV.
 
 ::: {.graduate-extension}
-**MC 501:** your wrangling script carries a **data provenance statement**: where each field came from, every transformation applied, and every row dropped with the reason. It is the same 50 points, but it has to survive being read by someone reproducing your work.
+**MC 501:** your wrangling script includes a **data provenance statement**: where each field came from, every transformation applied, and every row dropped with the reason. It is the same 50 points, but it has to survive being read by someone reproducing your work.
 :::
 
 ---

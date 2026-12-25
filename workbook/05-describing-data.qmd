@@ -245,11 +245,11 @@ ggplot(top_games, aes(x = fct_reorder(game, n), y = n)) +
 
 That's the difference between a homework chart and a professional one. Every element serves a purpose: the sort order aids comparison, the labels provide exact values, and the clean theme reduces visual noise.
 
-`v2v::theme_v2v()` applies the course's house style in one call, so that every figure in your White Paper looks like a member of one set rather than a pile of unrelated charts. The bars here share one color on purpose: the axis already names each category, and a color per bar would add nothing a reader can use. When color does carry meaning, as in the stacked bars below, `v2v::scale_fill_v2v()` supplies the course palette for up to eight categories, and `scale_fill_brewer(palette = "Set2")` is a perfectly good alternative outside this course.
+`v2v::theme_v2v()` applies the course's house style in one call, so that every figure in your White Paper looks like part of one set. The bars here share one color on purpose: the axis already names each category, and a color per bar would add nothing a reader can use. When color does mean something, as in the stacked bars below, `v2v::scale_fill_v2v()` supplies the course palette for up to eight categories, and `scale_fill_brewer(palette = "Set2")` is a good alternative outside this course.
 
 ### Alt text
 
-Every figure in your worksheet and your paper carries alt text: one sentence saying what the chart shows, for a reader who cannot see it. In a Quarto chunk it goes on a `#| fig-alt:` line at the top:
+Every figure in your worksheet and your paper needs alt text: one sentence saying what the chart shows, for a reader who cannot see it. In a Quarto chunk it goes on a `#| fig-alt:` line at the top:
 
 ````
 ```{{r}}
@@ -322,7 +322,7 @@ Use this chart when you want to compare the *composition* (not the count) across
 
 ## Boxplot: Comparing a Numeric Variable Across Groups
 
-Boxplots show the distribution of a continuous variable across categories. They reveal medians, spread, and outliers at a glance. The study's central question is a question of exactly this shape: do chat messages run longer on non-gaming channels than on gaming ones?
+Boxplots show the distribution of a continuous variable across categories. They show medians, spread, and outliers at a glance. The study's central question is a question of exactly this shape: do chat messages run longer on non-gaming channels than on gaming ones?
 
 ```r
 
@@ -426,7 +426,7 @@ These exercises map directly to the Describing Data [R] assignment:
 
 4. **Create a stacked proportional chart** showing the mix of gaming and non-gaming messages within each audience-size band.
 
-5. **Choose one additional visualization** (histogram, boxplot, line chart, or another type) and write 2 to 3 sentences justifying why you chose it and what it reveals. A histogram of `message_length` is a strong candidate, because it shows the right skew that the mean alone hides.
+5. **Choose one additional visualization** (histogram, boxplot, line chart, or another type) and write 2 to 3 sentences justifying why you chose it and what it shows. A histogram of `message_length` is a strong candidate, because it shows the right skew that the mean alone hides.
 
 6. **Write your interpretation:** 2 to 3 paragraphs that cite specific numbers from your tables and describe the patterns you see.
 

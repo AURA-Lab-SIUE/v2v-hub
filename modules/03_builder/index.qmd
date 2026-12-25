@@ -21,7 +21,7 @@ By the end of Phase III, you will:
 - Understand research ethics and complete CITI certification
 - Apply theory to frame research questions and hypotheses
 - Define variables conceptually and operationally
-- Build a comprehensive codebook through qualitative immersion
+- Read your data closely (qualitative immersion) and build a complete codebook from it
 - Design a sampling plan and pilot test your coding scheme
 - Document edge cases, coding decisions, and codebook revisions
 :::
@@ -30,9 +30,9 @@ By the end of Phase III, you will:
 
 ## Phase III Overview
 
-This is the longest and most substantive phase. You move from planning to building: choosing a theoretical lens, writing questions the data can actually answer, then working through the operationalization gap into a codebook you could hand to another coder.
+This is the longest phase. You move from planning to building. First you choose a theoretical lens. Then you write questions the data can answer. Last, you work through the operationalization gap: you turn your ideas into rules in a codebook that another coder could use.
 
-The qualitative work you do here, immersing yourself in the data and noticing patterns before you count anything, becomes the first half of your final paper.
+Here you spend time with your data and notice patterns before you count anything. That qualitative work is the first half of your final paper.
 
 ### Reading map
 
@@ -46,7 +46,7 @@ The qualitative work you do here, immersing yourself in the data and noticing pa
 | Ch 9: The rulebook and first workspace | Building and coding the codebook in R |
 | Ch 10: The sample | Sampling strategies; the pilot; kappa and alpha |
 
-Your course schedule is the authority on which week each chapter lands: [MC 451](../../syllabus.qmd), [MC 501](../../mc501-syllabus.qmd). In MC 451 every assignment is due Friday of the week listed, by 11:59 PM. In MC 501 it is due the Monday after that week, by 11:59 PM.
+Your course schedule is the authority on which week covers each chapter: [MC 451](../../syllabus.qmd), [MC 501](../../mc501-syllabus.qmd). In MC 451 every assignment is due Friday of the week listed, by 11:59 PM. In MC 501 it is due the Monday after that week, by 11:59 PM.
 
 ---
 
@@ -56,7 +56,7 @@ Your course schedule is the authority on which week each chapter lands: [MC 451]
 
 ### CITI Ethics Certification (25 pts), Week 5
 
-Complete the CITI Program's Social and Behavioral Research training and submit your completion certificate. This is due early because it gates the human-subjects reasoning you apply for the rest of the term.
+Complete the CITI Program's Social and Behavioral Research training and submit your completion certificate. It is due early because you use what it teaches about people in research for the rest of the term.
 
 ---
 
@@ -104,13 +104,13 @@ Design your sampling strategy (search terms, date range, method) and pilot test 
 
 Complete the CITI Program's Social and Behavioral Research training and submit your completion certificate.
 
-Your ethics work also includes the **non-human-subjects IRB determination** you would actually file for this project. Drafting it builds familiarity with the protocol process you will need for doctoral study, even though a public-content content analysis is unlikely to require review.
+Your ethics work also includes the **non-human-subjects IRB determination** you would actually file for this project. A content analysis of public material is unlikely to need review. Drafting the form still teaches you the process you would use in a doctoral program.
 
 ---
 
 ### Annotated Manuscripts, three articles (25 pts), Week 5
 
-Find and annotate **three** peer-reviewed research articles related to your topic. For each, address the research gap, theoretical framework, method, findings, and limitations. Then write a single synthesis statement explaining how the three relate to each other and to your project. The synthesis, not the three summaries, is where the graduate work lives.
+Find and annotate **three** peer-reviewed research articles related to your topic. For each, address the research gap, theoretical framework, method, findings, and limitations. Then write a single synthesis statement explaining how the three relate to each other and to your project. The synthesis is where you do the graduate-level work.
 
 ---
 
@@ -122,7 +122,7 @@ Submit your finalized topic, formal research questions (and hypotheses where app
 
 ### Research Proposal, sentence outline (75 pts), Week 7
 
-A structured sentence outline that could serve as the front half of a conference paper: framing, theoretical positioning, the questions, and the proposed design. Every point in the outline is a full sentence carrying an actual claim, not a topic label.
+A structured sentence outline that could serve as the front half of a conference paper: framing, theoretical positioning, the questions, and the proposed design. Every point in the outline is a full sentence that makes a claim, not a topic label.
 
 This replaces the undergraduate one-page prospectus and is worth three times as much, because it is doing three times as much work.
 
@@ -138,7 +138,7 @@ Define at least four variables with conceptual definitions, operational definiti
 
 Submit your complete codebook (study overview, unit of analysis, all variables with decision rules) plus a qualitative memo describing the patterns you observed during immersion.
 
-Your codebook adds a **formal reliability protocol**: the planned sample size for the reliability subset, the target threshold, the stability procedure (your own re-code after a 48-hour gap, with your first codes hidden), and the revision triggers that say in advance what you will do if the threshold is missed.
+Your codebook adds a **formal reliability protocol**. It gives the planned sample size for the reliability subset, the target threshold, and the stability procedure (your own re-code after a 48-hour gap, with your first codes hidden). It also lists your revision triggers, which say in advance what you will do if you miss the threshold.
 
 ---
 

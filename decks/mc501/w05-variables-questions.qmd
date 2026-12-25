@@ -112,7 +112,7 @@ anything.
     - No conscious fishing is required for the problem to appear.
 - **Many defensible choices**, each contingent on the data
     - You would have chosen differently had the data come out differently.
-    - Those unrealised paths still inflate the false-positive rate.
+    - Those unrealized paths still inflate the false-positive rate.
 - The hypothesis can be stated in advance and the problem survives
 
 ## Forking Paths {.discuss}
@@ -189,7 +189,7 @@ Every part of that sentence is doing work. Delete one and the study loses its sh
 ## The Narrowing Funnel
 
 1. "I am interested in Twitch chat." Too broad. Which aspect? Which streams?
-2. "How viewers participate in chat." Better, still vast.
+2. "How viewers participate in chat." Better, still far too big.
 3. "Whether participation differs across kinds of streams." Which kinds? Measured how?
 4. "Whether chat message volume differs between gaming and non-gaming streams." Clearer.
 5. A stratified sample from the 50-channel corpus, each message coded as directed or
@@ -234,7 +234,7 @@ the one you chose.
 
 - **Automated scoring:** fast and replicable
     - Blind to sarcasm, irony, and the coded vocabulary of emotes.
-- **Human coding:** catches context and nuance
+- **Human coding:** catches context and small differences
     - Labor-intensive, and it has to demonstrate reliability: agreement
       between coders, or your own stability across two passes.
 - **Dimensional coding:** valence and arousal scored separately

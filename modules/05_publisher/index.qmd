@@ -29,7 +29,7 @@ By the end of Phase V, you will:
 
 ## Phase V Overview
 
-The librarian visit helped you find your data source. The prospectus gave you a roadmap. The codebook gave you a rulebook. The R assignments showed you, on the class Twitch data, how codes become tables, charts, and tests. Now you do the same with your own study and write one paper, published from source as both a PDF and a live website.
+The librarian visit helped you find your data source. The prospectus gave you a plan. The codebook gave you your rules. The R assignments showed you, on the class Twitch data, how codes become tables, charts, and tests. Now you do the same with your own study and write one paper, published from source as both a PDF and a live website.
 
 Read Chapter 14, The one-click report, alongside this phase.
 
@@ -137,14 +137,14 @@ The reflection is graded on candor and precision, not on whether the study went 
 
 ## The graduate deliverable (MC 501)
 
-You produce a **white paper plus an academic conference poster**. The white paper is a formal Quarto Book carrying:
+You produce a **white paper plus an academic conference poster**. The white paper is a formal Quarto Book with:
 
 - an **executive summary** in front of the abstract
 - a **structured literature review** drawing on **15 or more sources**
 - an **explicit limitations analysis**, not a limitations sentence
 - professional formatting suitable for conference submission or client delivery
 
-The paper carries the three transparency markers a reviewer looks for: a **data provenance statement**, a **coder reliability report** giving your intracoder stability figure, the procedure that produced it and the threshold applied, with the single-coder limitation named as such, and the **pre-registration disclosure**: the dated pre-registration file in your project repository, cited by path and commit, and every departure from it.
+The paper includes the three transparency markers a reviewer looks for: a **data provenance statement**, a **coder reliability report** giving your intracoder stability figure, the procedure that produced it and the threshold applied, with the single-coder limitation named as such, and the **pre-registration disclosure**: the dated pre-registration file in your project repository, cited by path and commit, and every departure from it.
 
 **Study 1 in MC 501.** Describe how you immersed yourself in the data and built your codebook in the Methods section. The MC 501 Results section reports Study 2, so `03-results.qmd` does not need qualitative themes.
 

@@ -42,7 +42,7 @@ No Man's Sky is a video game that launched badly in 2016 and was rebuilt through
 
 As a White Paper, the study opens with an abstract like this one:
 
-> This study asked how players responded to three free updates to No Man's Sky. A random sample of 750 English Steam reviews and 750 posts on X, drawn from release day plus or minus seven days for NEXT (2018), Beyond (2019), and Frontiers (2021), was analyzed in R. The share of reviews recommending the game differed by update, from 78 percent for Beyond to 96 percent for Frontiers (Cramer's V = .21). Reviews that did not recommend the game were longer and came from players with fewer hours played. Talk on both platforms peaked within a day of release. The findings suggest that a live game's reception is renegotiated with each update, and that the first days after release carry a large share of the public response.
+> This study asked how players responded to three free updates to No Man's Sky. A random sample of 750 English Steam reviews and 750 posts on X, drawn from release day plus or minus seven days for NEXT (2018), Beyond (2019), and Frontiers (2021), was analyzed in R. The share of reviews recommending the game differed by update, from 78 percent for Beyond to 96 percent for Frontiers (Cramer's V = .21). Reviews that did not recommend the game were longer and came from players with fewer hours played. Talk on both platforms peaked within a day of release. The findings suggest that a live game's reception is renegotiated with each update, and that a large share of the public response comes in the first days after release.
 
 ## Using this data {#handling}
 

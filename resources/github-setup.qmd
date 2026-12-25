@@ -19,7 +19,7 @@ As a Communication Liaison, you'll work with data and research projects that req
 
 ### 1.1 Go to GitHub
 
-Open your web browser and navigate to [github.com](https://github.com). You'll see the GitHub homepage with a signup form.
+Open your web browser and go to [github.com](https://github.com). You'll see the GitHub homepage with a signup form.
 
 ### 1.2 Sign Up
 
@@ -153,6 +153,7 @@ Let's create your first repository to get comfortable:
 ### The README File
 
 Every repository should have a **README.md** file. This is like a cover page that explains:
+
 - What the project is about
 - How to use it
 - Who created it
@@ -174,7 +175,7 @@ To work with repositories on your computer, you need **Git** (the tool GitHub us
    questions, and **Next** is the right answer to all of them.
 3. **Quit VS Code completely and reopen it.** Not just the terminal, and not Reload
    Window: VS Code reads your PATH once when it starts, so anything installed while it was
-   running stays invisible to it until the program itself restarts.
+   running stays out of its sight until the program itself restarts.
 4. Open a terminal in VS Code (**View**, then **Terminal**) and run `git --version` to confirm.
 
 **Mac:** there is nothing to download.
@@ -226,7 +227,7 @@ yet. Run them, then commit again.
 2. Click the green **"Code"** button
 3. Copy the HTTPS URL (should look like `https://github.com/yourusername/hello-world.git`)
 4. Open **Terminal** (Mac/Linux) or **PowerShell** (Windows)
-5. Navigate to where you want to store your repository:
+5. Go to the folder where you want to store your repository:
    ```bash
    cd Documents
    ```
@@ -338,6 +339,7 @@ If you see `Permission denied (publickey)`, you need to set up SSH authenticatio
 ### Changes Not Appearing on GitHub
 
 Make sure you:
+
 1. ✅ Used `git add` to stage files
 2. ✅ Used `git commit -m "message"` to commit
 3. ✅ Used `git push` to push to GitHub
@@ -376,11 +378,12 @@ GitHub typically approves student applications within a few days.
 ### 9.2 What You Get (Free!)
 
 Once approved, you'll have access to:
-- **GitHub Copilot** - AI-powered code assistant
-- **Microsoft Azure** - Cloud computing credits
-- **JetBrains IDE Suite** - Professional development tools
-- **Datadog** - Application monitoring
-- Plus 50+ other tools and services
+
+- **GitHub Copilot:** suggests code as you type
+- **Microsoft Azure:** cloud computing credits
+- **JetBrains IDE Suite:** programs for writing code
+- **Datadog:** a tool that watches how apps run
+- More than 50 other tools and services
 
 This is especially useful for data analysis, coding projects, and learning advanced tools!
 
