@@ -11,7 +11,7 @@ Prefer to watch first? The wrangling part of this walkthrough video shows these 
 3. Type `AURA: Open an R terminal` and press **Enter**. Wait for the R prompt `>` at the bottom. (Skip this step if a terminal named **R** or **R Interactive** is already open there.)
 4. Open the Command Palette again, type `AURA: Write R code`, and press **Enter**.
 5. Under **R2 Data**, select **Load the course Twitch corpus**.
-6. A message at the bottom right asks **Run it now?**. Select **Run it**. If the message is gone, select the new lines, right-click them (on a Mac, Control-click or click with two fingers), and select **Run the selected lines in R**.
+6. A message at the bottom right asks **Run it now?**. Select **Run it**. If the message is gone, select **Run Cell**, the words just above the code cell.
 
 ## What you should see
 
@@ -27,4 +27,4 @@ If your code lands in a terminal named **powershell** (**zsh** on a Mac), it did
 
 If the terminal prints a message that starts with `vscode-R could not prepare optional jdv`, or lines that end with `was built under R version` and a number, nothing is wrong. Your code still ran.
 
-If the terminal says `there is no package called 'v2v'`, run **AURA: Check my setup**, select **Install what is missing**, then run the block again: select it, right-click it (on a Mac, Control-click or click with two fingers), and select **Run the selected lines in R**.
+If the terminal says `there is no package called 'v2v'`, run **AURA: Check my setup**, select **Install what is missing**, then select **Run Cell**, the words just above the code cell, to run the code again.

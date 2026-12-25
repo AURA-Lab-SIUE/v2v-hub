@@ -15,7 +15,7 @@ Prefer to watch first? The walkthrough video [The data viewer and coding sheet](
 7. When it asks **Will you code this variable twice to check your reliability?**, choose **Code it once**, unless you are coding the variable twice for a reliability check.
 8. Click the first cell in the new column, type the first letters of a code, and press **Enter**. The cursor moves down one row.
 9. When you have coded, select **Insert rebuild code**. It writes the R that joins your codes back onto the data, in a table named `coded_data`. If the code opens in a new file named **Untitled-1**, save it: **File**, then **Save**, and name it `rebuild-codes.R`. If a message says your file already rebuilds this sheet, select **Show it**.
-10. Run the code. If no R is open at the bottom, run **AURA: Open an R terminal** from the Command Palette and wait for the `>`. Select the lines, right-click them (on a Mac, Control-click or click with two fingers), and select **Run the selected lines in R**. The terminal prints your data with your new column at the end.
+10. Run the code. If no R is open at the bottom, run **AURA: Open an R terminal** from the Command Palette and wait for the `>`. In a file that ends in `.R`, select the lines, right-click them (on a Mac, Control-click or click with two fingers), and select **Run the selected lines in R**. In a worksheet, a file that ends in `.qmd`, select **Run Cell**, the words just above the code cell. The terminal prints your data with your new column at the end.
 
 ## What you should see
 
