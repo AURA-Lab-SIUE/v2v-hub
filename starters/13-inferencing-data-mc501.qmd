@@ -212,8 +212,10 @@ sentences for the client on what it means for H2. Say the size of the difference
 
 ### Task 3.3: Power for this focal test (MC 501)
 
-What difference could thirty messages have detected? Put in your own group sizes and leave `d`
-out: `pwr` solves for it.
+What difference could thirty messages have detected? In the first call, put in your own group
+sizes and leave `d` out: `pwr` solves for it. In the second call, fill in `d`: a number you
+choose, the smallest difference that would matter to the client. Do not copy the `d` from Task
+3.2, because thirty messages are too few to plan with.
 
 ```{r}
 #| label: power
