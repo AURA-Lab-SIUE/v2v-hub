@@ -74,7 +74,7 @@
     if (!document.querySelector('.reveal .code-copy-button')) return;
     var say = document.createElement('p');
     say.setAttribute('role', 'status');
-    say.style.cssText = 'position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0';
+    say.style.cssText = 'position:absolute;top:0;left:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0';
     document.body.appendChild(say);
     document.addEventListener('click', function(e){
       if (!e.target.closest || !e.target.closest('.code-copy-button')) return;
