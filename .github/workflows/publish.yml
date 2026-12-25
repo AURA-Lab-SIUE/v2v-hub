@@ -29,10 +29,15 @@ jobs:
           version: 1.9.38
       - name: Render site
         uses: quarto-dev/quarto-actions/render@v2
+      # Keeps the link checker between runs, so a publish does not depend on a new download.
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/aura-link-check
+          key: lychee-0.24.2-${{ runner.os }}
       # Same gate as the pull-request check and the local pre-merge script: size budget,
       # self-contained decks, AURA fonts embedded. Fails before anything is uploaded.
       - name: Check the Pages artifact
-        run: quarto run tools/predeploy-check.ts --no-render
+        run: quarto run tools/predeploy-check.ts --no-render --no-outside
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

@@ -2,6 +2,7 @@
 //
 //   quarto run tools/predeploy-check.ts              full render, then check docs/
 //   quarto run tools/predeploy-check.ts --no-render  check the docs/ already rendered
+//   add --no-outside to leave out the look at links to other sites (warnings only, about 10 seconds)
 //
 // It exits nonzero when any check fails. CI runs the same script with --no-render on
 // every pull request (.github/workflows/pr-check.yml) after rendering the site.
@@ -27,6 +28,9 @@
 //      The check first proves itself on known-bad and known-good pages.
 //   9. Archived assignment pages (archive/, 2026-12-24) are unchanged since they were frozen, are marked
 //      as past-term pages, and every link on them still opens (tools/archive-check.ts).
+//  10. Every link inside the site opens a page, file, section, or slide that is there, with the same
+//      capital letters (tools/link-check.js, 2026-12-25). The check first proves itself on planted faults.
+//      Links to other sites are looked at too, but only as warnings: they never stop a publish.
 //
 // Budgets (2026-11-06). The artifact was 238 MB, 194 MB of it in 44 decks that each
 // carried about 3 MB of unused Source Sans Pro. With that stripped the site is about
@@ -39,6 +43,7 @@
 import { downloads, findDownloadLinkProblems } from "./absolute-download-links.ts";
 import { checkArchive } from "./archive-check.ts";
 import { checkCourses } from "./deck-overlap.ts";
+import { checkLinks, printWarnings, readSettings } from "./link-check.js";
 import { outsideScriptsInHtml, outsideScriptsInJs, selfTest } from "./outside-scripts.ts";
 
 const TOTAL_BUDGET_MB = 150;
@@ -226,9 +231,16 @@ const archive = await checkArchive("archive", OUT_DIR);
 console.log(`Archived pages checked: ${archive.pages}, links: ${archive.links}`);
 failures.push(...archive.failures);
 
+// 10. Links.
+const askOutside = !args.has("--no-outside");
+const links = await checkLinks(readSettings({ dir: OUT_DIR }), { alsoOutside: askOutside });
+console.log(`Links inside the site: ${links.links} in ${links.files} files (${links.seconds.toFixed(1)} seconds)`);
+if (askOutside) printWarnings(links);
+failures.push(...links.failures);
+
 if (failures.length) {
   console.error(`\nFAIL: ${failures.length} problem(s)`);
   for (const f of failures) console.error(`  - ${f}`);
   Deno.exit(1);
 }
-console.log("\nPASS: within budget, every deck is self-contained and embeds the AURA fonts, no page has an aria-label link without href, and no page loads another site's script.");
+console.log("\nPASS: within budget, every deck is self-contained and embeds the AURA fonts, no page has an aria-label link without href, no page loads another site's script, and every link inside the site opens.");
