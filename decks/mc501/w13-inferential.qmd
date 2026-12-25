@@ -302,11 +302,11 @@ A large enough sample detects a difference far too small to care about.
 [[Inferencing Data risks guide, point 7](https://aura-lab.siue.edu/v2v-hub/resources/risks/inferencing-data.html)]{.eyebrow}
 
 ::: {.define}
-**Independent observations:** rows that do not depend on one another, so each one adds its own evidence. Example: fifty messages from one chat share a streamer and a topic, so they are not fifty separate pieces of evidence.
+**Independent observations:** rows that do not depend on one another. Fifty messages from one chat share a streamer and a topic, so they are not fifty separate pieces of evidence.
 :::
 
 - The test counted all 34,762 messages as if they were independent
-- The non-gaming messages come from five channels, and the gaming messages from 43
+- Non-gaming messages come from five channels, and gaming from 43
 - Leave out one non-gaming channel, xqcow, and the gap flips: gaming messages run about two characters longer
 - So the *p*-value looks stronger than the evidence behind it
 - **What this sample supports:** messages on these five non-gaming channels ran about five characters longer, and five channels are too few to say more
@@ -546,7 +546,6 @@ main_game | 0.02 | [0.02, 1.00]
     - Here **F(3, 13429) = 92.26**, with a minuscule p-value
 - League of Legends at 22.63 characters runs visibly shorter than Just Chatting at 39.03
 - **Eta squared is 0.02:** game category accounts for two percent of the variation in message length
-- The four games rest on few channels: 4 for Fortnite, 11 for Hearthstone, 3 for Just Chatting, and 4 for League of Legends
 
 ## The Assumptions Underneath
 
@@ -619,7 +618,7 @@ League of Legends-Just Chatting -16.403935 -19.3428158 -13.465055 0.0000000
 
 - Each row is one pair: `diff` is the gap in characters, `lwr` and `upr` its interval, and `p adj` the corrected p-value
 - Five of the six pairs differ; the test did not detect a difference between Just Chatting and Hearthstone (`p adj` 0.26)
-- With eta squared at 0.02, the differences are small, and each game rests on 3 to 11 channels
+- The differences are small, and each game rests on 3 to 11 channels
 
 ## When Spreads Differ
 

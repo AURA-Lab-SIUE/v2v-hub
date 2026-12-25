@@ -381,9 +381,7 @@ glimpse(analysis)
 
 ## A First Look: Output
 
-[What glimpse() printed, with account names replaced]{.eyebrow}
-
-```{.term .tall code-line-numbers="false" step="02-glimpse"}
+```{.term .tall .snug code-line-numbers="false" step="02-glimpse"}
 > glimpse(analysis)
 Rows: 35,267
 Columns: 16
@@ -407,6 +405,7 @@ $ reaction_only  <fct> NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA,…
 
 - 35,267 rows, one per chat message, and 16 columns
 - `reaction_only` is `NA` except on your thirty coded messages
+- `viewer_1` and the rest stand in for real account names
 
 ## A Table Too Long to Read
 
