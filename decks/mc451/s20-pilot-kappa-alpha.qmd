@@ -149,7 +149,7 @@ kappa = (observed - expected) / (1 - expected)
 ## Krippendorff's Alpha
 
 ::: {.define}
-**Krippendorff's alpha:** a reliability score like kappa that also works with two or more coders or passes, ranked or numeric codes, and missing codes. Example: three coders rating how heated a message is from 1 to 5 ([Krippendorff, 2018](https://doi.org/10.4135/9781071878781)).
+**Krippendorff's alpha:** a reliability score like kappa that also works with two or more coders or passes, ranked or numeric codes, and missing codes. Example: three coders rating how heated a message is from 1 to 5 ([Krippendorff, 2019](https://doi.org/10.4135/9781071878781)).
 :::
 
 - For a pilot with two passes and nominal categories, kappa and alpha agree
@@ -222,7 +222,7 @@ proceed on, and **0.80** as a comfortable floor.
 - Go back to the items the two passes coded differently
     - Walk through each one with the written rule in front of you
     - **The disagreements are the data:** each one points at a rule that is unclear
-- Repair the rule in writing, then pilot again
+- Repair the rule in writing, then pilot again before you code your full sample
 
 The second pilot uses fresh items, independent coding passes, and produces another coefficient.
 

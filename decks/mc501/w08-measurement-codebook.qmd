@@ -344,7 +344,7 @@ In step 1 you may not explain what you meant; the codebook must work on its own.
 - State your threshold, with its source, before you compute the statistic
     - Kappa of 0.70 or higher is the course floor (Lombard et al., 2002, for exploratory studies)
     - 0.90 nearly always acceptable, 0.80 in most situations, 0.70 in some exploratory studies (Lombard et al., 2002)
-    - Alpha of 0.80, or 0.667 for tentative conclusions (Krippendorff, 2018)
+    - Alpha of 0.80, or 0.667 for tentative conclusions (Krippendorff, 2019)
 - If the result is below your threshold, revise the codebook; a caveat is not enough
 
 Two passes that agree on 40 of 50 units have 80 percent agreement. That is not kappa, so
@@ -369,8 +369,8 @@ protocol uses that word.
 
 ## Stability Compared with Two-Coder Agreement
 
-In this course the pilot re-code is the stability test for the whole study, and there is no
-second re-code. Published studies re-code 10 to 20 percent of their items.
+In this course the pilot re-code is the stability test for the whole study, and you do not
+re-code the full sample. Published studies re-code 10 to 20 percent of their items.
 
 Stability is weaker evidence than agreement between two coders. Following the four steps of
 the one-coder protocol makes your stability report honest.

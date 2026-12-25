@@ -350,6 +350,8 @@ course decks use:
 | Krippendorff's alpha | 0.80 or higher | 0.667 to 0.799: report it and call the results that rest on it tentative; below 0.667, fix the rule and pilot again |
 | Percent agreement | Never on its own | Report it beside kappa or alpha, never in place of one |
 
+To pilot again means a small new set of items, coded twice, before you code your full sample.
+
 The tone example clears both floors: kappa 0.897 and alpha 0.899.
 
 - **The label in brackets is not the threshold.** `reliability()` prints a description from

@@ -310,7 +310,7 @@ both_passes %>%
 
 The number to report is the `Kappa` line: 0.746 for `threat` and 0.844 for `focus`. "Subjects" is your items, and "Raters = 2" is your two passes; it says raters because kappa was built for two coders, but here both are you. Leave the z and the p-value out of your write-up: they test whether kappa is above zero, which is not what a stability check asks.
 
-**Read the number against the course floor:** kappa of 0.70 or higher is good enough to go on, and 0.80 is comfortable. Below 0.70, fix the codebook rule behind the disagreements from Step 7 and pilot again. In the example, `threat` clears the floor and `focus` is comfortable. The [threshold table on the reliability cheat sheet](../../resources/cheat-sheets/reliability.html#read-the-number-against-the-threshold) has the details.
+**Read the number against the course floor:** kappa of 0.70 or higher is good enough to go on, and 0.80 is comfortable. Below 0.70, fix the codebook rule behind the disagreements from Step 7 and pilot again before you code your full sample. In the example, `threat` clears the floor and `focus` is comfortable. The [threshold table on the reliability cheat sheet](../../resources/cheat-sheets/reliability.html#read-the-number-against-the-threshold) has the details.
 
 ### If your codebook calls for Krippendorff's alpha
 
@@ -345,7 +345,7 @@ both_passes %>%
 
 **Check:** every code in the Step 5 table is in your list, spelled the same way. `match()` turns a code that is not in the list into a blank, and alpha skips it without a warning.
 
-Alpha's floor is 0.80. From 0.667 to 0.799, report it and call the results that rest on it tentative; below 0.667, fix the rule and pilot again. The starter script has the same block for `focus` (alpha 0.846).
+Alpha's floor is 0.80. From 0.667 to 0.799, report it and call the results that rest on it tentative; below 0.667, fix the rule and pilot again before you code your full sample. The starter script has the same block for `focus` (alpha 0.846).
 
 ## Or let the R Companion write the check
 
@@ -366,7 +366,7 @@ The code lands in your script with a comment above every step, and a message at 
 
 - **In the pilot write-up:** how many items you re-coded (the rubric asks for at least a quarter of your pilot items), the gap between the two passes in hours (at least 48), that your pass 1 codes were hidden during pass 2, and for each variable its percent agreement beside its kappa. Call it a stability figure from your own two passes. Then the codebook changes the Step 7 disagreements led to.
 - **In your submission:** your coded pilot data (`pilot-both-passes.csv` holds both passes) and your `reliability.R`.
-- **In the White Paper Methods:** the stability figure from this pilot check. There is no second re-code.
+- **In the White Paper Methods:** the stability figure from this pilot check. You do not re-code the full sample.
 
 ## If it does not work
 

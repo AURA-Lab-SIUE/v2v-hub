@@ -302,7 +302,7 @@ both_passes %>%
 
 The number to report is the `alpha` line. "Raters = 2" is your two passes; it says raters because alpha was built for coders, but here both are you. Run the same block for each variable, with that variable's own list of codes; the starter script has it for `focus` (alpha 0.846).
 
-**Read the number against the course floor:** alpha of 0.80 or higher is good enough to go on. From 0.667 to 0.799, report it and call the results that rest on it tentative; below 0.667, fix the codebook rule behind the disagreements from Step 7 and pilot again. In the example, `focus` clears the floor and `threat`, at 0.747, is tentative. The [threshold table on the reliability cheat sheet](../../resources/cheat-sheets/reliability.html#read-the-number-against-the-threshold) has the details.
+**Read the number against the course floor:** alpha of 0.80 or higher is good enough to go on. From 0.667 to 0.799, report it and call the results that rest on it tentative; below 0.667, fix the codebook rule behind the disagreements from Step 7 and pilot again before you code your full sample. In the example, `focus` clears the floor and `threat`, at 0.747, is tentative. The [threshold table on the reliability cheat sheet](../../resources/cheat-sheets/reliability.html#read-the-number-against-the-threshold) has the details.
 
 **Check:** every code in the Step 5 table is in your list, spelled the same way. `match()` turns a code that is not in the list into a blank, and alpha skips it without a warning.
 
@@ -369,7 +369,7 @@ The code lands in your script with a comment above every step, and a message at 
 
 - **In the pilot write-up:** how many items you re-coded, the gap between the two passes in hours (at least 48), that your pass 1 codes were hidden during pass 2, and for each variable its percent agreement beside its alpha (and its kappa, if your protocol names it). Call it a stability figure from your own two passes, never agreement between coders. Then the edge cases and codebook revisions the Step 7 disagreements led to.
 - **In your submission:** your coded pilot data (`pilot-both-passes.csv` holds both passes) and your `reliability.R`, which is the code that computed the figure.
-- **In the White Paper Methods:** the stability figure from this pilot check. There is no second re-code.
+- **In the White Paper Methods:** the stability figure from this pilot check. You do not re-code the full sample.
 
 ## If it does not work
 

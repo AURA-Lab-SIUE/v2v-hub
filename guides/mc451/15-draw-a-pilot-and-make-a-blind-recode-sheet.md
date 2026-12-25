@@ -372,7 +372,7 @@ write_csv(both_passes, "data/pilot-both-passes.csv", na = "")
 
 - In the sampling plan: the pilot size, how you drew it, and the seed.
 - In the pilot write-up: the gap between the two passes in hours, that pass 1 codes were hidden during pass 2, and the reliability figure from [guide 07](07-reliability-grid.md).
-- In the White Paper Methods: the stability figure from this pilot re-code. There is no second re-code.
+- In the White Paper Methods: the stability figure from this pilot re-code. You do not re-code the full sample.
 
 ## If it does not work
 

@@ -349,7 +349,7 @@ The codebook is credited only for the agreement that luck did not produce.
 **Krippendorff's alpha:** a reliability score like kappa that also works with two or more coders or passes, ranked or numeric codes, and missing codes. Example: three coders rating how heated a message is from 1 to 5.
 :::
 
-- Alpha is the more general instrument ([Krippendorff, 2018](https://doi.org/10.4135/9781071878781))
+- Alpha is the more general instrument ([Krippendorff, 2019](https://doi.org/10.4135/9781071878781))
 - Three coders, or an ordinal variable (ranked categories, such as low, medium, high): use alpha
 - For a pilot with two passes and nominal categories, kappa and alpha agree
 
@@ -422,7 +422,7 @@ Name your threshold in your protocol before you see the number, not after.
     - Walk through every disagreement with the written rule in front of you
     - **The disagreements are the data:** each one points at an unclear rule
 - Repair the rule by stating operationally what counts
-- Then pilot again, on fresh items ([Chapter 10, When reliability fails](https://aura-lab.siue.edu/v2v/chapters/chapter10.html#when-reliability-fails-revising-the-codebook))
+- Then pilot again on fresh items, before you code your full sample ([Chapter 10, When reliability fails](https://aura-lab.siue.edu/v2v/chapters/chapter10.html#when-reliability-fails-revising-the-codebook))
 
 Pilot, diagnose, revise, and repeat until the number clears your threshold.
 
