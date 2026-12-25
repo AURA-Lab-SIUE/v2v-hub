@@ -341,19 +341,20 @@ Every chart's `labs()` has an `alt =` line: one sentence, in your own words, tha
 
 ### Chart 1: the shares of one category within another
 
-This is the crosstab from Step 4 as a chart. `fill = threat` colors each bar by threat, and `position = "fill"` stretches every bar to 100 percent, so producers with few episodes and producers with many can be compared ([geom_bar() on the ggplot2 cheat sheet](../../resources/cheat-sheets/ggplot2.html#geom_bar-a-bar-that-counts-the-rows-for-you)):
+This is the crosstab from Step 4 as a chart. `fill = threat` colors each bar by threat, and `position = "fill"` stretches every bar to 100 percent, so producers with few episodes and producers with many can be compared ([geom_bar() on the ggplot2 cheat sheet](../../resources/cheat-sheets/ggplot2.html#geom_bar-a-bar-that-counts-the-rows-for-you)). `geom_label()` prints each threat's name inside its part of the bar, so a reader never has to match colors:
 
 ```r
 fig_threat_producer <- episodes %>%
   ggplot(aes(x = producer, fill = threat)) +
-  geom_bar(position = "fill") +
+  geom_bar(position = "fill", show.legend = FALSE) +
+  geom_label(aes(label = threat, group = threat), stat = "count",
+             position = position_fill(vjust = 0.5), fill = "white") +
   scale_y_continuous(labels = scales::percent_format()) +
   scale_fill_v2v() +
   labs(
     title = "The threat in each episode, by producer",
     x = "Producer of the season",
     y = "Share of coded episodes",
-    fill = "Threat (hand-coded)",
     caption = "Source: 120 Power Rangers episodes, drawn at random and hand-coded.",
     alt = "Filled bars by producer: Disney mostly villain, Saban Brands half no threat."
   ) +
@@ -367,7 +368,7 @@ ggsave("figures/threat-by-producer.png", fig_threat_producer,
 
 ![](img/own-09-threat-by-producer.png){fig-alt="Filled bars by producer: Disney mostly villain, Saban Brands half no threat."}
 
-**Check:** four bars of the same height, colored in your factor order, and `threat-by-producer.png` in `figures`. A bar stretched to 100 percent hides how many episodes it holds: the `Saban/Disney` bar is 5 episodes. Say so in the sentence that discloses your choices.
+**Check:** four bars of the same height, a name in every part, in your factor order, and `threat-by-producer.png` in `figures`. On the `Disney` bar, the name `none` is taller than its part, because that part is 1 episode. A bar stretched to 100 percent hides how many episodes it holds: the `Saban/Disney` bar is 5 episodes. Say so in the sentence that discloses your choices.
 
 **The R Companion:** its **Bar chart** counts one column at a time, so type this chart yourself, as the worksheet does.
 

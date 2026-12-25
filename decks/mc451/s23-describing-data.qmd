@@ -348,24 +348,24 @@ viewers_over_time %>%
 
 ```r
 ggplot(viewers_over_time,
-       aes(x = six_hour, y = total_viewers,
-           color = category)) +
-  geom_line(linewidth = 0.9) +
+       aes(x = six_hour, y = total_viewers)) +
+  geom_line(linewidth = 0.9, color = "#0072B2") +
+  facet_wrap(~ category, ncol = 2) +
   scale_y_continuous(labels = scales::label_comma()) +
   labs(title = "Concurrent viewers by game category",
        x = "Date (UTC, six-hour buckets)",
-       y = "Total viewers in bucket",
-       color = "Category") +
-  v2v::scale_colour_v2v() +
+       y = "Total viewers in bucket") +
   v2v::theme_v2v()
 ```
 
-Time goes on the x axis, summed viewers on the y axis, and category to color. `label_comma()`
-writes 20,000,000 instead of 2.0e+07, and `theme_v2v()` gives every figure in the set one consistent look.
+- Time goes on the x axis and summed viewers on the y axis
+- `facet_wrap(~ category, ncol = 2)` draws one panel per category, two across
+- `label_comma()` writes 20,000,000 instead of 2.0e+07
+- `theme_v2v()` gives every figure in the set one consistent look
 
 ## Drawing the Line Chart: Output
 
-![](images/run-2026-11-05/05-plot-line-451.png){.run-figure fig-alt="A line chart of total viewers per six-hour block from November 18 to 25, 2018, one line per category. The Other line towers over the rest, peaking above 22 million; Art, Fortnite, Hearthstone, Just Chatting, and Pokemon stay mostly under 7.5 million."}
+![](images/run-2026-12-24/05-plot-line-451.png){.run-figure fig-alt="Six small line charts on one scale, a panel for each category, showing total viewers per six-hour block from November 18 to 24, 2018. The line in the Other panel towers over the rest, peaking above 22 million. Art, Fortnite, Hearthstone, Just Chatting, and Pokemon stay under 7.5 million."}
 
 - In VS Code the chart opens in its own Plot tab, beside your code
 
@@ -375,9 +375,9 @@ writes 20,000,000 instead of 2.0e+07, and `theme_v2v()` gives every figure in th
     - One reading: viewership really does have a long tail of small categories
     - The other reading: lumping fifty categories into one guarantees that one wins
 - That design choice has a real cost
-    - The five named lines are pressed flat against the bottom axis
+    - The six panels share one scale, so the five named lines lie low
 
-A dominant series crowds out the rest. Notice that in your own figure, and say so in the caption.
+A dominant series flattens the rest. Notice that in your own figure, and say so in the caption.
 
 ## A Bar Chart Shows a Count per Category
 
@@ -551,21 +551,21 @@ msglen %>%
 
 ```r
 ggplot(msglen,
-       aes(x = length_shown, fill = is_gaming)) +
-  geom_histogram(binwidth = 5, position = "identity",
-                 alpha = 0.55) +
+       aes(x = length_shown)) +
+  geom_histogram(binwidth = 5, fill = "#0072B2") +
+  facet_wrap(~ is_gaming, labeller = label_both) +
   labs(x = "Message length (characters, capped at 120)",
-       y = "Messages",
-       fill = "Gaming channel") +
-  v2v::scale_fill_v2v() +
+       y = "Messages") +
   v2v::theme_v2v()
 ```
 
-- `binwidth = 5` makes each bar five characters wide; `alpha` lets the overlap show through
+- `binwidth = 5` makes each bar five characters wide
+- `facet_wrap(~ is_gaming)` draws one panel per group
+- `labeller = label_both` adds the column's name to each panel's title
 
 ## Drawing the Histogram: Output
 
-![](images/run-2026-11-05/11-plot-hist.png){.run-figure fig-alt="Two overlaid histograms of message length in characters, capped at 120, for gaming (TRUE) and non-gaming (FALSE) channels. Both pile up under 20 characters and thin out to the right, with a small spike in the last bar at 120. The non-gaming bars are so short they barely show."}
+![](images/run-2026-12-24/11-plot-hist.png){.run-figure fig-alt="Two histograms side by side on one scale, showing message length in characters, capped at 120. The left panel is is_gaming: FALSE and the right panel is is_gaming: TRUE. Both pile up under 20 characters and thin out to the right, with a small spike in the last bar at 120. The tallest FALSE bar is about 700 messages, and the tallest TRUE bar is about 7,200."}
 
 ## The Warning Under the Chart
 
@@ -573,13 +573,11 @@ The terminal also prints this under the histogram code:
 
 ```{.term code-line-numbers="false" step="11-plot-hist"}
 > ggplot(msglen,
-+        aes(x = length_shown, fill = is_gaming)) +
-+   geom_histogram(binwidth = 5, position = "identity",
-+                  alpha = 0.55) +
++        aes(x = length_shown)) +
++   geom_histogram(binwidth = 5, fill = "#0072B2") +
++   facet_wrap(~ is_gaming, labeller = label_both) +
 +   labs(x = "Message length (characters, capped at 120)",
-+        y = "Messages",
-+        fill = "Gaming channel") +
-+   v2v::scale_fill_v2v() +
++        y = "Messages") +
 +   v2v::theme_v2v()
 Warning message:
 Removed 4 rows containing non-finite outside the scale range
@@ -591,8 +589,9 @@ Removed 4 rows containing non-finite outside the scale range
 
 ## Counts Hide the Smaller Group
 
-- By count, non-gaming (one message in ten) barely shows
+- By count, the non-gaming bars (one message in ten) stay low
 - The R Companion's **Histogram comparing two groups** draws each group as **shares** instead, so the two shapes compare
+    - It overlays the groups in two colors: type the `facet_wrap()` line under `geom_histogram()`
 
 ## Two Choices You Must Disclose
 

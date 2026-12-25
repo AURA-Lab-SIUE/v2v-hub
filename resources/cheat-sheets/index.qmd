@@ -16,7 +16,7 @@ to hit. Every example below was run in R, and the output is pasted exactly as it
 | [dplyr](dplyr.qmd) ([PDF](dplyr.pdf){aria-label="PDF of the dplyr cheat sheet"}) | The verbs that reshape a table: `select()`, `filter()`, `mutate()`, `count()`, `group_by()` with `summarize()`, the joins, and the reshape helpers |
 | [lubridate](lubridate.qmd) ([PDF](lubridate.pdf){aria-label="PDF of the lubridate cheat sheet"}) | Turn numbers and text into real dates: `as_datetime()`, `ymd_hms()`, `hour()`, `floor_date()` |
 | [stringr](stringr.qmd) ([PDF](stringr.pdf){aria-label="PDF of the stringr cheat sheet"}) | Measure and change text: `str_length()`, `str_detect()`, `str_replace()`, `str_glue()` |
-| [ggplot2](ggplot2.qmd) ([PDF](ggplot2.pdf){aria-label="PDF of the ggplot2 cheat sheet"}) | Build a chart one layer at a time: `ggplot()`, `aes()`, the `geom_`s, `labs()`, `theme_v2v()` |
+| [ggplot2](ggplot2.qmd) ([PDF](ggplot2.pdf){aria-label="PDF of the ggplot2 cheat sheet"}) | Build a chart one layer at a time: `ggplot()`, `aes()`, the `geom_`s, `facet_wrap()`, `labs()`, `theme_v2v()` |
 | [stats](stats.qmd) ([PDF](stats.pdf){aria-label="PDF of the stats cheat sheet"}) | Describe a variable and run a test: `t.test()`, `chisq.test()`, `aov()`, `lm()`, and the effect sizes |
 | [Reliability](reliability.qmd) ([PDF](reliability.pdf){aria-label="PDF of the Reliability cheat sheet"}) | Check your own coding, pass 1 against pass 2: percent agreement, `irr::kappa2()`, `irr::kripp.alpha()`, `reliability()`, and the thresholds (MC 451 and MC 501) |
 

@@ -21,7 +21,7 @@ Not rendered: the site renders only `.qmd` files, and this folder holds none.
   `zz-verify-cramers-v.R` is not on a slide: it checks the W12 example "Cramer's V of 0.15".
 - `run.py` feeds the steps to one R session on standard input, so R echoes each line with its own
   `> ` and `+ ` prompts, and writes one transcript per step to `out/` and one PNG per plot step to
-  `figs/` (not committed; `--fill` copies each figure into the deck's `images/run-2026-11-05/`).
+  `figs/` (not committed; `--fill` copies each figure into the `images/run-<date>/` folder its deck names).
 - `out/` holds the transcripts from the run recorded below.
 
 ## Re-check on the day
@@ -63,3 +63,11 @@ python C:\path\to\v2v-hub\decks\run-outputs\run.py --check
   `out/render-top-tail.txt` (the last line of `quarto render 11-wrangling-data.qmd` on a filled
   worksheet in the top folder) and `out/render-subfolder-error.txt` (the same worksheet saved in
   `03_Project`, Quarto 1.9.38).
+
+## The run behind the charts with a panel for each group (2026-12-24)
+
+- Steps `05` (both courses) and `11` draw one panel per group with `facet_wrap()`, so no chart tells its
+  groups apart by color alone. The plotted numbers are those of the 2026-11-05 run, row for row.
+- nsf-leith (Windows 11), R 4.6.1, ggplot2 4.0.5, and v2v 1.0.0 with the wider panel titles of
+  its next version. Every block matched (`run.py --check`) except `01-setup`, which prints package
+  versions; the slides keep the 2026-11-05 text there.

@@ -243,13 +243,14 @@ makes every bar the same height.
 fig_band_type <- analysis %>%
   filter(!is.na(channel_type)) %>%
   ggplot(aes(x = viewer_band, fill = ___)) +
-  geom_bar(position = "___") +                        # every bar scaled to 100%
+  geom_bar(position = "___", show.legend = FALSE) +   # every bar scaled to 100%
+  geom_label(aes(label = channel_type, group = channel_type), stat = "count",
+             position = position_fill(vjust = 0.5), fill = "white") +   # each part's name, inside the bar
   scale_y_continuous(labels = scales::percent_format()) +
   scale_fill_v2v() +
   labs(title   = "Channel type within each viewer band",
        x       = "Viewer band (channel's median viewers)",
        y       = "Share of messages",
-       fill    = "Channel type",
        caption = "Source: v2v Twitch corpus, November 18 to 24, 2018. 501 messages with no channel type left out.") +
   theme_v2v()
 
@@ -257,7 +258,7 @@ fig_band_type
 ggsave("figures/band-by-type.png", fig_band_type, width = 7, height = 4.5, dpi = 300)
 ```
 
-**What you should see:** three bars of equal height, and `band-by-type.png` in `figures/`.
+**What you should see:** three bars of equal height with a channel type's name in each part, and `band-by-type.png` in `figures/`.
 [Help with Task 4.1](https://aura-lab.siue.edu/v2v-hub/resources/help/describing-data.html#task-4-1)
 [What `scale_fill_v2v()` does](https://aura-lab-siue.github.io/v2v-r/reference/scale_v2v.html) and [what `theme_v2v()` does](https://aura-lab-siue.github.io/v2v-r/reference/theme_v2v.html)
 

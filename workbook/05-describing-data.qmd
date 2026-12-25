@@ -297,7 +297,9 @@ A stacked proportional chart shows how the composition of one variable changes a
 analysis %>%
   filter(!is.na(channel_type), !is.na(viewer_band)) %>%
   ggplot(aes(x = viewer_band, fill = channel_type)) +
-  geom_bar(position = "fill") +               # "fill" makes it proportional
+  geom_bar(position = "fill", show.legend = FALSE) +   # "fill" makes it proportional
+  geom_label(aes(label = channel_type, group = channel_type), stat = "count",
+             position = position_fill(vjust = 0.5), fill = "white") +   # each part's name, inside the bar
   coord_flip() +
   v2v::scale_fill_v2v() +
   scale_y_continuous(labels = scales::percent) +  # show as percentages
@@ -306,7 +308,6 @@ analysis %>%
     subtitle = "Twitch chat sample, November 2018",
     x = NULL,
     y = "Proportion of messages",
-    fill = "Channel type",
     caption = "Source: v2v package, November 2018 Twitch collection"
   ) +
   v2v::theme_v2v() +

@@ -484,34 +484,32 @@ analysis %>%
 - Each channel gives the course sample at most 1,000 messages, so these bars mostly count channels
 - Worksheet Task 4.1 is a different bar chart: one bar per viewer band, each scaled to 100%
 
-## Figure Three, Two Groups Overlaid
+## Figure Three, Two Groups Side by Side
 
 ```r
 ggplot(msglen,
-       aes(x = length_shown, fill = is_gaming)) +
-  geom_histogram(binwidth = 5, position = "identity",
-                 alpha = 0.55) +
+       aes(x = length_shown)) +
+  geom_histogram(binwidth = 5, fill = "#0072B2") +
+  facet_wrap(~ is_gaming, labeller = label_both) +
   labs(x = "Message length (characters, capped at 120)",
-       y = "Messages",
-       fill = "Gaming channel") +
-  v2v::scale_fill_v2v() +
+       y = "Messages") +
   v2v::theme_v2v()
 ```
 
-- `position = "identity"` with `alpha` overlays the two groups so their shapes can be compared
+- `facet_wrap(~ is_gaming)` draws one panel per group, on one scale
 
 ## Figure Three: Output
 
-![](images/run-2026-11-05/11-plot-hist.png){.run-figure fig-alt="Two overlaid histograms of message length in characters, capped at 120, for gaming (TRUE) and non-gaming (FALSE) channels. Both pile up under 20 characters and thin out to the right, with a small spike in the last bar at 120. The non-gaming bars are so short they barely show."}
+![](images/run-2026-12-24/11-plot-hist.png){.run-figure fig-alt="Two histograms side by side on one scale, showing message length in characters, capped at 120. The left panel is is_gaming: FALSE and the right panel is is_gaming: TRUE. Both pile up under 20 characters and thin out to the right, with a small spike in the last bar at 120. The tallest FALSE bar is about 700 messages, and the tallest TRUE bar is about 7,200."}
 
-- By count, the small group barely shows
+- By count, the small group's bars stay low
 - The R Companion's **Histogram comparing two groups** draws each group as shares instead
 - Worksheet Task 4.2 compares your two coded groups with a boxplot
 
 ## Labels Are Not Optional
 
 - Default labels are column names, which mean nothing to a reader
-- `labs()` sets them: `x`, `y`, and `fill` in Figure Three
+- `labs()` sets them: `x` and `y` in Figure Three
 - Every axis gets its units, and every cap is named in the label
     - "Message length (characters, capped at 120)"
 
@@ -521,7 +519,7 @@ ggplot(msglen,
     - Red against green is the notorious pair, and not the only one
 - Use `scale_colour_v2v()` and `scale_fill_v2v()`, which are built to be safe
 - Do not let color carry the message alone
-    - Add a line type, or split the groups into panels
+    - Split groups into panels with `facet_wrap()`, or print their names on the chart
 - If the figure fails in grayscale, it fails for some readers
 
 ## Alt Text, Written Not Skipped

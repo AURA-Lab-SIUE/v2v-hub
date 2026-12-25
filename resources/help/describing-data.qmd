@@ -200,12 +200,13 @@ only the combinations it finds, and that count is `0`.
 
 The first blank is the column that colors the bars. The second is the position word that
 makes every bar the same height; the ggplot2 cheat sheet shows it in its bar chart example.
-Keep the quotation marks around it.
+Keep the quotation marks around it. The `geom_label()` line is already complete: it prints each
+channel type's name inside its part of the bar, so a reader never has to match colors.
 
 On the `#| fig-alt:` line, replace the words inside the quotation marks with your own sentence
 and keep the quotation marks. A disclosure sentence tells the reader one choice you made that
 changes how the chart looks, such as a category you left out. In the finished chart the non-gaming part
-shrinks from small to medium to none at all in large.
+is thin in the small band, thicker in the medium band, and missing from the large band.
 
 ### Task 4.2: Message length by your code {#task-4-2}
 
@@ -235,6 +236,12 @@ the line chart, `streams %>%` for the bar chart. Click at the start of that line
 `fig_own <- `, so that it begins `fig_own <- viewers_over_time %>%` or `fig_own <- streams %>%`.
 Then delete the worksheet's own line `fig_own <- analysis %>%`, the first line of code in the
 chunk. It worked when you click **Run Cell** and R prints no message that begins with `Error`.
+
+**Line chart over time** and **Histogram comparing two groups** put every group in one chart, told
+apart only by color. Give each group its own panel, so every reader can tell them apart: click at the
+end of the line that begins `geom_line(` or `geom_histogram(`, press **Enter**, and type
+`facet_wrap(~ category, ncol = 2) +` for the line chart or `facet_wrap(~ is_gaming, labeller = label_both) +`
+for the histogram.
 
 **Bar chart** draws from `streams`. Before you run the Task 4.3 chunk, add
 `streams <- twitch_streams()` on a new line at the end of the gray box under **Setup**, and

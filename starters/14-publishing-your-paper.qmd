@@ -207,13 +207,13 @@ reader reads aloud; for your own figure, describe what it shows.
 #| label: fig-length
 #| echo: false
 #| fig-cap: "Message length by channel type."
-#| fig-alt: "Histogram: most messages in both channel types run under 25 characters."
+#| fig-alt: "Two histograms: most messages in both channel types run under 25 characters."
 analysis %>%
   filter(!is.na(channel_type), message_length <= 200) %>%   # the longest messages left off the axis
-  ggplot(aes(x = message_length, fill = channel_type)) +
-  geom_histogram(binwidth = 5) +
-  scale_fill_v2v() +
-  labs(x = "Characters per message", y = "Messages", fill = "Channel type") +
+  ggplot(aes(x = message_length)) +
+  geom_histogram(binwidth = 5, fill = "#0072B2") +
+  facet_wrap(~ channel_type) +
+  labs(x = "Characters per message", y = "Messages") +
   theme_v2v()
 ```
 
@@ -229,8 +229,9 @@ With `03-results.qmd` open, click the **Preview** button at the top right of the
 press **Ctrl+Shift+K** (Windows) or **Cmd+Shift+K** (Mac).
 
 **What you should see:** after a few seconds, a preview pane with the guidance text, your
-sentence with the real counts in it, and the histogram with its caption underneath.
-[What `scale_fill_v2v()` does](https://aura-lab-siue.github.io/v2v-r/reference/scale_v2v.html) and [what `theme_v2v()` does](https://aura-lab-siue.github.io/v2v-r/reference/theme_v2v.html)
+sentence with the real counts in it, and the figure: two histograms side by side, one for each channel
+type, with one caption underneath.
+[What `facet_wrap()` does](https://aura-lab.siue.edu/v2v-hub/resources/cheat-sheets/ggplot2.html#geom_line-a-value-over-time) and [what `theme_v2v()` does](https://aura-lab-siue.github.io/v2v-r/reference/theme_v2v.html)
 
 **If you see `object 'analysis' not found`,** the setup chunk from Step 6 is missing or sits
 below the sentence. It has to come first.

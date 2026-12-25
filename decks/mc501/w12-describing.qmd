@@ -511,24 +511,23 @@ viewers_over_time %>%
 
 ```r
 ggplot(viewers_over_time,
-       aes(x = six_hour, y = total_viewers,
-           color = category)) +
-  geom_line(linewidth = 0.9) +
+       aes(x = six_hour, y = total_viewers)) +
+  geom_line(linewidth = 0.9, color = "#0072B2") +
+  facet_wrap(~ category, ncol = 2) +
   scale_y_continuous(labels = scales::label_comma()) +
   labs(title = "Concurrent viewers by game category",
        x = "Date (UTC, six-hour buckets)",
-       y = "Total viewers in bucket",
-       color = "Category") +
-  v2v::scale_color_v2v() +
+       y = "Total viewers in bucket") +
   v2v::theme_v2v()
 ```
 
-`label_comma()` writes 20,000,000 instead of 2.0e+07, and `theme_v2v()` applies
-publication-ready fonts, spacing, and gridlines in one call.
+- `facet_wrap(~ category, ncol = 2)` draws one panel per category, two across
+- `label_comma()` writes 20,000,000 instead of 2.0e+07
+- `theme_v2v()` applies publication-ready fonts, spacing, and gridlines in one call
 
 ## Drawing the Line Chart: Output
 
-![](images/run-2026-11-05/05-plot-line-501.png){.run-figure fig-alt="A line chart of total viewers per six-hour window from November 18 to 25, 2018, one line per category. The Other line towers over the rest, peaking above 22 million; Art, Fortnite, Hearthstone, Just Chatting, and Pokemon stay mostly under 7.5 million."}
+![](images/run-2026-12-24/05-plot-line-501.png){.run-figure fig-alt="Six small line charts on one scale, a panel for each category, showing total viewers per six-hour window from November 18 to 24, 2018. The line in the Other panel towers over the rest, peaking above 22 million. Art, Fortnite, Hearthstone, Just Chatting, and Pokemon stay under 7.5 million."}
 
 - In VS Code the chart opens in its own Plot tab, beside your code
 
@@ -538,9 +537,9 @@ publication-ready fonts, spacing, and gridlines in one call.
     - As a finding: viewership really is spread across a long tail of games
     - As a caution: lumping fifty categories into one guarantees that result
 - There is a plain design cost too
-    - The five named lines are pressed into the bottom of the panel
+    - The six panels share one scale, so the five named lines lie low
 
-A dominant series crowds out the rest. Noticing that is reading the chart honestly.
+A dominant series flattens the rest. Noticing that is reading the chart honestly.
 
 ## Figure 2, a Bar Chart for Counts
 
@@ -677,7 +676,7 @@ The chart shows all twenty-four hourly counts at once.
 - **The central question of the example study:** how long is a chat message, and does the answer depend on the kind of channel?
 - The answer is not a total and not a trend. It is a distribution
     - Where the values cluster, and where they thin out
-- Two histograms overlaid let the two shapes be compared directly
+- Two histograms on one scale let the two shapes be compared directly
 
 ## The Table Behind the Histogram
 
@@ -744,21 +743,21 @@ msglen %>%
 
 ```r
 ggplot(msglen,
-       aes(x = length_shown, fill = is_gaming)) +
-  geom_histogram(binwidth = 5, position = "identity",
-                 alpha = 0.55) +
+       aes(x = length_shown)) +
+  geom_histogram(binwidth = 5, fill = "#0072B2") +
+  facet_wrap(~ is_gaming, labeller = label_both) +
   labs(x = "Message length (characters, capped at 120)",
-       y = "Messages",
-       fill = "Gaming channel") +
-  v2v::scale_fill_v2v() +
+       y = "Messages") +
   v2v::theme_v2v()
 ```
 
-- `binwidth = 5` makes each bar five characters wide; `alpha` lets the overlap show through
+- `binwidth = 5` makes each bar five characters wide
+- `facet_wrap(~ is_gaming)` draws one panel per group
+- `labeller = label_both` adds the column's name to each panel's title
 
 ## The Histogram: Output
 
-![](images/run-2026-11-05/11-plot-hist.png){.run-figure fig-alt="Two overlaid histograms of message length in characters, capped at 120, for gaming (TRUE) and non-gaming (FALSE) channels. Both pile up under 20 characters and thin out to the right, with a small spike in the last bar at 120. The non-gaming bars are so short they barely show."}
+![](images/run-2026-12-24/11-plot-hist.png){.run-figure fig-alt="Two histograms side by side on one scale, showing message length in characters, capped at 120. The left panel is is_gaming: FALSE and the right panel is is_gaming: TRUE. Both pile up under 20 characters and thin out to the right, with a small spike in the last bar at 120. The tallest FALSE bar is about 700 messages, and the tallest TRUE bar is about 7,200."}
 
 ## The Warning Under the Chart
 
@@ -766,13 +765,11 @@ The terminal also prints this under the histogram code:
 
 ```{.term code-line-numbers="false" step="11-plot-hist"}
 > ggplot(msglen,
-+        aes(x = length_shown, fill = is_gaming)) +
-+   geom_histogram(binwidth = 5, position = "identity",
-+                  alpha = 0.55) +
++        aes(x = length_shown)) +
++   geom_histogram(binwidth = 5, fill = "#0072B2") +
++   facet_wrap(~ is_gaming, labeller = label_both) +
 +   labs(x = "Message length (characters, capped at 120)",
-+        y = "Messages",
-+        fill = "Gaming channel") +
-+   v2v::scale_fill_v2v() +
++        y = "Messages") +
 +   v2v::theme_v2v()
 Warning message:
 Removed 4 rows containing non-finite outside the scale range
@@ -784,7 +781,7 @@ Removed 4 rows containing non-finite outside the scale range
 
 ## Counts Hide the Smaller Group
 
-- Non-gaming is one message in ten, so by count it barely shows
+- Non-gaming is one message in ten, so by count its bars stay low
 - The R Companion's **Histogram comparing two groups** draws each group as shares instead, so the shapes compare
 
 ## Two Choices You Must Disclose
@@ -863,7 +860,8 @@ msglen %>%
 
 - In the R Companion panel, under **Describe**, **Line chart over time** writes Figure 1
 - **Bar chart**, then **The table already has the numbers**, writes Figure 2
-- **Histogram comparing two groups** writes Figure 3
+- **Histogram comparing two groups** writes Figure 3, as shares
+- Figures 1 and 3 arrive as one chart: type the `facet_wrap()` line under the `geom_` line
 - After **Run it**, the saved chart opens in its own VS Code tab
 
 ## The Numbers
@@ -951,7 +949,7 @@ Missing values detected. NAs dropped.
 
 - About one in twelve men has a color-vision deficiency
 - Use a colorblind-safe palette, such as `scale_color_v2v()`
-- Also vary the line type, or split the groups into panels
+- Split groups into panels with `facet_wrap()`, or print their names on the chart
 
 ## Alt Text Replaces the Figure
 
