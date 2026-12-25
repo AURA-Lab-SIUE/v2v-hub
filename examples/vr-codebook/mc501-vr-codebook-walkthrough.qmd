@@ -10,6 +10,7 @@ format:
     incremental: false
     center: false
     transition: none
+    include-after-body: ../../_includes/deck-a11y.html
 ---
 
 ## Today's Agenda

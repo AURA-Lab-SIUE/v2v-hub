@@ -19,7 +19,8 @@
 //   6. the week-by-week list on each course home (mc451/index.html, mc501/index.html), built from
 //      the rendered syllabus schedule, the lab-weeks table, the slides index, and the self-checks,
 //      so the syllabus stays the one place the schedule is written. "This week" changes on the
-//      day after the course's work is due (TURNS_ON), so a due date still shows the work due.
+//      day after the course's work is due (TURNS_ON), so a due date still shows the work due;
+//   7. a skip link, a named site menu, and row headers (see access() below).
 // Then it builds the search index: npx pagefind (version pinned below) on the whole folder.
 //
 // Idempotent: a page that already carries <meta name="v2v-layer"> is left alone, so a partial
@@ -215,6 +216,24 @@ function tags(info: Info, s: string): string {
     `<span hidden data-pagefind-filter="kind">${info.kind}</span>`;
 }
 
+// Keyboard and screen reader repairs to Quarto's page frame (2026-12-24):
+//   - a "Skip to main content" link, the first Tab stop (styled by .skip-to-content);
+//   - the site menu gets a name, and its phone button is a button again: Quarto gives it
+//     role="menu", so a screen reader announced a menu and never said open or closed (WCAG 4.1.2);
+//   - a table in a ::: {.row-headers} block, label on the left and answer on the right, has its
+//     bold first cells marked as row headers (WCAG 1.3.1). Markdown tables cannot say so.
+function access(s: string): string {
+  let out = s;
+  if (/<main[^>]*id="quarto-document-content"/.test(out)) {
+    out = out.replace(/<body[^>]*>/, (m) =>
+      `${m}\n<a class="skip-to-content" href="#quarto-document-content">Skip to main content</a>`);
+  }
+  out = out.replace(/<nav class="navbar /, '<nav aria-label="Site" class="navbar ')
+    .replace(/(<button class="navbar-toggler"[^>]*?) role="menu"/, "$1");
+  return out.replace(/<div class="row-headers">[\s\S]*?<\/table>/g, (t) =>
+    t.replace(/(<tr[^>]*>\s*)<td([^>]*)>(<strong>[\s\S]*?<\/strong>)<\/td>/g, '$1<th scope="row"$2>$3</th>'));
+}
+
 function layer(rel: string, s: string): string {
   if (s.includes(MARK)) return s;
   const info = classify(rel, s);
@@ -246,7 +265,7 @@ function layer(rel: string, s: string): string {
   // Section ids onto headings (moved, not copied: an id appears once).
   out = out.replace(/<section id="([^"]+)"([^>]*)>(\s*)<h([1-6])(?![^>]*\sid=)([^>]*)>/g,
     (_m, id, rest, ws, n, h) => `<section${rest}>${ws}<h${n} id="${id}"${h}>`);
-  return out;
+  return access(out);
 }
 
 // ---------- course homes: the weeks ----------

@@ -62,6 +62,8 @@ $code-block-font-size: 0.8em;
 // the highlighter's argument-name token (#657422) sits at 4.98:1 on the page and lower on the
 // code-block background, under the 5:1 house floor; darken it (measured 2026-10-15, web_qa)
 .reveal code span.at { color: #4f5c1a; }
+// text in quotes (#20794D) is 5.2:1 on the slide and 4.8:1 on a tinted code box; the house floor is 5:1 (2026-12-24)
+.reveal code span.st { color: #1a6640; }
 
 // plain-English definition box: every key term is defined ON the slide, one sentence plus an
 // example from the course data (owner 2026-10-22). Dark ink on a pale panel, no red text inside.
@@ -111,3 +113,14 @@ $code-block-font-size: 0.8em;
 // It sits outside the scaled slide, so its hit area can meet the house 44 px floor.
 .reveal .slide-menu-button a { display: inline-flex; align-items: center; justify-content: center;
   min-width: 44px; min-height: 44px; }
+
+// Slides that are not showing. RevealJS keeps the three slides on each side in the page, see-through,
+// so Tab went to links and Copy buttons nobody could see (WCAG 2.4.3, 2.4.7; 2026-12-24). Hidden
+// slides now leave the Tab order. The slide overview, the phone scroll view, and the PDF view show
+// every slide, and none of them matches this rule. The closed slide menu leaves the Tab order too;
+// _includes/deck-a11y.html has the script half.
+.reveal:not(.overview) .slides > section[aria-hidden="true"] { visibility: hidden; }
+.slide-menu-wrapper .slide-menu:not(.active) { visibility: hidden; transition: transform 0.3s, visibility 0s 0.3s; }
+// the menu's own style sheet shows its chosen panel even while the menu is closed
+.slide-menu-wrapper .slide-menu:not(.active) .slide-menu-panel { visibility: inherit !important; }
+.slide-menu-wrapper .slide-menu-panel:focus-visible { outline: 3px solid #101113; outline-offset: -3px; }

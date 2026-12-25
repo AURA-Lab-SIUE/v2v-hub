@@ -33,6 +33,11 @@
   else mark();
   window.addEventListener('load', mark);
   window.addEventListener('resize', mark);
+  /* a reader's own text spacing or font makes a block overflow without a window resize */
+  if (window.ResizeObserver) window.addEventListener('load', function(){
+    var ro = new ResizeObserver(mark);
+    document.querySelectorAll('pre > code, .v2v-table-scroll > table').forEach(function(el){ ro.observe(el); });
+  });
   /* code-fold blocks measure 0 until opened */
   document.addEventListener('toggle', mark, true);
 })();
@@ -132,5 +137,37 @@
     if (mq.addEventListener) mq.addEventListener('change', onChange);
     else if (mq.addListener) mq.addListener(onChange);
   }
+})();
+</script>
+<script>
+/* names-2026-12-24: two repairs for screen readers.
+   1. Quarto puts a link named "Anchor" inside every heading, so a list of headings read
+      "This weekAnchor". Each heading now carries its own words as its name, and each link
+      says which section it leads to.
+   2. The Copy button on a code block changes to "Copied!" for sighted readers only. The same
+      word now goes to a status region that screen readers announce (WCAG 4.1.3). */
+(function(){
+  function name(){
+    document.querySelectorAll('.anchorjs-link').forEach(function(a){
+      var h = a.closest('h1,h2,h3,h4,h5,h6');
+      if (!h || h.hasAttribute('aria-label')) return;
+      var t = h.textContent.replace(/\s+/g, ' ').trim();
+      h.setAttribute('aria-label', t);
+      a.setAttribute('aria-label', 'Link to this section: ' + t);
+    });
+  }
+  window.addEventListener('load', name);
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!document.querySelector('.code-copy-button')) return;
+    var say = document.createElement('p');
+    say.className = 'visually-hidden'; say.setAttribute('role', 'status');
+    document.body.appendChild(say);
+    document.addEventListener('click', function(e){
+      if (!e.target.closest || !e.target.closest('.code-copy-button')) return;
+      say.textContent = '';
+      setTimeout(function(){ say.textContent = 'Code copied.'; }, 100);
+      setTimeout(function(){ say.textContent = ''; }, 3000);
+    });
+  });
 })();
 </script>

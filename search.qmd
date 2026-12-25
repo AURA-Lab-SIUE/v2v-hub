@@ -6,7 +6,7 @@ toc: false
 
 ```{=html}
 <div class="v2v-search-page">
-<form class="v2v-search" role="search" id="v2v-search-form" action="search.html">
+<form class="v2v-search" role="search" aria-label="Search with results below" id="v2v-search-form" action="search.html">
   <label class="visually-hidden" for="v2v-search-q">Search the hub</label>
   <input id="v2v-search-q" type="search" name="q" placeholder="Type a word, such as codebook or read_csv" autocomplete="off">
   <button type="submit">Search</button>
