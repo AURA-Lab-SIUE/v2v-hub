@@ -158,7 +158,7 @@ analysis %>%
 - **Results:** what was found, without interpretation
     - The figures, the group means, and the test with its degrees of freedom, *p*, and effect size
 - **Discussion:** what the result means, and the study's limits
-    - For the example study: a real difference, but a negligible one
+    - For the example study: a negligible difference, from only five non-gaming channels
 - A model write-up for each test: [Chapter 13](https://aura-lab.siue.edu/v2v/chapters/chapter13.html)
 
 ## One Book, Many Chapters

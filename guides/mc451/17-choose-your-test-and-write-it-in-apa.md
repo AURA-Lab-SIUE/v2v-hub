@@ -241,7 +241,7 @@ threat       2 0.0343 0.01713   0.703  0.498
 Residuals   74 1.8031 0.02437               
 ```
 
-**Check:** inside the early seasons, `Pr(>F)` is 0.224; inside the later seasons, 0.498. Neither is below .05. The difference in Step 3 came from which seasons the episodes were in, not from the threats. That is a finding to report, and it changes what the example can claim.
+**Check:** inside the early seasons, `Pr(>F)` is 0.224; inside the later seasons, 0.498. Neither is below .05, so within each period the test no longer detects a difference, and the example cannot credit the threats for the difference in Step 3. That is a finding to report, and it changes what the example can claim.
 
 On your own data, group your sources the way your description showed they split: big and small accounts, early and late periods, major and independent labels. Say in your Methods how you grouped them and why, before you look at the test results.
 
@@ -309,7 +309,7 @@ threat    | 0.09 | [0.00, 1.00]
 - One-sided CIs: upper bound fixed at [1.00].
 ```
 
-**Check:** 2 and 22 `Df`: 25 seasons, not 120 episodes. `Pr(>F)` is 0.349, so season ratings do not differ by a season's most common threat. With 5 to 13 seasons per group, only a large difference could show up; say so in your Discussion.
+**Check:** 2 and 22 `Df`: 25 seasons, not 120 episodes. `Pr(>F)` is 0.349, so the test did not detect a difference in season ratings by a season's most common threat. With 5 to 13 seasons per group, only a large difference could show up; say so in your Discussion.
 
 ## Step 6: Before a chi-square, check the expected counts
 
@@ -361,27 +361,27 @@ Each template below shows the form; the brackets say which number from R's outpu
 
 ### Chi-square
 
-> [The two categories went together, or did not], *χ*²([df], *N* = [sum of the counts table]) = [X-squared], *p* = [p-value], *V* = [Cramér's V].
+> [The two categories went together, or no link was detected], *χ*²([df], *N* = [sum of the counts table]) = [X-squared], *p* = [p-value], *V* = [Cramér's V].
 
 From [guide 10, Step 3](10-tests-and-check-my-test-choice.md#step-3-test-1-the-chi-square-test-two-categories) (115 episodes after leaving out `Saban/Disney`): "The threat in an episode differed by producer, *χ*²(4, *N* = 115) = 24.30, *p* < .001, *V* = .33."
 
 ### Welch t-test
 
-> [Group A] (*M* = [mean], *SD* = [sd]) and [group B] (*M* = [mean], *SD* = [sd]) [differed, or did not differ] in [outcome], *t*([df, two decimals]) = [t], *p* = [p-value], *d* = [Cohen's d].
+> [Group A] (*M* = [mean], *SD* = [sd]) and [group B] (*M* = [mean], *SD* = [sd]) [differed, or were not detectably different] in [outcome], *t*([df, two decimals]) = [t], *p* = [p-value], *d* = [Cohen's d].
 
 Welch's `df` is usually a decimal, such as 101.5; report it to two decimal places.
 
 ### One-way ANOVA
 
-> [Outcome] [differed, or did not differ] by [category], *F*([group Df], [Residuals Df]) = [F value], *p* = [Pr(>F)], *η*² = [Eta2].
+> [Outcome] [differed, or were not detectably different] by [category], *F*([group Df], [Residuals Df]) = [F value], *p* = [Pr(>F)], *η*² = [Eta2].
 
 From Step 3: "Log-transformed IMDb votes differed by the threat in the episode, *F*(2, 117) = 3.59, *p* = .031, *η*² = .06."
 
-From Step 4, the sentence that has to follow it: "Within the early seasons, *F*(2, 40) = 1.56, *p* = .224, and within the later seasons, *F*(2, 74) = 0.70, *p* = .498, the difference did not hold, so it reflects the seasons the episodes came from."
+From Step 4, the sentence that has to follow it: "Within the early seasons, *F*(2, 40) = 1.56, *p* = .224, and within the later seasons, *F*(2, 74) = 0.70, *p* = .498, the test no longer detected a difference, so the overall difference cannot be credited to the threats."
 
 ### Linear regression
 
-> [Outcome] [rose, fell, or did not change] with [predictor], *b* = [Estimate], *SE* = [Std. Error], *t*([residual df]) = [t value], *p* = [Pr(>|t|)], *R*² = [Multiple R-squared].
+> [Outcome] [rose, fell, or showed no detectable change] with [predictor], *b* = [Estimate], *SE* = [Std. Error], *t*([residual df]) = [t value], *p* = [Pr(>|t|)], *R*² = [Multiple R-squared].
 
 ### Check your numbers
 

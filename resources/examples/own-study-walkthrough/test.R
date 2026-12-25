@@ -1,6 +1,6 @@
 # Test your own hypotheses: the finished script for guide 10 (Test Your Own Hypotheses).
 # Run it from the top in a fresh R session. MC 501 adds the expected counts, residuals, power,
-# Welch's ANOVA, omega squared, Tukey, the standardized slope, and the two residual plots.
+# Welch's ANOVA, omega squared, Tukey, the pairs without equal spread, the standardized slope, and the two residual plots.
 #
 # Get the data first, in three steps.
 # 1. Hold Ctrl (Cmd on a Mac) and click each link below. When VS Code asks
@@ -67,7 +67,7 @@ pwr::pwr.t2n.test(n1 = 54, n2 = 52,
                   sig.level = .05,
                   power = .80)
 
-pwr::pwr.t.test(d = 0.04,
+pwr::pwr.t.test(d = 0.3,     # the smallest d that would matter
                 sig.level = .05,
                 power = .80)
 
@@ -87,6 +87,10 @@ oneway.test(outcome ~ group3, data = analysis)
 omega_squared(fit_anova)
 
 TukeyHSD(fit_anova)
+
+pairwise.t.test(analysis$outcome,
+                analysis$group3,
+                pool.sd = FALSE)
 
 fit_lm <- lm(outcome ~ predictor, data = analysis)
 

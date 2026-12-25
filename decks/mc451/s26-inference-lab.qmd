@@ -178,13 +178,14 @@ This is the compact form journals expect, written with the example study's numbe
 
 - Every element earns its place: both means, each group's *n*, the test with its degrees of freedom, the *p*-value, and the effect size
 - Never report *p* alone
+- This *p* counts every message as separate evidence, and messages from one channel are not: in your limits, say how many channels each group has
 - The R Companion's **APA numbers to check your sentence** prints these numbers from your own run; check your sentence against it
 
 ## Then Say It Again in Plain English
 
 - A string of statistics is not an interpretation
     - Write a second sentence a reader with no statistics can understand
-- **For the example study:** the two kinds of channel do differ in message length, and the difference is so small that the two are better thought of as alike
+- **For the example study:** messages on the five non-gaming channels ran about five characters longer, a very small gap, and five channels are too few to say more
 - **That second sentence is the call:** it reports the result without inflating it
 - The R Companion's **APA numbers to check your sentence** prints the numbers to check; both sentences are yours to write
 

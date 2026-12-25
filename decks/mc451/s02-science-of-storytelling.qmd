@@ -104,7 +104,8 @@ Research is disciplined because the process **exposes bias to scrutiny**.
 **p-value:** how likely a pattern at least this big would be if the null hypothesis were true. Below .05 is called *statistically significant*.
 :::
 
-- A *p*-value of 0.001 means the old story is so incompatible with the evidence that keeping it takes willful blindness
+- A *p*-value of 0.001 means that data like these would be rare if the old story were true
+- The smaller it is, the worse the old story fits the evidence
 
 ## When the Established Story Was Wrong
 

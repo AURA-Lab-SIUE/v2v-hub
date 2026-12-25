@@ -262,7 +262,7 @@ Cohen's d |        95% CI
 - Estimated using pooled SD.
 ```
 
-**Check:** the groups add up to 106 (54 team, 52 one-Ranger; the 13 `other` episodes and the one blank are out). The two means differ by 0.03 of a point: `p-value = 0.8414` and `Cohen's d` `-0.04`, far below 0.2, the usual line for a small effect. This is a null result: the example finds no difference in rating between team and one-Ranger episodes. The minus sign says the first group in `levels`, `team`, averaged a little lower.
+**Check:** the groups add up to 106 (54 team, 52 one-Ranger; the 13 `other` episodes and the one blank are out). The two means differ by 0.03 of a point: `p-value = 0.8414` and `Cohen's d` `-0.04`, far below 0.2, the usual line for a small effect. This is a null result: the test did not detect a difference in rating between team and one-Ranger episodes, and the interval for *d*, from -0.42 to 0.34, leaves room for a small one either way. The minus sign says the first group in `levels`, `team`, averaged a little lower.
 
 **The R Companion shortcut:** under **R4 Test**, **Welch t-test with Cohen's d**. It writes the second table and both test lines.
 

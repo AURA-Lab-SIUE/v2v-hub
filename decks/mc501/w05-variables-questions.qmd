@@ -392,7 +392,7 @@ cannot answer with this method.
     - A study at 50% power is a coin flip even when the effect is there.
 - **The conventional minimum is 80%**, and it is a convention
     - Below it a significant result is less credible.
-    - Underpowered studies inflate false positives and overestimate effects.
+    - More of the significant results from underpowered studies are false, and their effects are overestimated.
 
 ## Lakens On The Convention
 
@@ -410,13 +410,13 @@ is underpowered?
 ::: {.wrap-output}
 ```r
 library(pwr)
-# Two-group t-test, medium effect (d = 0.5), 80% power
+# Two-group t-test, 80% power. Replace d = 0.5 with the effect size you justified
 pwr.t.test(d = 0.5, sig.level = 0.05, power = 0.80, type = "two.sample")
 ```
 :::
 
-**You should see** `n = 63.76561`; round up to 64 per group. That is what a sampling plan justification looks
-like when it is finished. The Test group of the Companion's **Write R code** has
+**You should see** `n = 63.76561`; round up to 64 per group. This is only the arithmetic. The
+justification is why you chose 0.5, and Week 10 gives three ways to argue it. The Test group of the Companion's **Write R code** has
 **Power analysis for your sample size**, which writes this call into your script.
 
 If you cannot collect that many, you revise the question, redesign for greater power, or
