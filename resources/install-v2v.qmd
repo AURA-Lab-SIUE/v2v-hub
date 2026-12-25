@@ -3,9 +3,7 @@ title: "Installing the v2v Package"
 ---
 
 :::{.phase-header}
-# Installing the `v2v` package
-
-**The course package does not come from the usual place, so the usual command does not work.**
+[]{#installing-the-v2v-package}**The course package does not come from the usual place, so the usual command does not work.**
 :::
 
 Most R packages install from CRAN, the official archive, with `install.packages()`. The

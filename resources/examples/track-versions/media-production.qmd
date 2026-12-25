@@ -30,6 +30,7 @@ See it set as a document: [the treatment, formatted](field/treatment.html).
 
 ## Example 2: Pitch one-sheet {#pitch}
 
+::: {.row-headers}
 | | |
 |:--|:--|
 | **Title** | Second Launch |
@@ -38,6 +39,7 @@ See it set as a document: [the treatment, formatted](field/treatment.html).
 | **Why now** | Live games are rebuilt in public, and players judge each update within days |
 | **What we have** | The analysis, its two charts, and the dates of every trailer and announcement |
 | **What we need** | Footage clearance from the publisher; two to four player interviews |
+:::
 
 ## Example 3: 60-second vertical video plan {#short}
 

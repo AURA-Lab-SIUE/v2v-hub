@@ -3,9 +3,7 @@ title: "MC 501 Assignments"
 ---
 
 :::{.phase-header}
-# MC 501 Assignments
-
-**Every assignment in this course, grouped by phase, with what it asks for and when it is due.**
+[]{#mc-501-assignments}**Every assignment in this course, grouped by phase, with what it asks for and when it is due.**
 
 Each assignment shows a short description. Open the section under it for what to submit and the printable rubric, which lists what to include, how long, and what earns full credit.
 :::
@@ -57,7 +55,7 @@ consumes, and the White Paper is those components assembled and argued.
 
 ## Phase I: The Journalist {#phase-i-the-journalist}
 
-*Foundation.* The habit that runs the whole term. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/01_journalist/?edition=mc501)
+*Foundation.* The habit that runs the whole term. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/01_journalist/?edition=mc501){aria-label="Phase page: The Journalist"}
 
 ### Weekly reading journal {#weekly-reading-journal}
 
@@ -99,7 +97,7 @@ There is **no Week 14**, because of Thanksgiving.
 
 ## Phase II: The Architect {#phase-ii-the-architect}
 
-*Planning.* Get the tools working and the project pointed at something answerable. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/02_architect/?edition=mc501)
+*Planning.* Get the tools working and the project pointed at something answerable. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/02_architect/?edition=mc501){aria-label="Phase page: The Architect"}
 
 ### Syllabus Contract {#syllabus-contract}
 
@@ -147,7 +145,7 @@ Submit it as a PDF.
 
 ## Phase III: The Builder {#phase-iii-the-builder}
 
-*Operationalization.* Turn concepts into an instrument a stranger could apply. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/03_builder/?edition=mc501)
+*Operationalization.* Turn concepts into an instrument a stranger could apply. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/03_builder/?edition=mc501){aria-label="Phase page: The Builder"}
 
 ### CITI Ethics Certification {#citi-ethics-certification}
 
@@ -366,7 +364,7 @@ Design your sampling strategy (search terms, date range, method) and pilot test 
 
 ## Phase IV: The Analyst {#phase-iv-the-analyst}
 
-*Execution.* Draw the sample, wrangle the data, and describe what is there. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/04_analyst/?edition=mc501)
+*Execution.* Draw the sample, wrangle the data, and describe what is there. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/04_analyst/?edition=mc501){aria-label="Phase page: The Analyst"}
 
 ### Data Wrangling in R {#data-wrangling-in-r}
 
@@ -471,7 +469,7 @@ Design your sampling strategy (search terms, date range, method) and pilot test 
 
 ## Phase V: The Publisher {#phase-v-the-publisher}
 
-*Inference and Publication.* Test the relationship and publish the result. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/05_publisher/?edition=mc501)
+*Inference and Publication.* Test the relationship and publish the result. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/05_publisher/?edition=mc501){aria-label="Phase page: The Publisher"}
 
 ### White Paper and conference poster {#white-paper-and-conference-poster}
 

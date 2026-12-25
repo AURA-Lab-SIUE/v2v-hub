@@ -21,7 +21,7 @@ Prefer to watch first? The walkthrough video [Commit and Push with Git](https://
 
 5. Select **Sync Changes** to push the commit to GitHub. If VS Code says the action will pull and push commits, select **OK**.
 
-    ![](img/sync-changes.png){fig-alt="The Source Control view after the commit. The Changes list is empty and the blue button now reads Sync Changes with 1 and an up arrow. The Graph below shows Add pilot codes as an outgoing change."}
+    ![](img/sync-changes.png){fig-alt="The Source Control view after the commit. The Changes list is empty and the blue button now reads Sync Changes with 1 and an up arrow."}
 
     ![](img/sync-confirm.png){fig-alt="A VS Code message: This action will pull and push commits from and to origin/main. The buttons are OK, OK, Don't Show Again, and Cancel."}
 
@@ -29,7 +29,7 @@ Prefer to watch first? The walkthrough video [Commit and Push with Git](https://
 
 ## What you should see
 
-![](img/commit-pushed.png){fig-alt="The Source Control view after the push. The Message box is empty, the Sync Changes button is gone, and the Graph shows Add pilot codes on both main and the GitHub copy."}
+![](img/commit-pushed.png){fig-alt="The Source Control view after the push. The Message box is empty, the Sync Changes button is gone, and in its place is the Commit button, grayed out because there is nothing left to commit."}
 
 The **Changes** list empties after you commit, and **Sync Changes** goes away once the push finishes.
 

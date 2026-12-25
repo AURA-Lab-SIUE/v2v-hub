@@ -118,7 +118,7 @@ analysis %>%
   theme_v2v()
 ```
 
-![Box plots of message length for small, medium, and large viewer bands; the median sits near 17 in each.](images/geom-boxplot.png){fig-alt="Box plots of message length for small, medium, and large viewer bands. The median is near 17 characters in each, and the box shrinks toward the large band."}
+![Box plots of message length for small, medium, and large viewer bands; the median falls from about 18 to 12 to 9 as the band grows.](images/geom-boxplot.png){fig-alt="Box plots of message length for small, medium, and large viewer bands. The median is about 18 characters in the small band, 12 in the medium band, and 9 in the large band, and the box shrinks toward the large band."}
 
 **On your data:** `ggplot(your_data, aes(x = group, y = number_col)) + geom_boxplot()`
 

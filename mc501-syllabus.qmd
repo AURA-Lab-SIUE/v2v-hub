@@ -348,20 +348,20 @@ Library (Lovejoy) with your student login; everything else is open access. Weeks
 
 | Week | Reading | Access |
 |:-------|:---------------------------------------------------------------------|:---------------------|
-| 1 | Munafo, M. R., et al. (2017). A manifesto for reproducible science. *Nature Human Behaviour*, *1*, 0021. | [Open](https://doi.org/10.1038/s41562-016-0021) |
-| 2 | Wilson, G., et al. (2017). Good enough practices in scientific computing. *PLOS Computational Biology*, *13*(6), e1005510. | [Open](https://doi.org/10.1371/journal.pcbi.1005510) |
-| 3 | Nosek, B. A., et al. (2018). The preregistration revolution. *PNAS*, *115*(11), 2600-2606. | [Open](https://doi.org/10.1073/pnas.1708274114) |
-| 4 | Cohen, J. (1992). A power primer. *Psychological Bulletin*, *112*(1), 155-159. | [Library](https://doi.org/10.1037/0033-2909.112.1.155) |
-| 5 | Gelman, A., & Loken, E. (2014). The statistical crisis in science. *American Scientist*, *102*(6), 460-465. | [Open](https://doi.org/10.1511/2014.111.460) |
-| 6 | Lakens, D. (2022). Sample size justification. *Collabra: Psychology*, *8*(1), 33267. | [Open](https://doi.org/10.1525/collabra.33267) |
-| 7 | Hayes, A. F., & Krippendorff, K. (2007). Answering the call for a standard reliability measure for coding data. *Communication Methods and Measures*, *1*(1), 77-89. | [Library](https://doi.org/10.1080/19312450709336664) |
-| 8 | Lombard, M., Snyder-Duch, J., & Campanella Bracken, C. (2002). Content analysis in mass communication. *Human Communication Research*, *28*(4), 587-604. | [Library](https://doi.org/10.1111/j.1468-2958.2002.tb00826.x) |
-| 9 | Munafo et al. (2017), revisit: the sections on reporting and usability. | [Open](https://doi.org/10.1038/s41562-016-0021) |
-| 10 | Hayes & Krippendorff (2007), revisit: computing alpha for your pilot. | [Library](https://doi.org/10.1080/19312450709336664) |
-| 11 | Wickham, H. (2014). Tidy data. *Journal of Statistical Software*, *59*(10), 1-23. | [Open](https://doi.org/10.18637/jss.v059.i10) |
-| 12 | Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science. *Frontiers in Psychology*, *4*, 863. | [Open](https://doi.org/10.3389/fpsyg.2013.00863) |
-| 13 | Lakens, D., et al. (2018). Justify your alpha. *Nature Human Behaviour*, *2*, 168-171. | [Open](https://eprints.whiterose.ac.uk/id/eprint/128599/8/Justify%20Your%20Alpha.pdf) |
-| 15 | Wasserstein, R. L., & Lazar, N. A. (2016). The ASA's statement on p-values. *The American Statistician*, *70*(2), 129-133. | [Open](https://doi.org/10.1080/00031305.2016.1154108) |
+| 1 | Munafo, M. R., et al. (2017). A manifesto for reproducible science. *Nature Human Behaviour*, *1*, 0021. | [Open](https://doi.org/10.1038/s41562-016-0021){aria-label="Open: Munafo et al. (2017)"} |
+| 2 | Wilson, G., et al. (2017). Good enough practices in scientific computing. *PLOS Computational Biology*, *13*(6), e1005510. | [Open](https://doi.org/10.1371/journal.pcbi.1005510){aria-label="Open: Wilson et al. (2017)"} |
+| 3 | Nosek, B. A., et al. (2018). The preregistration revolution. *PNAS*, *115*(11), 2600-2606. | [Open](https://doi.org/10.1073/pnas.1708274114){aria-label="Open: Nosek et al. (2018)"} |
+| 4 | Cohen, J. (1992). A power primer. *Psychological Bulletin*, *112*(1), 155-159. | [Library](https://doi.org/10.1037/0033-2909.112.1.155){aria-label="Library: Cohen (1992)"} |
+| 5 | Gelman, A., & Loken, E. (2014). The statistical crisis in science. *American Scientist*, *102*(6), 460-465. | [Open](https://doi.org/10.1511/2014.111.460){aria-label="Open: Gelman and Loken (2014)"} |
+| 6 | Lakens, D. (2022). Sample size justification. *Collabra: Psychology*, *8*(1), 33267. | [Open](https://doi.org/10.1525/collabra.33267){aria-label="Open: Lakens (2022)"} |
+| 7 | Hayes, A. F., & Krippendorff, K. (2007). Answering the call for a standard reliability measure for coding data. *Communication Methods and Measures*, *1*(1), 77-89. | [Library](https://doi.org/10.1080/19312450709336664){aria-label="Library: Hayes and Krippendorff (2007)"} |
+| 8 | Lombard, M., Snyder-Duch, J., & Campanella Bracken, C. (2002). Content analysis in mass communication. *Human Communication Research*, *28*(4), 587-604. | [Library](https://doi.org/10.1111/j.1468-2958.2002.tb00826.x){aria-label="Library: Lombard et al. (2002)"} |
+| 9 | Munafo et al. (2017), revisit: the sections on reporting and usability. | [Open](https://doi.org/10.1038/s41562-016-0021){aria-label="Open: Munafo et al. (2017)"} |
+| 10 | Hayes & Krippendorff (2007), revisit: computing alpha for your pilot. | [Library](https://doi.org/10.1080/19312450709336664){aria-label="Library: Hayes and Krippendorff (2007)"} |
+| 11 | Wickham, H. (2014). Tidy data. *Journal of Statistical Software*, *59*(10), 1-23. | [Open](https://doi.org/10.18637/jss.v059.i10){aria-label="Open: Wickham (2014)"} |
+| 12 | Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science. *Frontiers in Psychology*, *4*, 863. | [Open](https://doi.org/10.3389/fpsyg.2013.00863){aria-label="Open: Lakens (2013)"} |
+| 13 | Lakens, D., et al. (2018). Justify your alpha. *Nature Human Behaviour*, *2*, 168-171. | [Open](https://eprints.whiterose.ac.uk/id/eprint/128599/8/Justify%20Your%20Alpha.pdf){aria-label="Open: Lakens et al. (2018)"} |
+| 15 | Wasserstein, R. L., & Lazar, N. A. (2016). The ASA's statement on p-values. *The American Statistician*, *70*(2), 129-133. | [Open](https://doi.org/10.1080/00031305.2016.1154108){aria-label="Open: Wasserstein and Lazar (2016)"} |
 
 :::
 
