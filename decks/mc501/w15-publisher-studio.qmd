@@ -23,7 +23,7 @@ format:
 ## Get Things in Order
 
 - One template, already laid out
-- Two files from the hub, moved into your workspace
+- Your `white-paper` folder and tonight's worksheet, side by side in your workspace
 - Your data, loading the way the paper will load it
 - A render that works before you write a word
 
@@ -37,7 +37,7 @@ Each section of the paper is easier once these four are in place.
 
 ## Your White Paper Template
 
-- One folder, `white-paper`, with one file for each part of the paper
+- The `white-paper` folder you set up in Chapter 9, with one file for each part of the paper
 - Each file holds a gray note: what goes there, and what the rubric looks for
 - It also holds `poster-template.pptx`, your poster already laid out
 - You paste in your writing and your code, and the paper renders
@@ -46,12 +46,12 @@ Each section of the paper is easier once these four are in place.
 **Template:** a set of files already laid out, which you fill with your own work. Example: `02-methods.qmd` already has a heading for each of the three transparency markers.
 :::
 
-## Get Tonight's Two Files
+## Get Tonight's File
 
 - Click the [Chapter 14 starter file](https://aura-lab.siue.edu/v2v-hub/starters/14-publishing-your-paper.qmd): tonight's steps, and what each one prints
-- Click the [MC 501 White Paper template](https://aura-lab.siue.edu/v2v-hub/starters/white-paper-mc501.zip), then right-click it, **Extract All**, **Extract** (on a Mac, double-click it)
-- Both land in your Downloads folder
-- Move both, `14-publishing-your-paper.qmd` and the `white-paper` folder, into your workspace's top folder, next to README.md, in one move: [Put a Worksheet in Your Workspace](https://aura-lab.siue.edu/v2v-hub/guides/mc501/14-put-a-worksheet-in-your-workspace.html)
+- Move it from your Downloads folder into your workspace's top folder, next to README.md: [Put a Worksheet in Your Workspace](https://aura-lab.siue.edu/v2v-hub/guides/mc501/14-put-a-worksheet-in-your-workspace.html)
+- Your `white-paper` folder is already there, from Chapter 9
+    - If it is missing, Step 2 of the starter file gets it: the [MC 501 White Paper template](https://aura-lab.siue.edu/v2v-hub/starters/white-paper-mc501.zip)
 
 ## One File per Section
 

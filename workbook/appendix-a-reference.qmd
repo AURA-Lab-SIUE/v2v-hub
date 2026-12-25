@@ -113,7 +113,7 @@ Every R function used in this workbook, organized by task. Use this as a lookup 
 |---------|-------------|
 | `quarto render` | Render all chapters into PDF + HTML |
 | `knitr::kable()` | Format a data frame as a publication-ready table |
-| `@citationkey` | Insert an in-text citation from `references.bib` |
+| `@citationkey` | Insert an in-text citation, in a project that has a `references.bib` file |
 
 ## The Pipe: `%>%`
 

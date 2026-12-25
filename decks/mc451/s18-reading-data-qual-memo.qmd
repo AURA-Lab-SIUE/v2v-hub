@@ -29,7 +29,7 @@ format:
 We check the book's [example codebook](https://aura-lab.siue.edu/v2v/chapters/chapter08.html#a-codebook-for-the-chat-study) against the example data first. Then you repeat each step
 with your own codebook and your own source.
 
-Open `codebook/codebook.qmd` ([template](https://aura-lab.siue.edu/v2v-hub/resources/templates/MC451-codebook-template.docx)) beside the R Companion's data viewer: run **AURA: Open the data viewer**, then pick **Twitch chat (the course sample)**.
+Open your codebook, `appendix-codebook.qmd` in your `white-paper` folder ([codebook template](https://aura-lab.siue.edu/v2v-hub/resources/templates/MC451-codebook-template.docx)) beside the R Companion's data viewer: run **AURA: Open the data viewer**, then pick **Twitch chat (the course sample)**.
 
 ## Check That the Data Contains What Each Variable Needs
 

@@ -537,8 +537,9 @@ $ viewer_band    <fct> large, medium, medium, …
 
 ## Never Overwrite Raw Data
 
-- Keep what you collected in `data/raw/` exactly as it arrived; never edit it or save over it
-    - Your script reads from it and writes new files, such as `data/twitch_analysis.RDS`, never back into it
+- Keep the files you collected in your `data` folder exactly as they arrived; never edit them or save over them
+    - Your script reads from them and writes new files, such as `data/twitch_analysis.RDS`, never back into them
+- Files in `data` go to GitHub when you push; keep out any file whose terms bar sharing it
 - That separation lets you rebuild everything from unchanged raw data
     - Overwriting the raw data breaks that guarantee, and it cannot be undone
 - Test it: render the worksheet with **Quarto: Preview** ([Render a Quarto Document](https://aura-lab.siue.edu/v2v-hub/guides/mc501/11-render-a-quarto-document.html)), which runs every chunk from the top in a fresh R session

@@ -14,7 +14,7 @@ format:
 ## Today's Agenda
 
 - Install the AURA Lab R Companion and check your setup
-- Build a project workspace that holds the whole study
+- Set up the folder that will hold your White Paper
 - Write a provenance statement: a disclosure of where your data came from
 - Load the shared example data and inspect it column by column
 - Read the data against your codebook
@@ -41,9 +41,9 @@ format:
 ## What We Build Today
 
 - **Due Monday, November 2, 11:59 PM:** Extended Codebook and Reliability Protocol
-- A project workspace that holds the study in one folder
-    - Your codebook installed as the rendered rulebook
-    - The shared Twitch example data loaded and inspected
+- Your White Paper folder, inside your course workspace
+    - Your codebook goes into it as the rendered rulebook
+- The shared Twitch example data, loaded and inspected
 - **Assigned reading:** Munafo et al. (2017)
 
 Tonight is the gentlest possible evening in R: you load data and look at it. Every step you
@@ -53,44 +53,46 @@ practice on the example data is a step you repeat on your own source.
 
 - Reproducible research depends on traceability
     - Files live in known places, not in commands typed once
-- A project is one folder for one study
+- Your workspace is one folder for one study
     - Data, code, codebook, and report travel together
     - Nothing depends on a file that exists only on your laptop
-- Your Week 15 White Paper renders from this folder
+- Your Week 15 White Paper renders from the folder you set up tonight
 
-## Scaffolding the Project
+## Setting Up the White Paper Folder
 
-- Download the starter and save it in the top folder of your workspace, next to `README.md`
-    - [aura-lab.siue.edu/v2v-hub/starters/09-coding-the-codebook.qmd](https://aura-lab.siue.edu/v2v-hub/starters/09-coding-the-codebook.qmd)
-- In Step 4, change the name inside the quotes to one about your own study
-    - Lowercase letters and hyphens, no spaces
-- Click Run Cell on Step 3, then on Step 4
-    - A green check appears, and a folder with your project's name joins the Explorer
+- Download the [Chapter 9 starter file](https://aura-lab.siue.edu/v2v-hub/starters/09-coding-the-codebook.qmd): tonight's steps, and what each one prints
+- Download the [MC 501 White Paper template](https://aura-lab.siue.edu/v2v-hub/starters/white-paper-mc501.zip), then right-click it, **Extract All**, **Extract** (on a Mac, double-click it)
+- Move both, `09-coding-the-codebook.qmd` and the `white-paper` folder, into your workspace's top folder, next to `README.md`: [Put a Worksheet in Your Workspace](https://aura-lab.siue.edu/v2v-hub/guides/mc501/14-put-a-worksheet-in-your-workspace.html)
 
-What Step 4 runs for you:
+Step 4 of the starter checks that R can find the folder:
 
 ```r
-v2v::new_portfolio("twitch-portfolio")
+project <- "white-paper"
+file.exists(file.path(project, "_quarto.yml"))
 ```
 
-## What the Scaffold Contains
+```
+[1] TRUE
+```
+
+## What the Folder Holds
 
 ```
-twitch-portfolio/
+white-paper/
 ├── _quarto.yml
+├── README.md
 ├── index.qmd
 ├── 01-introduction.qmd ... 05-reflection.qmd
-├── references.qmd, references.bib
-├── codebook/codebook.qmd
-├── R/
-├── journals/week-01.qmd
-├── data/raw/, data/derived/
-└── figures/
+├── references.qmd
+├── appendix-codebook.qmd
+├── poster-template.pptx
+└── styles.css
 ```
 
-The scaffold decides where every file goes and what it is named. The five numbered files are
-the sections of your White Paper, already in order. An hour lost to file layout is an hour not
-spent on the study.
+- `index.qmd` is the abstract, which you write last
+- The five numbered files are the sections of your White Paper, already in order
+- `appendix-codebook.qmd` is tonight's file: your codebook goes here
+- Your data files stay in the workspace's `data` folder, next to `white-paper`
 
 ## Confirming the Stack
 
@@ -105,7 +107,7 @@ spent on the study.
 
 ## The Codebook Becomes a Document
 
-- One of the scaffolded files is `codebook/codebook.qmd`
+- One of the template's files is `appendix-codebook.qmd`
     - Start it from your Definitions Practice: each variable's definitions and decision rules
     - Add a version line and a date
     - A codebook that renders has no broken structure
@@ -119,7 +121,7 @@ spent on the study.
     - The reliability protocol, 500 to 900 words
 - **The protocol's five parts:** the statistic and its threshold, the stability procedure and its re-code subsample, when it fails and how you report it, single-coder safeguards, and the second-coder counterfactual
 - **The template carries every part as a heading:** [Word](https://aura-lab.siue.edu/v2v-hub/resources/templates/MC501-codebook-template.docx) or [Quarto](https://aura-lab.siue.edu/v2v-hub/resources/templates/MC501-codebook-template.qmd)
-    - The Quarto version can serve as your `codebook/codebook.qmd`
+    - The finished codebook, Part 1 of the template, also goes in your `appendix-codebook.qmd`
 - [Rubric](https://aura-lab.siue.edu/v2v-hub/resources/rubrics/MC501-rubric-extended-codebook-and-reliability-protocol.pdf), [worked example](https://aura-lab.siue.edu/v2v-hub/resources/examples/MC501-example-extended-codebook-and-reliability-protocol.pdf), and the [AI-use log](https://aura-lab.siue.edu/v2v-hub/resources/AI-use-log.docx)
 
 ## Loading the Data
@@ -387,8 +389,8 @@ Copy the error and run **AURA: Explain an R error** from the Command Palette.
 
 You should now have:
 
-- A project folder that **Check my setup** reports as sound
-- `codebook/codebook.qmd` versioned, dated, and rendering cleanly
+- A `white-paper` folder in your workspace, next to `README.md`
+- `appendix-codebook.qmd` versioned, dated, and rendering cleanly
 - `chat` and `streams` loaded in your session
 - A written provenance statement for your own source, covering the five items of the record
 - At least one codebook revision prompted by first contact
