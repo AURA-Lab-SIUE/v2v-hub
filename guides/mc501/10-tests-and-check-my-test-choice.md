@@ -130,11 +130,11 @@ $ cat_b     <fct> Disney, Saban, Disney, Saban, NA, Disney, Saban, Saban Brands,
 Two lines make a choice, and each choice goes in your write-up:
 
 - **`group2`** must have exactly two groups, but `focus` has three. Listing `team` and `one_ranger` in `levels` keeps those two, and the 13 `other` episodes become `NA`, so the t-test leaves them out.
-- **`cat_b`** lists three of the four producers. [Guide 09](09-describing-tables-and-charts.md)'s MC 501 diagnostics found that the 5 `Saban/Disney` episodes give expected counts below 5, too few for a chi-square. Leaving that producer out of `levels` turns those 5 rows into `NA`, so the chi-square leaves them out. The `NA` you can see in `cat_b` above is one of them.
+- **`cat_b`** lists three of the four producers. [Guide 17, Step 6](17-choose-your-test-and-write-it-in-apa.md#step-6-before-a-chi-square-check-the-expected-counts) shows that the 5 `Saban/Disney` episodes give expected counts below 5, too few for a chi-square. Leaving that producer out of `levels` turns those 5 rows into `NA`, so the chi-square leaves them out. The `NA` you can see in `cat_b` above is one of them.
 
 **Check:** `Rows: 120` and six columns. `outcome` and `predictor` are `<dbl>` (numbers); the other four are `<fct>` (categories).
 
-**The R Companion shortcut, once you have typed it yourself:** **AURA: Write R code**, under **R4 Test**, **Settings block (name the test variables)**, then **Choose my own variables**. It asks for your saved RDS file and then one column for each name. It writes every category as plain `factor(column)`, with all its groups, so add the `levels = c(...)` part yourself wherever you keep only some groups, as above.
+**The R Companion shortcut, once you have typed it yourself:** **AURA: Write R code**, under **R4 Test**, **Settings block (name the test variables)**, then **Choose my own variables**. (**R4 Test** is a heading in that list. To find a line under it, type the line's own name, such as `Settings block`.) It asks for your saved RDS file and then one column for each name. It writes every category as plain `factor(column)`, with all its groups, so add the `levels = c(...)` part yourself wherever you keep only some groups, as above.
 
 **In the worksheet (Twitch):** Part 1, the settings block, with `group2` set to your hand-coded variable. **What you should see** there: `Rows: 35,267` and six columns.
 
@@ -266,7 +266,7 @@ Cohen's d |        95% CI
 
 **The R Companion shortcut:** under **R4 Test**, **Welch t-test with Cohen's d**. It writes the second table and both test lines.
 
-**In the worksheet (Twitch):** Tasks 3.1 and 3.2, on your hand-coded variable. **What you should see,** with the instructor's codes: `t = 1.4499`, `df = 27.701`, `p-value = 0.1583`; then `Cohen's d` `0.52`.
+**In the worksheet (Twitch):** Tasks 3.1 and 3.2, on your hand-coded variable. **What you should see** depends on your own codes. With the instructor's codes, it is `t = 1.4499`, `df = 27.701`, `p-value = 0.1583`; then `Cohen's d` `0.52`.
 
 ## Step 5: Test 3, the one-way ANOVA (a number across three or more groups)
 
@@ -578,7 +578,13 @@ The worksheet's Part 6 asks for one paragraph, across all four results, that sep
 
 ## If it does not work
 
-If running a line opens a box titled **Choose where to run the selected code**, press **Esc**. Do not pick **New R Interactive window** or **Create R terminal**: both start a new R that has none of your tables. Instead, click the **AURA Lab R Companion** icon on VS Code's left edge and select **Run my steps from the top**. It runs your file from the first line, in the same R as **Run it**.
+If running a line opens a box titled **Run R code**, press **Esc**. Do not pick **New R Interactive window** or **Create R terminal**: both start a new R that has none of your tables. Instead, open the Command Palette, type `AURA: Run my steps from the top`, and press **Enter**. It runs your script from the first line.
+
+**The Command Palette lists no `AURA` commands.** VS Code does not trust the folder yet. Do step 4 of [guide 02](02-open-your-course-workspace.md#steps), then try again.
+
+If the terminal prints a message that starts with `vscode-R could not prepare optional jdv`, or lines that end with `was built under R version` and a number, nothing is wrong. Your code still ran.
+
+**`cannot open the connection` on `read_rds()`.** The file name in the quotes does not match a file in `data`. Look under `data` in the Explorer and copy the name exactly, capital letters included. If the file is not there, run your script from [guide 08](08-wrangling.md), which saves it.
 
 **`could not find function "%>%"`** (or `read_rds`, `glimpse`, `pull`, or any other function). R prints:
 
@@ -595,4 +601,4 @@ R does not know that function yet, because the `library()` lines at the top of y
 
 **`object 'analysis' not found`.** The settings block has not run in this R session. Select it, right-click it (on a Mac, Control-click or click with two fingers) and select **Run the selected lines in R**, then do the same for the line that failed.
 
-**`Chi-squared approximation may be incorrect`.** At least one expected count is below 5. Find the small group with [guide 09](09-describing-tables-and-charts.md)'s MC 501 diagnostics, then leave it out of `levels` in the settings block, as Step 2 does for `Saban/Disney`, or combine it with another group.
+**`Chi-squared approximation may be incorrect`.** At least one expected count is below 5. Find the small group with [guide 17, Step 6](17-choose-your-test-and-write-it-in-apa.md#step-6-before-a-chi-square-check-the-expected-counts), then leave it out of `levels` in the settings block, as Step 2 does for `Saban/Disney`, or combine it with another group.

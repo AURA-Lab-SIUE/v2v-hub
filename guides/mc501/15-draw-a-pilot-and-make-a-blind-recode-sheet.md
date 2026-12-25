@@ -25,7 +25,7 @@ Put the three CSV files in the folder named `data` in your course workspace, the
 
 ### How to run lines in this guide
 
-Type the lines into your script exactly as shown. Select them: click just before the first letter of the first line, hold the mouse button (or press on the trackpad), and drag to the end of the last line. Then right-click the highlighted lines (on a Mac, Control-click or click with two fingers) and select **Run the selected lines in R**. (Keyboard: **Ctrl+Enter**, or **Cmd+Enter** on a Mac.) What R prints appears in the **Terminal** panel along the bottom of VS Code.
+Type the lines into your script exactly as shown. With your own data, put your own file, column, and variable names where these lines have the example's. Select them: click just before the first letter of the first line, hold the mouse button (or press on the trackpad), and drag to the end of the last line. Then right-click the highlighted lines (on a Mac, Control-click or click with two fingers) and select **Run the selected lines in R**. (Keyboard: **Ctrl+Enter**, or **Cmd+Enter** on a Mac.) What R prints appears in the **Terminal** panel along the bottom of VS Code.
 
 ## Step 1: Open a script and load the packages
 
@@ -283,20 +283,31 @@ $ threat_p2     <lgl> NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, �
 
 ## Step 6: Code pass 2, at least 48 hours later
 
-Wait at least 48 hours after pass 1. Do not open your pass 1 codes. Then code every row of `pilot-recode.csv` with your codebook, typing each code exactly as the codebook spells it. This uses Google Sheets, which is free; Excel works the same way.
+Wait at least 48 hours after pass 1. Do not open your pass 1 codes. Then code every row of `pilot-recode.csv` with your codebook, typing each code exactly as the codebook spells it. This uses Google Sheets, which is free.
+
+**Do not run Step 5 again once you start.** It writes a new, empty `pilot-recode.csv` over the old one, and any codes typed in that file are gone. Do not use Excel for this step: it can change long ids.
 
 1. In a web browser, go to `sheets.google.com` and sign in. Click **Blank spreadsheet**.
 2. Click **File**, then **Import**. Click the **Upload** tab, then **Browse**, and choose `pilot-recode.csv` in your workspace's `data` folder.
 3. In the **Import file** box, set **Import location** to **Replace spreadsheet**. Uncheck **Convert text to numbers, dates, and formulas**, so long ids stay text. Click **Import data**.
 4. Type a code in the `threat_p2` cell of every row.
 5. Click **File**, then **Download**, then **Comma Separated Values (.csv)**.
-6. Open your Downloads folder (File Explorer on Windows, Finder on a Mac) and drag the downloaded file onto the `data` folder in VS Code's Explorer. Right-click it there (on a Mac, Control-click or click with two fingers), select **Rename...**, type `pilot-recode-done.csv`, and press **Enter**.
+6. Open your Downloads folder (File Explorer on Windows, Finder on a Mac) and drag the downloaded file onto the `data` folder in VS Code's Explorer. Right-click it there (on a Mac, Control-click or click with two fingers), select **Rename...**, type `pilot-recode-done.csv`, and press **Enter**. If VS Code says that name already exists, delete the older `pilot-recode-done.csv` first.
 
 For the example, use the practice file `pilot-recode-done.csv` from the example data list.
 
 ## Step 7: Read pass 2 back and line it up with pass 1
 
-Read the finished sheet as text, keep the id and the pass 2 code, and fix the two typing slips a spreadsheet or a phone keyboard adds: capitals and extra spaces. `str_to_lower()` makes every letter lowercase and `str_squish()` removes spaces at the ends ([the stringr cheat sheet](../../resources/cheat-sheets/stringr.html)):
+R forgets your tables when you close VS Code, so load what you need first. Open your script, select the `library()` lines at the top, and run them. Then read your saved pass 1 codes back in:
+
+```r
+first_codes <- read_csv(
+  "data/pilot-first-codes.csv",
+  col_types = cols(.default = col_character())
+)
+```
+
+The line prints nothing. Next, read the finished sheet as text, keep the id and the pass 2 code, and fix the two typing slips a spreadsheet or a phone keyboard adds: capitals and extra spaces. `str_to_lower()` makes every letter lowercase and `str_squish()` removes spaces at the ends ([the stringr cheat sheet](../../resources/cheat-sheets/stringr.html)):
 
 ```r
 second_codes <- read_csv(
@@ -344,7 +355,7 @@ both_passes %>%
 1 Super Ninja Steel 15 none      <NA>     
 ```
 
-**Check:** the `filter()` lists every item missing a code in either pass. Here it is `Super Ninja Steel 15`, left blank on purpose. Go back to your sheet and code any item it lists, download it again, and rerun this step until it prints `0 × 3`. An item missing from pass 2 also shows up here, because `left_join()` keeps every pilot item.
+**Check:** the `filter()` lists every item missing a code in either pass. Here it is `Super Ninja Steel 15`, left blank on purpose. Go back to your sheet and code any item it lists, download it again, and rerun this step until it prints `0 × 3`. (With the practice file, leave it blank and go on.) An item missing from pass 2 also shows up here, because `left_join()` keeps every pilot item.
 
 Then save the lined-up table:
 
@@ -364,12 +375,22 @@ write_csv(both_passes, "data/pilot-both-passes.csv", na = "")
 
 ## If it does not work
 
-If running a line opens a box titled **Choose where to run the selected code**, press **Esc**. Do not pick **New R Interactive window** or **Create R terminal**: both start a new R that has none of your tables. Instead, click the **AURA Lab R Companion** icon on VS Code's left edge and select **Run my steps from the top**.
+If running a line opens a box titled **Run R code**, press **Esc**. Do not pick **New R Interactive window** or **Create R terminal**: both start a new R that has none of your tables. Instead, open the Command Palette, type `AURA: Run my steps from the top`, and press **Enter**. It runs your script from the first line. It also runs Step 5 again, which writes a new, empty `pilot-recode.csv`, so first check that your pass 2 codes are in `pilot-recode-done.csv`.
+
+**The Command Palette lists no `AURA` commands.** VS Code does not trust the folder yet. Do step 4 of [guide 02](02-open-your-course-workspace.md#steps), then try again.
+
+If the terminal prints a message that starts with `vscode-R could not prepare optional jdv`, or lines that end with `was built under R version` and a number, nothing is wrong. Your code still ran.
 
 **Your ids end in `e+18`, or two items share an id.** The sheet was read as numbers somewhere: by `read_csv()` without `col_types`, or by a spreadsheet that converted it. Read it again as in Step 2, and when you import into Google Sheets, uncheck **Convert text to numbers, dates, and formulas**. If the ids were already changed in a file you saved from a spreadsheet, go back to the file you downloaded or exported first.
 
 **Every `threat_p2` is `NA` after the join.** The ids in the two files do not match. Run `head(first_codes$id)` and `head(second_codes$id)` and compare them: a spreadsheet may have changed them, or the re-code sheet came from a different draw.
 
-**`Column 'threat_p2' doesn't exist`.** The spreadsheet renamed the column, or you renamed it while coding. Run `names(read_csv("data/pilot-recode-done.csv"))` and use the name it prints in `select()`.
+**`Column 'threat_p2' doesn't exist`.** The spreadsheet renamed the column, or you renamed it while coding. Run this line to see the names your file has now:
 
-**`cannot open file 'data/...': No such file or directory`.** The file is not in your `data` folder, or its name differs. Check the Explorer under `data` and type the name exactly as it shows.
+```r
+names(clean_names(read_csv("data/pilot-recode-done.csv")))
+```
+
+Say it prints `id` and `second_code`. In Step 7, change the `select()` line to `select(id, threat_p2 = second_code) %>%`, with the name you saw in place of `second_code`, and run the lines again.
+
+**`does not exist in current working directory`.** The file it names is not in your `data` folder, or its name differs. Check the Explorer under `data` and type the name exactly as it shows.

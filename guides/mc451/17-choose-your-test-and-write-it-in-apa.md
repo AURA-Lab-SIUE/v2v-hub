@@ -395,7 +395,11 @@ From Step 4, the sentence that has to follow it: "Within the early seasons, *F*(
 
 ## If it does not work
 
-If running a line opens a box titled **Choose where to run the selected code**, press **Esc**. Do not pick **New R Interactive window** or **Create R terminal**: both start a new R that has none of your tables. Instead, click the **AURA Lab R Companion** icon on VS Code's left edge and select **Run my steps from the top**.
+If running a line opens a box titled **Run R code**, press **Esc**. Do not pick **New R Interactive window** or **Create R terminal**: both start a new R that has none of your tables. Instead, open the Command Palette, type `AURA: Run my steps from the top`, and press **Enter**. It runs your script from the first line.
+
+**The Command Palette lists no `AURA` commands.** VS Code does not trust the folder yet. Do step 4 of [guide 02](02-open-your-course-workspace.md#steps), then try again.
+
+**`cannot open the connection` on `read_rds()`.** The file name in the quotes does not match a file in `data`. Look under `data` in the Explorer and copy the name exactly, capital letters included. If the file is not there, run your script from [guide 08](08-wrangling.md), which saves it.
 
 **`NaNs produced` or `-Inf` in `votes_log`.** A count is below 0 or the `+ 1` is missing. Counts cannot be negative, so check the column for typing errors in your coding sheet.
 
