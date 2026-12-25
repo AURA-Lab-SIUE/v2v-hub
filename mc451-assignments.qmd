@@ -200,7 +200,7 @@ Find and annotate one peer-reviewed research article related to your topic, then
 <details class="syl-policy">
 <summary>Full requirements</summary>
 
-**Worked example:** [Annotated manuscript example (PDF)](resources/annotation-example.pdf).
+**Worked example:** [Nuhn et al. (2025)](https://doi.org/10.1080/10410236.2024.2411098), a content analysis of TikTok workout videos. The link opens the article at its publisher. The annotated copy is in Blackboard, with this assignment.
 
 **What you submit:** one PDF of the article carrying your highlights and comments, plus a one-page document holding items 2 through 8 below. Two files packed into one ZIP file, or one file if your annotations and notes are in the same PDF.
 
@@ -438,7 +438,7 @@ Decide what you will code, then prove the codebook survives contact with it. The
 
 **Your job.** Say what is in the data before you test anything.
 
-**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc451/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
+**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc451/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Viewers' account names in it are replaced with labels such as `viewer_1`; every count stays the same. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
 
 <details class="syl-policy">
 <summary>What to submit, and the rubric</summary>
@@ -469,7 +469,7 @@ Decide what you will code, then prove the codebook survives contact with it. The
 
 **Your job.** Test four relationships, one per test, and report how big each is.
 
-**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc451/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
+**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc451/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Viewers' account names in it are replaced with labels such as `viewer_1`; every count stays the same. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
 
 <details class="syl-policy">
 <summary>What to submit, and the rubric</summary>
@@ -504,7 +504,7 @@ Decide what you will code, then prove the codebook survives contact with it. The
 
 The final deliverable: your study written up in IMRaD, reporting the quantitative results from your coded sample along with the qualitative themes from the close reading that built your codebook, rendered to PDF and published to the web.
 
-**Dated step, Friday, December 4, 11:59 PM:** push your full coded dataset to your project repository. Your Methods reports stability from your pilot re-code; there is no second re-code. Nothing about your analysis is due that day.
+**Dated step, Friday, December 4, 11:59 PM:** push your full coded dataset to your project repository. Your Methods reports stability from your pilot re-code; you do not re-code the full sample. Nothing about your analysis is due that day.
 
 **Example:** [the No Man's Sky White Paper](https://aura-lab-siue.github.io/no-mans-sky-white-paper/), a finished paper built from the White Paper template and published the same way yours will be. Compare your own render against it: the website, [its PDF](https://aura-lab-siue.github.io/no-mans-sky-white-paper/white-paper.pdf), and the numbered tables and figures. It was built from the MC 501 template, which has the same files as yours and renders the same way; some section headings differ, so follow your own template's headings. Its [project repository](https://github.com/AURA-Lab-SIUE/no-mans-sky-white-paper) shows the files behind it.
 

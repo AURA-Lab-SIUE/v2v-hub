@@ -182,7 +182,7 @@ Annotate three peer-reviewed articles, then write the paragraph that makes them 
 <details class="syl-policy">
 <summary>Full requirements</summary>
 
-**Worked example:** [Annotated manuscript example (PDF)](resources/annotation-example.pdf).
+**Worked example:** [Nuhn et al. (2025)](https://doi.org/10.1080/10410236.2024.2411098), a content analysis of TikTok workout videos. The link opens the article at its publisher. The annotated copy is in Blackboard, with this assignment.
 
 **What you submit:** the three annotated PDFs, plus one document holding the per-article notes and the synthesis. Upload them together as one ZIP file.
 
@@ -407,7 +407,7 @@ Design your sampling strategy (search terms, date range, method) and pilot test 
 
 **Your job.** Say what is in the data before you test anything.
 
-**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc501/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
+**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc501/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Viewers' account names in it are replaced with labels such as `viewer_1`; every count stays the same. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
 
 <details class="syl-policy">
 <summary>What to submit, and the rubric</summary>
@@ -440,7 +440,7 @@ Design your sampling strategy (search terms, date range, method) and pilot test 
 
 **Your job.** Test four relationships, one per test, and report how big each is.
 
-**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc501/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
+**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc501/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Viewers' account names in it are replaced with labels such as `viewer_1`; every count stays the same. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
 
 <details class="syl-policy">
 <summary>What to submit, and the rubric</summary>
@@ -477,7 +477,7 @@ Design your sampling strategy (search terms, date range, method) and pilot test 
 
 The final deliverable: your study written up in IMRaD, rendered to PDF, published to the web, and carried onto a conference poster.
 
-**Dated step, Monday, December 7, 11:59 PM:** push your full coded dataset to your project repository. Your Methods reports stability from your pilot re-code; there is no second re-code. Nothing about your analysis is due that day.
+**Dated step, Monday, December 7, 11:59 PM:** push your full coded dataset to your project repository. Your Methods reports stability from your pilot re-code; you do not re-code the full sample. Nothing about your analysis is due that day.
 
 **Poster presentation:** present your poster in person on Friday, December 11, at 11:00 AM. Suggested: have your print version ready about a week before the presentation. After the presentation, revise the digital copy using the feedback you get, and turn in the poster PDF with your White Paper on Friday, December 18, 11:59 PM.
 

@@ -14,6 +14,9 @@ Not rendered: the site renders only `.qmd` files, and this folder holds none.
   (starters/11-wrangling-data.qmd) does, with the instructor's thirty codes from
   `examples/r-worksheets-2026-10/keydata/make-key-form.R`. It stops if the class draw ever stops
   matching those thirty ids.
+- `mask-viewers.R` makes the copy the site hands out, `resources/examples/twitch-demo/twitch_analysis.RDS`:
+  it replaces every viewer's account name with a label such as `viewer_1`, one label per viewer, and
+  changes no other column. Run it on the table `build-analysis.R` makes before that table goes on the site.
 - `steps/` holds one file per code slide, in deck order, typed exactly as the slide shows it.
   `zz-verify-cramers-v.R` is not on a slide: it checks the W12 example "Cramer's V of 0.15".
 - `run.py` feeds the steps to one R session on standard input, so R echoes each line with its own

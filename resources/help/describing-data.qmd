@@ -140,7 +140,7 @@ sheet with an empty one. Last, open the Describing Data worksheet again from the
 click **Run Cell** on the gray box under its **Setup** heading. It worked when R prints your two
 coded groups and the `NA` row.
 
-If your Data Wrangling worksheet did not produce `twitch_analysis.RDS`, download the reference copy, [twitch_analysis.RDS](../examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}, and move it from **Downloads** into the folder named `data`.
+If your Data Wrangling worksheet did not produce `twitch_analysis.RDS`, download the reference copy, [twitch_analysis.RDS](../examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}, and move it from **Downloads** into the folder named `data`. Viewers' account names in it are replaced with labels such as `viewer_1`; every count stays the same.
 
 ### Task 1.1: Channel type {#task-1-1}
 
