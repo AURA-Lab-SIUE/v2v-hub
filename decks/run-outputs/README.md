@@ -2,7 +2,9 @@
 
 Every code slide in these two decks is followed by an output slide that shows exactly what the R
 terminal in VS Code prints, or the chart the code draws. The output slides are pasted from a real
-run, never typed by hand, so they can be re-checked on the day the deck is taught.
+run, never typed by hand, so they can be re-checked on the day the deck is taught. One thing is
+changed: `run.py` replaces the account names in the `sender` line of `glimpse()` with `viewer_1`,
+`viewer_2`, and so on, because the slides never show a viewer's account name beside a message.
 
 Not rendered: the site renders only `.qmd` files, and this folder holds none.
 

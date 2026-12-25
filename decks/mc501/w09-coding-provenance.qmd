@@ -119,7 +119,7 @@ white-paper/
 - **One document, two headed parts:** Extended Codebook and Reliability Protocol
     - The codebook, 1,200 to 2,000 words
     - The reliability protocol, 500 to 900 words
-- **The protocol's five parts:** the statistic and its threshold, the stability procedure and its re-code subsample, when it fails and how you report it, single-coder safeguards, and the second-coder counterfactual
+- **The protocol's five parts:** the statistic and its threshold, the stability procedure and the pilot items it re-codes, when it fails and how you report it, single-coder safeguards, and the second-coder counterfactual
 - **The template carries every part as a heading:** [Word](https://aura-lab.siue.edu/v2v-hub/resources/templates/MC501-codebook-template.docx) or [Quarto](https://aura-lab.siue.edu/v2v-hub/resources/templates/MC501-codebook-template.qmd)
     - The finished codebook, Part 1 of the template, also goes in your `appendix-codebook.qmd`
 - [Rubric](https://aura-lab.siue.edu/v2v-hub/resources/rubrics/MC501-rubric-extended-codebook-and-reliability-protocol.pdf), [worked example](https://aura-lab.siue.edu/v2v-hub/resources/examples/MC501-example-extended-codebook-and-reliability-protocol.pdf), and the [AI-use log](https://aura-lab.siue.edu/v2v-hub/resources/AI-use-log.docx)
@@ -243,12 +243,12 @@ Rows: 35,267
 Columns: 5
 $ id      <int> 89, 551, 1033, 2094, 2803, …
 $ channel <chr> "sodapoppin", "xqcow", "forsen", …
-$ sender  <chr> "madzee", "prometheanow", "spectre155", …
+$ sender  <chr> "viewer_1", "viewer_2", "viewer_3", …
 $ message <chr> "???????????????????????", "TriEasy Clap TriEasy Clap …
 $ date    <dbl> 1.542578e+12, 1.542578e+12, 1.542578e+12, …
 ```
 
-`glimpse()` prints every column, its type, and its first values, without changing anything.
+`glimpse()` prints every column, its type, and its first values, without changing anything. Account names are replaced here; your screen shows the real ones.
 
 ## Reading the Chat Glimpse
 

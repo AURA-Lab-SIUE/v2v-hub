@@ -186,7 +186,7 @@ has_question gaming non-gaming
     - That is a difference of a little over five characters
 - The doubt about that gap is not idle
     - Split any group in two at random and the two averages differ
-- The gap could be real, or it could be ordinary sampling wobble
+- The gap could be more than chance, or it could be ordinary sampling wobble
 
 The histogram cannot tell the two apart, because both produce a gap.
 
@@ -257,7 +257,7 @@ mean in group FALSE  mean in group TRUE
 - So the data are surprising under that assumption
 - A p-value below .05 counts as significant, and this one clears it easily
 
-Chance alone is an unconvincing explanation for the gap. That is the entire content of the p-value.
+If every message counts as separate evidence, chance alone is an unconvincing explanation for the gap. That is the entire content of the p-value.
 
 ## What the p-value Does Not Say
 
@@ -296,6 +296,20 @@ Cohen's d |       95% CI
 - And the sample held 34,762 messages
 
 A large enough sample detects a difference far too small to care about.
+
+## How Many Channels?
+
+[[Inferencing Data risks guide, point 7](https://aura-lab.siue.edu/v2v-hub/resources/risks/inferencing-data.html)]{.eyebrow}
+
+::: {.define}
+**Independent observations:** rows that do not depend on one another. Fifty messages from one chat share a streamer and a topic, so they are not fifty separate pieces of evidence.
+:::
+
+- The test counted all 34,762 messages as if they were independent
+- Non-gaming messages come from five channels, and gaming from 43
+- Leave out one non-gaming channel, xqcow, and the gap flips: gaming messages run about two characters longer
+- So the *p*-value looks stronger than the evidence behind it
+- **What this sample supports:** messages on these five non-gaming channels ran about five characters longer, and five channels are too few to say more
 
 ## On the Threshold Itself
 
@@ -394,11 +408,12 @@ a ninety-five percent confidence interval you can plot.
 
 - In the R Companion panel, under **Test**, **APA numbers to check your sentence** prints these numbers from your own run
 - Check your sentence against it
+- This *p* treats every message as independent, and messages from one channel are not: name the number of channels in your limits
 
 ## Then Say It Plainly
 
-The two kinds of channel do differ in message length, but so slightly that they are better
-thought of as alike than as different.
+Messages on the five non-gaming channels ran about five characters longer. The gap is very
+small, and five channels are too few to say more.
 
 - A reader who cannot follow the notation still has to be able to follow the claim
 - The R Companion's **APA numbers to check your sentence** prints the numbers to check; the statistics line, the plain sentence, and the interpretation are yours to write
@@ -572,7 +587,7 @@ main_game |   0.02 | [0.02, 1.00]
 ## Which Pair Actually Differs
 
 - A significant ANOVA says that some pair of groups differs, not which pair
-- Naming the pairs takes post-hoc comparisons, and Tukey's test, `TukeyHSD()`, is the standard one
+- Naming the pairs takes post-hoc comparisons, and Tukey's test, `TukeyHSD()`, is the usual one when the groups have equal spread
     - It corrects for the multiple comparisons you are making
     - Six separate t-tests would lack that correction
 - Report the adjusted p-values, `p adj`, not the raw ones
@@ -602,16 +617,36 @@ League of Legends-Just Chatting -16.403935 -19.3428158 -13.465055 0.0000000
 :::
 
 - Each row is one pair: `diff` is the gap in characters, `lwr` and `upr` its interval, and `p adj` the corrected p-value
-- Five of the six pairs differ; Just Chatting and Hearthstone do not (`p adj` 0.26)
-- With eta squared at 0.02, the separations are clean and small
+- Five of the six pairs differ; the test did not detect a difference between Just Chatting and Hearthstone (`p adj` 0.26)
+- The differences are small, and each game rests on 3 to 11 channels
+
+## When Spreads Differ
+
+```r
+pairwise.t.test(four_games$message_length,
+                four_games$main_game,
+                pool.sd = FALSE)
+```
+
+```
+                  Fortnite Hearthstone Just Chatting
+Hearthstone       0.00048  -           -
+Just Chatting     0.00055  0.15914     -
+League of Legends < 2e-16  < 2e-16     < 2e-16
+```
+
+- Tukey's test assumes equal spread, and these groups lack it
+- `pool.sd = FALSE` gives every pair its own Welch t-test, and R adjusts each *p* for making six comparisons
+- The answer is the same here: five of the six pairs differ
+- If the two tests disagree, report this one
 
 ## Reporting the ANOVA
 
 [Chapter 13, more than two groups](https://aura-lab.siue.edu/v2v/chapters/chapter13.html#more-than-two-groups-anova){.eyebrow}
 
 > Mean message length differed across the four game categories (*N* = 13,433), *F*(3, 13429) = 92.26,
-> *p* < .001, η² = .02. Tukey's HSD showed that five of the six pairs differed; Just Chatting and
-> Hearthstone did not (*p* = .26).
+> *p* < .001, η² = .02. Tukey's HSD detected a difference in five of the six pairs, but not
+> between Just Chatting and Hearthstone (*p* = .26).
 
 - ***F*(3, 13429):** categories minus 1, then messages minus categories
 - **η² = .02:** game category accounts for about two percent of the variation

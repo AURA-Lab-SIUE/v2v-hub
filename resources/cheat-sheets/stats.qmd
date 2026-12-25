@@ -11,8 +11,12 @@ error.
 
 A test answers one of three questions: does a number differ across groups (t-test, ANOVA), do two
 categories go together (chi-square), or does one number move with another (regression,
-correlation). Report the test **and** its effect size: the test says whether a difference is real,
-the effect size says whether it is big.
+correlation). Report the test **and** its effect size: the test says how surprising the
+difference would be if there were none, and the effect size says how big it is.
+
+Every test here counts each row as separate evidence. Rows from one channel, one person, or one
+show are not fully separate, so say in your limits how many channels, people, or shows your rows
+come from.
 
 Every inferencing worksheet starts with these lines:
 
@@ -113,8 +117,8 @@ it does weaken a chi-square (see the next entry).
 
 ## `chisq.test()`: is the pairing more than chance?
 
-Tests whether two categories are associated. A small p-value says the pattern in the cross-tab is
-unlikely to be chance.
+Tests whether two categories are associated. A small p-value says the pattern in the cross-tab
+would be surprising if the two were unrelated.
 
 ```
 chi <- chisq.test(counts)
@@ -137,7 +141,7 @@ under 5, often from a near-empty cell. Report the warning, or collapse small cat
 ## `cramers_v()`: how strong is the association?
 
 From **effectsize**. Scales the chi-square to a number from 0 (none) to 1 (perfect), so you can say
-how strong the pairing is, not only that it is real. Use `adjust = FALSE` to match the worksheet.
+how strong the pairing is, not only that the test detected it. Use `adjust = FALSE` to match the worksheet.
 
 ```
 cramers_v(counts, adjust = FALSE)
@@ -304,7 +308,30 @@ large-small  -10.7466059 -12.9820258 -8.511186 0.0000000
 large-medium -11.5814613 -14.1356197 -9.027303 0.0000000
 ```
 
-**On your data:** `TukeyHSD(your_anova_fit)`
+Tukey's test assumes that the groups have the same spread. When they do not, `pairwise.t.test()`
+with `pool.sd = FALSE` runs Welch's t-test on every pair and adjusts the p-values:
+
+```
+pairwise.t.test(dat$message_length,
+                dat$viewer_band,
+                pool.sd = FALSE)
+```
+
+```
+
+	Pairwise comparisons using t tests with non-pooled SD
+
+data:  dat$message_length and dat$viewer_band
+
+       small  medium
+medium 0.31   -
+large  <2e-16 <2e-16
+
+P value adjustment method: holm
+```
+
+**On your data:** `TukeyHSD(your_anova_fit)`, or
+`pairwise.t.test(your_data$number_col, your_data$group_col, pool.sd = FALSE)`
 
 **If it breaks:** `no applicable method` means you passed an `lm()` fit, not an `aov()` fit.
 `TukeyHSD()` needs the model built with `aov()`.
@@ -396,7 +423,7 @@ sample estimates:
 **On your data:** `cor.test(your_data$col_a, your_data$col_b)`
 
 **If it breaks:** `cor.test()` takes two columns with `$`, not a formula. A tiny `r` with a tiny
-p-value, as above, means the link is real but weak, which a large sample can show.
+p-value, as above, means the link is weak, and a large sample can still detect it.
 
 ## `plot()` on a model: the regression's diagnostics
 
@@ -438,7 +465,8 @@ pwr.t.test(d = 0.2, sig.level = .05, power = .80)
 NOTE: n is number in *each* group
 ```
 
-**On your data:** `pwr.t.test(d = 0.5, sig.level = .05, power = .80)`
+**On your data:** `pwr.t.test(d = 0.5, sig.level = .05, power = .80)`. Replace 0.5 with the smallest
+effect that would matter in your study, and say why. "Medium" is not a reason.
 
 **If it breaks:** you must leave exactly one value out for pwr to solve for it. Give `d`,
 `sig.level`, and `power` to get `n`; give `n` instead of `power` to get the power you would have.

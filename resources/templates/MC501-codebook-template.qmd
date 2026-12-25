@@ -96,25 +96,25 @@ Repeat the table below once per variable, as many times as your study has variab
 
 *Give the threshold with its source (author, year). Add one sentence saying a stability figure is a weaker claim than agreement between two coders and will not be reported as if it were one.*
 
-## 7. The stability procedure and a fresh sample
+## 7. The stability procedure and its sample
 
 *Say how many of your pilot items you will re-code, that you will re-code them yourself at least 48 hours after the first pass, and that your first codes will be hidden while you do.*
 
 *Name the dated file in your repository that records this plan before the re-code (for example, `codebook/stability-plan.md`), committed before you start the second pass.*
 
-*Describe a sample kept separate from the items you used to build and revise the codebook: its size, and how it is drawn (for example, a seeded random draw in R).*
+*In this course the pilot re-code is the stability test for the whole study; there is no second re-code. Say how many pilot items you have, how they are drawn (for example, a seeded random draw in R), and that they are kept separate from the items you used to build the codebook.*
 
 ```r
-# a seeded draw of re-code items, kept apart from the items that built the codebook
+# a seeded draw of pilot items, kept apart from the items that built the codebook
 set.seed(2026)
-recode_items <- coded_items %>%
+pilot_items <- all_items %>%
   filter(!item_id %in% build_items$item_id) %>%
-  slice_sample(n = 15)
+  slice_sample(n = 20)
 ```
 
 ## 8. When it fails, and reporting a disappointing number
 
-*Say in advance what you do if a variable misses the threshold: which categories you revise, how, and what keeps the codebook from bending toward your own habits (for example, revising only from written rules and re-testing on a new sample).*
+*Say in advance what you do if a variable misses the threshold: which categories you revise, how, and what keeps the codebook from bending toward your own habits (for example, revising only from written rules and logging each change). If you change a rule after the pilot, say that the figure comes from before the change.*
 
 *Commit to reporting the figure even if it is low, and write what you will say about it.*
 

@@ -101,8 +101,8 @@ were true. Below .05 is called *statistically significant*, so this gap is.
   true or false. The p-value is a statement about the data.
 - **B** is the same mistake in other words. The p-value is worked out by assuming that only chance is
   at work, so it cannot also tell you how likely that is.
-- **C** is a question about size. A small p-value says the gap is probably not zero. It says nothing
-  about whether the gap is big.
+- **C** is a question about size. A small p-value says a gap this big would be surprising if the
+  true gap were zero. It says nothing about whether the gap is big.
 
 </details>
 

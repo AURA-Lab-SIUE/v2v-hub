@@ -262,7 +262,7 @@ Cohen's d |        95% CI
 - Estimated using pooled SD.
 ```
 
-**Check:** the groups add up to 106 (54 team, 52 one-Ranger; the 13 `other` episodes and the one blank are out). The two means differ by 0.03 of a point: `p-value = 0.8414` and `Cohen's d` `-0.04`, far below 0.2, the usual line for a small effect. This is a null result: the example finds no difference in rating between team and one-Ranger episodes. The minus sign says the first group in `levels`, `team`, averaged a little lower.
+**Check:** the groups add up to 106 (54 team, 52 one-Ranger; the 13 `other` episodes and the one blank are out). The two means differ by 0.03 of a point: `p-value = 0.8414` and `Cohen's d` `-0.04`, far below 0.2, the usual line for a small effect. This is a null result: the test did not detect a difference in rating between team and one-Ranger episodes, and the interval for *d*, from -0.42 to 0.34, leaves room for a small one either way. The minus sign says the first group in `levels`, `team`, averaged a little lower.
 
 **The R Companion shortcut:** under **R4 Test**, **Welch t-test with Cohen's d**. It writes the second table and both test lines.
 
@@ -417,14 +417,14 @@ cat_a     Saban Disney Saban Brands
 
 ### t-test: what this sample could have detected
 
-A null result means more when you know what the test could have found. `pwr.t2n.test()` takes your two group sizes and solves for the smallest d they detect 80 percent of the time ([pwr.t2n.test() on the stats cheat sheet](../../resources/cheat-sheets/stats.html#pwr.t2n.test-power-for-two-groups-of-set-sizes)). `pwr.t.test()` goes the other way: for the d you observed, how many per group you would need ([pwr.t.test()](../../resources/cheat-sheets/stats.html#pwr.t.test-how-many-you-need-per-group)). Use the size of d, without its minus sign.
+A null result means more when you know what the test could have found. `pwr.t2n.test()` takes your two group sizes and solves for the smallest d they detect 80 percent of the time ([pwr.t2n.test() on the stats cheat sheet](../../resources/cheat-sheets/stats.html#pwr.t2n.test-power-for-two-groups-of-set-sizes)). `pwr.t.test()` goes the other way: for the smallest d that would matter, how many per group you would need ([pwr.t.test()](../../resources/cheat-sheets/stats.html#pwr.t.test-how-many-you-need-per-group)). Choose that d for a reason you can give, not from your own result: the d from a small sample is too uncertain to plan with. The example decides that a gap smaller than 0.3 would not matter to a viewer choosing an episode.
 
 ```r
 pwr::pwr.t2n.test(n1 = 54, n2 = 52,
                   sig.level = .05,
                   power = .80)
 
-pwr::pwr.t.test(d = 0.04,
+pwr::pwr.t.test(d = 0.3,     # the smallest d that would matter
                 sig.level = .05,
                 power = .80)
 ```
@@ -443,14 +443,14 @@ pwr::pwr.t.test(d = 0.04,
           power = 0.8
     alternative = two.sided
 
-> pwr::pwr.t.test(d = 0.04,
+> pwr::pwr.t.test(d = 0.3,     # the smallest d that would matter
 +                 sig.level = .05,
 +                 power = .80)
 
      Two-sample t test power calculation 
 
-              n = 9812.036
-              d = 0.04
+              n = 175.3847
+              d = 0.3
       sig.level = 0.05
           power = 0.8
     alternative = two.sided
@@ -458,11 +458,11 @@ pwr::pwr.t.test(d = 0.04,
 NOTE: n is number in *each* group
 ```
 
-**Check:** with 54 and 52 episodes, the test could detect a `d` of about `0.55`, a medium effect, 80 percent of the time. A gap as small as the one found (`0.04`) would need `9812` episodes in each group. So the write-up can say that a medium or larger difference is unlikely, and that this sample cannot speak to a tiny one.
+**Check:** with 54 and 52 episodes, the test could detect a `d` of about `0.55`, a medium effect, 80 percent of the time. To detect the smallest gap that would matter (`0.3`), a study would need `176` episodes in each group. So the write-up can say that a medium or larger difference is unlikely, and that this sample cannot speak to a smaller one.
 
 **The R Companion shortcut:** under **R4 Test**, **Power analysis for your sample size**. It writes the `pwr.t.test()` call, with `d = 0.5` for you to change.
 
-**In the worksheet (Twitch):** Task 3.3. **What you should see,** with 17 and 13: `d = 1.069343`, then `n = 59.03` per group for the d of 0.52.
+**In the worksheet (Twitch):** Task 3.3. **What you should see,** with 17 and 13: `d = 1.069343`, then an `n` per group for the d you chose: a d of 0.5 gives `n = 63.77`.
 
 ### ANOVA: without assuming equal spread, and which groups differ
 
@@ -508,9 +508,35 @@ none-monster    0.62032032  0.1734095 1.0672311 0.0037019
 none-villain    0.07982804 -0.3338636 0.4935197 0.8908989
 ```
 
-**Check:** Welch's `F = 6.9919`, `p-value = 0.001886`, still below .05, so the result does not depend on equal spread. `Omega2` is `0.10`. Tukey shows where the difference is: villain episodes are rated `0.54` higher than monster episodes (`p adj` `0.0023893`) and no-threat episodes `0.62` higher (`0.0037019`), while villain and no-threat episodes do not differ (`0.8908989`).
+**Check:** Welch's `F = 6.9919`, `p-value = 0.001886`, still below .05, so the result does not depend on equal spread. `Omega2` is `0.10`. Tukey shows where the difference is: villain episodes are rated `0.54` higher than monster episodes (`p adj` `0.0023893`) and no-threat episodes `0.62` higher (`0.0037019`), while the test did not detect a difference between villain and no-threat episodes (`0.8908989`).
 
-**In the worksheet (Twitch):** Task 4.2. **What you should see:** Welch's `F = 109.83`; `Omega2` `3.68e-03`; and under Tukey, `large-small` and `large-medium` with `p adj` `0.0000000`, and `medium-small` with `p adj` `0.5497618`.
+Tukey's test assumes that the groups spread out equally, as `aov()` does. When they do not, compare the pairs with `pairwise.t.test()`. With `pool.sd = FALSE`, it runs Welch's t-test on every pair, and it adjusts each p for making three comparisons:
+
+```r
+pairwise.t.test(analysis$outcome,
+                analysis$group3,
+                pool.sd = FALSE)
+```
+
+```
+> pairwise.t.test(analysis$outcome,
++                 analysis$group3,
++                 pool.sd = FALSE)
+
+	Pairwise comparisons using t tests with non-pooled SD 
+
+data:  analysis$outcome and analysis$group3 
+
+        monster villain
+villain 0.0026  -      
+none    0.0091  0.6727 
+
+P value adjustment method: holm 
+```
+
+**Check:** each number is the p for one pair. Monster against villain is `0.0026` and monster against no threat is `0.0091`, both below .05; villain against no threat is `0.6727`. The same two pairs differ as under Tukey. If the two tests ever disagree, report this one.
+
+**In the worksheet (Twitch):** Task 4.2. **What you should see:** Welch's `F = 109.83`; `Omega2` `3.68e-03`; and under Tukey, `large-small` and `large-medium` with `p adj` `0.0000000`, and `medium-small` with `p adj` `0.5497618`. `pairwise.t.test()` gives `<2e-16` for the first two and `0.41` for the last.
 
 ### Regression: the standardized slope and the residuals
 

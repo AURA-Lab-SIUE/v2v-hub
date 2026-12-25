@@ -40,7 +40,7 @@ Every entry has the same shape:
 
 - **A plain sentence** saying what the command does.
 - **The code**, stacked one step per line, using the pipe `%>%` (read it as "and then").
-- **The output**, exactly as R prints it after a real run.
+- **The output**, as R prints it after a real run. Viewers' account names are replaced.
 - **On your data**, the same call written with plain column names you can copy.
 - **If it breaks**, the error you are most likely to see and what it means.
 
@@ -60,11 +60,11 @@ twitch_chat() %>%
 # A tibble: 5 × 3
   channel    sender       message
   <chr>      <chr>        <chr>
-1 sodapoppin madzee       ???????????????????????
-2 xqcow      prometheanow TriEasy Clap TriEasy Clap TriEasy Clap TriEasy Cl…
-3 forsen     spectre155   cmonBruh
-4 sodapoppin itsjer       sodaTHINKING
-5 xqcow      laserfruit   @xQcOW PLAY JACKBOX PARTY GAMES PLAY JACKBOX PART…
+1 sodapoppin viewer_1     ???????????????????????
+2 xqcow      viewer_2     TriEasy Clap TriEasy Clap TriEasy Clap TriEasy Cl…
+3 forsen     viewer_3     cmonBruh
+4 sodapoppin viewer_4     sodaTHINKING
+5 xqcow      viewer_5     @xQcOW PLAY JACKBOX PARTY GAMES PLAY JACKBOX PART…
 ```
 
 Where an example needs the joined analysis table, it starts from `analysis`, the table the Data
