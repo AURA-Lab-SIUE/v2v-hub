@@ -31,7 +31,7 @@ By the end of Phase V, you will:
 
 ## Phase V Overview
 
-Every assignment this semester has been a building block. The reading journals sharpened your thinking. The librarian visit confirmed your data source. The prospectus gave you a roadmap. The codebook gave you a rulebook. The R assignments turned raw codes into tables, charts, and tests. Now you assemble all of it into one coherent paper, published from source as both a PDF and a live website.
+The librarian visit helped you find your data source. The prospectus gave you a roadmap. The codebook gave you a rulebook. The R assignments showed you, on the class Twitch data, how codes become tables, charts, and tests. Now you do the same with your own study and write one paper, published from source as both a PDF and a live website.
 
 Read Chapter 14, The one-click report, alongside this phase.
 
@@ -63,21 +63,24 @@ Your paper reports a two-part study:
 A **Quarto project** that renders to two outputs from the same source files:
 
 - **A live website** hosted on GitHub Pages
-- **A print-ready PDF** submitted to Blackboard
+- **A print-ready PDF** turned in on Blackboard
 
-A paper nobody can open scores nothing, so both are required for the submission to count. The website goes live with `v2v::deploy_portfolio(project)`, where `project` is your White Paper folder's name, set in Step 2 of the [Chapter 14 starter file](../../starters/14-publishing-your-paper.qmd). Steps 12 to 14 of that file walk it step by step: commit and push first, then run the command and type `y` in the R terminal when it asks to publish. Test your URL in a private or incognito browser window before you submit.
+A paper nobody can open scores nothing, so both are required for the submission to count. The website goes live with `v2v::deploy_portfolio(project)`, where `project` is your `white-paper` folder, named in Step 2 of the [Chapter 14 starter file](../../starters/14-publishing-your-paper.qmd). Steps 12 to 14 of that file walk it step by step: commit and push first, then run the command and type `y` in the R terminal when it asks to publish. Test your URL in a private or incognito browser window before you submit.
 
-### Project structure
+### Your White Paper folder
+
+You set up the `white-paper` folder in Chapter 9, from the White Paper template. It holds one file for each part of the paper:
 
 | File | Content | R code? |
 |:--|:--|:--|
 | `index.qmd` | Abstract and landing page | No |
 | `01-introduction.qmd` | Framing, theory, research questions | No |
 | `02-methods.qmd` | Design, data source, codebook, sampling, reliability, wrangling | No |
-| `03-results.qmd` | Study 1 themes; Study 2 descriptives, figures, the test | Yes |
+| `03-results.qmd` | Study 2 descriptives, figures, the test; Study 1 themes (MC 451) | Yes |
 | `04-discussion.qmd` | Interpretation, limits, conclusion | No |
 | `05-reflection.qmd` | What proved harder than expected, what the data could not answer, what a second attempt would change | No |
-| `references.qmd` | Auto-generated bibliography | No |
+| `references.qmd` | Your reference list, which you paste in | No |
+| `appendix-codebook.qmd` | Your final codebook | No |
 
 ### Choosing your statistical test
 
@@ -91,12 +94,12 @@ A paper nobody can open scores nothing, so both are required for the submission 
 
 Under **R4 Test**, the R Companion's **AURA: Write R code** covers all five, including `cor.test()` for correlation.
 
-Your Inferencing Data worksheet already holds the working code: paste its settings block first, with the path changed to `data/derived/twitch_analysis.RDS`, then the chunk for your test, into `03-results.qmd`.
+Then put the code in `03-results.qmd`. Paste the lines that read and prepare your data into the `setup` chunk at the top, and paste the chunk for your test under its heading. Keep the paths as they are: the template runs its code from your workspace's top folder, so a line such as `read_rds("data/twitch_analysis.RDS")` works there unchanged. Steps 4 to 6 of the [Chapter 14 starter file](../../starters/14-publishing-your-paper.qmd) show each click.
 
 ### Recommended writing order
 
 1. **Methods** first: it is the easiest, because it draws directly from your codebook and sampling plan
-2. **Results**: expand your qualitative memo for Study 1, then place your `.RDS` file and run Study 2
+2. **Results**: expand your qualitative memo for Study 1, then add the line that reads your data and run Study 2
 3. **Introduction**: expand your prospectus and add the theory from your annotated reading
 4. **Discussion**: interpret both studies and answer the questions the introduction asked
 5. **Abstract**: write it last, once everything else exists
@@ -109,8 +112,8 @@ Your Inferencing Data worksheet already holds the working code: paste its settin
 
 Submit both to Blackboard by Friday, December 18, 2026 at 11:59 PM:
 
-1. **PDF file** of the paper
-2. **Live URL**, your GitHub Pages link
+1. **One ZIP file** holding the paper PDF and your AI-use log
+2. **Live URL**, your GitHub Pages link, pasted into the submission
 
 ::: callout-warning
 Both must be present for the submission to be considered complete.
@@ -155,12 +158,11 @@ The poster is a separate requirement shared with MC 500: one appropriately large
 
 Submit to Blackboard by Friday, December 18, 2026 at 11:59 PM:
 
-1. **PDF file** of the paper
-2. **Live URL**, your GitHub Pages link
-3. **Poster PDF** file
+1. **One ZIP file** holding the paper PDF, the poster PDF, and your AI-use log
+2. **Live URL**, your GitHub Pages link, pasted into the submission
 
 ::: callout-warning
-All three must be present for the submission to be considered complete.
+Both must be present, with all three files in the ZIP, for the submission to be considered complete.
 :::
 
 ## White Paper rubric (200 points)

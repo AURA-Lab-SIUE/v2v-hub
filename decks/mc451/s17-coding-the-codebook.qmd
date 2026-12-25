@@ -14,7 +14,7 @@ format:
 ## Today's Agenda
 
 - Install the AURA Lab R Companion and check your setup
-- Build a project folder that holds the whole study
+- Set up the folder that will hold your White Paper
 - Install your codebook in that folder as a real document
 - Load the shared example data and look at it for the first time
 - Learn what to do when a line of R returns an error
@@ -40,10 +40,10 @@ format:
 
 ## What We Build Today
 
-- One project folder that holds the whole study
-    - Your Chapter 8 codebook, installed as a document
-    - The shared Twitch example data, loaded and looked at
-- No analysis today: we open the project, load the data, and look
+- Your White Paper folder, inside your course workspace
+    - Your Chapter 8 codebook goes into it as a document
+- The shared Twitch example data, loaded and looked at
+- No analysis today: we set up the folder, load the data, and look
 - The steps you practice today on the example data are the steps you repeat on your own source
 - Your White Paper's method section will describe these same steps
 
@@ -51,45 +51,45 @@ format:
 
 - You designed a study and have not yet seen the data in R
 - Reproducible work lives in files in known places, not in commands typed once
-- A project is one folder that holds the data, the code, the codebook, and the report
+- Your workspace is one folder that holds the data, the code, the codebook, and the report
     - Nothing in the study depends on a file only you have
 
-Deciding where each file goes is a decision you do not need to make. The scaffold makes it for you.
+The White Paper template decides where each part of the paper goes, so you do not have to.
 
-## Scaffolding the Project
+## Setting Up the White Paper Folder
+
+- Download the [Chapter 9 starter file](https://aura-lab.siue.edu/v2v-hub/starters/09-coding-the-codebook.qmd): today's steps, and what each one prints
+- Download the [MC 451 White Paper template](https://aura-lab.siue.edu/v2v-hub/starters/white-paper-mc451.zip), then right-click it, **Extract All**, **Extract** (on a Mac, double-click it)
+- Move both, `09-coding-the-codebook.qmd` and the `white-paper` folder, into your workspace's top folder, next to `README.md`: [Put a Worksheet in Your Workspace](https://aura-lab.siue.edu/v2v-hub/guides/mc451/14-put-a-worksheet-in-your-workspace.html)
+
+Step 4 of the starter checks that R can find the folder:
 
 ```r
-v2v::new_portfolio("twitch-portfolio")
+project <- "white-paper"
+file.exists(file.path(project, "_quarto.yml"))
 ```
 
-This one line creates the whole project folder, already named and already wired together.
+```
+[1] TRUE
+```
 
-The `v2v::` prefix says the function comes from this book's package, so you always know where
-a function came from.
-
-The example project is named `twitch-portfolio`. Name your own project after your own study.
-
-Today's steps, with what each should print, are in the starter file:
-[aura-lab.siue.edu/v2v-hub/starters/09-coding-the-codebook.qmd](https://aura-lab.siue.edu/v2v-hub/starters/09-coding-the-codebook.qmd)
-
-## What the Scaffold Gives You
+## What the Folder Holds
 
 ```
-twitch-portfolio/
+white-paper/
 ├── _quarto.yml
+├── README.md
 ├── index.qmd
 ├── 01-introduction.qmd ... 05-reflection.qmd
-├── references.qmd, references.bib
-├── codebook/codebook.qmd
-├── R/
-├── journals/week-01.qmd
-├── data/raw/, data/derived/
-└── figures/
+├── references.qmd
+├── appendix-codebook.qmd
+└── styles.css
 ```
 
-The scaffold decides where every file goes and what each file is named, so you do not have to.
-The five numbered files are the sections of your White Paper, already in order.
-The `R/` folder holds the scripts you write.
+- `index.qmd` is the abstract, which you write last
+- The five numbered files are the sections of your White Paper, already in order
+- `appendix-codebook.qmd` is today's file: your codebook goes here
+- Your data files stay in the workspace's `data` folder, next to `white-paper`
 
 ## Confirming the Stack
 
@@ -108,10 +108,10 @@ v2v::setup()
 
 ## The Codebook Becomes a Document
 
-- The scaffold includes a file named `codebook/codebook.qmd`
+- The template includes a file named `appendix-codebook.qmd`
     - In Chapter 8 your codebook was a plan on paper
     - From today it is the reference document every later step follows
-- Move your draft codebook into that file, then add a version line and a date
+- Paste your draft codebook below the gray note in that file, with a version line and a date
 - A codebook that renders cleanly is a codebook a coder can read
 
 ## Exercise: Guess the Columns Before You Look {.discuss}
@@ -272,16 +272,16 @@ Counting is how you check that the data is what you were told it is. Run the sam
 
 You should now have:
 
-- A project folder created by `new_portfolio()`
+- A `white-paper` folder in your workspace, next to `README.md`
 - A clean `v2v::setup()` result
-- Your codebook in `codebook/codebook.qmd`, versioned and rendered
+- Your codebook in `appendix-codebook.qmd`, versioned and rendered
 - The `chat` and `streams` example tables loaded, and a `glimpse()` of each
 
 Nothing changed in the data. Looking is all we did.
 
 ## Before Thursday
 
-- Finish moving your codebook into `codebook/codebook.qmd`, then render it
+- Finish moving your codebook into `appendix-codebook.qmd`, then render it
 - Due Friday, October 30, 11:59 PM: Codebook and Qualitative Memo
     - The full codebook plus a 200 to 300 word memo
 - Bring your `glimpse()` output on Thursday

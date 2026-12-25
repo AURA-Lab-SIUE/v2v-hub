@@ -333,7 +333,7 @@ Build the instrument, then write the protocol that says how you will know it sta
 
 **Second example:** [the VR codebook](examples/vr-codebook/mc501-vr-codebook-walkthrough.html), a real published study with its downloads.
 
-**Template:** [Extended Codebook and Reliability Protocol template (Quarto .qmd)](resources/templates/MC501-codebook-template.qmd) or [the same template (Word .docx)](resources/templates/MC501-codebook-template.docx). Use it directly as your `codebook/codebook.qmd` or as inspiration for your own layout.
+**Template:** [Extended Codebook and Reliability Protocol template (Quarto .qmd)](resources/templates/MC501-codebook-template.qmd) or [the same template (Word .docx)](resources/templates/MC501-codebook-template.docx). Fill it in as it is, or use it as inspiration for your own layout.
 
 </details>
 
@@ -500,7 +500,7 @@ The final deliverable: your study written up in IMRaD, rendered to PDF, publishe
 
 **Rubric:** [White Paper and conference poster rubric (PDF)](resources/rubrics/MC501-rubric-white-paper-and-conference-poster.pdf). It lists what each section of the paper carries, including the three transparency markers, what the poster shows, and the points for each.
 
-**Template:** [white-paper-mc501.zip](starters/white-paper-mc501.zip), your White Paper and the poster, already laid out as a set of files, one for each rubric row, with a note in each on what goes there. Unzip it into your workspace's top folder; Step 2 of the worksheet below walks each click.
+**Template:** [white-paper-mc501.zip](starters/white-paper-mc501.zip), your White Paper and the poster, already laid out as a set of files, one for each rubric row, with a note in each on what goes there. You set it up in Chapter 9; Step 2 of the worksheet below checks that it is there.
 
 **Worksheet:** [14-publishing-your-paper.qmd](starters/14-publishing-your-paper.qmd){download="14-publishing-your-paper.qmd"}, run in class, takes your project from Results to a live site.
 

@@ -73,7 +73,7 @@ A finished submission for six assignments, so you can see the form before you wr
 :::{.resource-card}
 #### White Paper Templates
 
-Your White Paper as a set of files, one for each rubric row, with a note in each on what goes there. Unzip it into your workspace's top folder. The example is a finished paper built from the template, to compare your own render against.
+Your White Paper as a set of files, one for each rubric row, with a note in each on what goes there. You put it in your workspace's top folder in Chapter 9. The example is a finished paper built from the template, to compare your own render against.
 
 [MC 451 template (ZIP)](../starters/white-paper-mc451.zip){.btn .btn-sm .btn-secondary} [MC 501 template, with the poster (ZIP)](../starters/white-paper-mc501.zip){.btn .btn-sm .btn-secondary} [Example: the No Man's Sky White Paper](https://aura-lab-siue.github.io/no-mans-sky-white-paper/){.btn .btn-sm .btn-secondary}
 :::
@@ -156,7 +156,7 @@ template, so if it appears in your repository, you put it there.
 
 ## Coding the codebook (Chapter 9)
 
-`09-coding-the-codebook.qmd` walks you through creating your White Paper project, moving your
+`09-coding-the-codebook.qmd` walks you through setting up your White Paper folder, moving your
 codebook into it, and taking a first look at the example data, with what each step should
 print. Save it into the **top folder** of your workspace, next to `README.md`. The guide *Put a Worksheet in Your Workspace* shows how, step by step: [MC 451](../guides/mc451/14-put-a-worksheet-in-your-workspace.md) or [MC 501](../guides/mc501/14-put-a-worksheet-in-your-workspace.md).
 
@@ -225,7 +225,7 @@ paper, and publishing it to GitHub Pages, with what each step should print. Save
 
 ## Codebook templates
 
-One template per course, with a heading for every part the rubric grades and a fill-in table you repeat for each variable. Use it directly as your `codebook/codebook.qmd` or as inspiration for your own layout.
+One template per course, with a heading for every part the rubric grades and a fill-in table you repeat for each variable. Fill it in as it is, or use it as inspiration for your own layout.
 
 - [MC 451 template (.qmd)](templates/MC451-codebook-template.qmd)
 - [MC 451 template (.docx)](templates/MC451-codebook-template.docx)

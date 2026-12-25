@@ -101,9 +101,9 @@ The study was published as Foxman et al. (2022) in *IEEE Transactions on Games*.
 
 ## Counting a Variable
 
-- **Save `vr-sample.csv` in your project's `data/raw/` folder**
+- **Save `vr-sample.csv` in your workspace's `data` folder**
 - **Run AURA: Write R code, then pick Import a data file (CSV or Excel) under R2 Data**
-    - Pick `data/raw/vr-sample.csv`, and call the table `vr` when it asks
+    - Pick `data/vr-sample.csv`, and call the table `vr` when it asks
 - **Then pick Count rows per group (count), and choose `vr` and `interactive`**
 
 What the Companion writes for you:

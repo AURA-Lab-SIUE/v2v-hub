@@ -7,13 +7,13 @@ Render your project and put it live on GitHub Pages, after four checks that catc
 1. Commit and push every change first (guide 12).
 2. Keep your workspace open (the folder with `README.md` at its top).
 3. Open an R terminal: run **AURA: Open an R terminal** from the Command Palette.
-4. Type this line in the R terminal and press **Enter**. Put your own project folder's name inside the quotes: the folder that holds `_quarto.yml`.
+4. Type this line in the R terminal and press **Enter**. The name inside the quotes is your White Paper folder, the one that holds `_quarto.yml`.
 
     ```r
-    v2v::deploy_portfolio("twitch-portfolio")
+    v2v::deploy_portfolio("white-paper")
     ```
 
-    ![](img/deploy-portfolio-typed.png){fig-alt="The R terminal in VS Code. Under R's start-up text, the line [sess] Connected to VS Code shows that R is attached, and v2v::deploy_portfolio(&quot;twitch-portfolio&quot;) is typed after the prompt, ready to run."}
+    ![](img/deploy-portfolio-typed.png){fig-alt="The R terminal in VS Code. Under R's start-up text, the line [sess] Connected to VS Code shows that R is attached, and v2v::deploy_portfolio(&quot;white-paper&quot;) is typed after the prompt, ready to run."}
 
 5. Read the **Pre-flight checks**. Each line starts with a check mark when it passes.
 6. When it asks **Publish to GitHub Pages? [y/N]**, type `y` and press **Enter**. Any other answer stops without publishing.
@@ -29,7 +29,7 @@ To read what the command does before you run it, put your cursor on `deploy_port
 ── Pre-flight checks ──
 ℹ No renv.lock found - skipping renv check
 ✔ no uncommitted changes
-✔ _quarto.yml found in '…\twitch-portfolio'
+✔ _quarto.yml found in '…\white-paper'
 ✔ quarto R package installed
 ──────────────────────
 ℹ Rendering 8 pages
@@ -41,8 +41,8 @@ Publish to GitHub Pages? [y/N] y
 ✔ Portfolio live on GitHub Pages.
 ```
 
-The first line is normal: the course scaffold has no `renv.lock` file, so the renv check is skipped. A project with one shows **renv library in sync** there instead. The **Published to** line gives your site's address.
+The first line is normal: the White Paper template has no `renv.lock` file, so the renv check is skipped. A project with one shows **renv library in sync** there instead. The **Published to** line gives your site's address.
 
 ## If it does not work
 
-If a check fails, fix that one thing and run the command again. **`_quarto.yml found`** failing means the name in the quotes does not match your project folder: check its spelling in the Explorer. **no uncommitted changes** failing means you have work to commit and push (guide 12).
+If a check fails, fix that one thing and run the command again. **`_quarto.yml not found`** means the name in the quotes is a different folder: type `white-paper`. **`The system cannot find the file specified`** (on a Mac, **`No such file or directory`**), with no checks above it, means R did not find the folder: check the spelling, and check in the Explorer that `white-paper` sits in your workspace's top folder, next to `README.md`. **no uncommitted changes** failing means you have work to commit and push (guide 12).

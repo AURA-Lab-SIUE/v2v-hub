@@ -9,12 +9,12 @@ execute:
 ## What this file is
 
 This file walks you through the first session where R does real work on your project. You
-will create your White Paper project folder, check your setup, move your codebook into it,
-and take a first look at the example data.
+will check your setup, set up your White Paper folder, move your codebook into it, and take a
+first look at the example data.
 
 Every gray box below is a **code chunk**. Click **Run Cell** at its top left corner, or click
-inside the box and press **Ctrl+Enter** (Windows) or **Cmd+Enter** (Mac). Under each box this
-file tells you what should appear and what to do when it does not.
+inside the box and press **Ctrl+Shift+Enter** (Windows) or **Cmd+Shift+Enter** (Mac). Under each
+box this file tells you what should appear and what to do when it does not.
 
 Save this file in the **top folder** of your workspace, next to `README.md`, and open it from
 there. The guide *Put a Worksheet in Your Workspace* shows how, step by step:
@@ -43,9 +43,10 @@ that file is not in your workspace, download it from
 
 ## Step 2: Check your setup
 
-Run **AURA: Check my setup** from the Command Palette. It looks over your whole installation and
-prints a checklist. Run it every time you open a project; it finds a missing piece before that
-piece interrupts your work.
+Press **Ctrl+Shift+P** (Windows) or **Cmd+Shift+P** (Mac) to open the **Command Palette**, the search
+box at the top of VS Code. Type `AURA`, then click **AURA: Check my setup**. It looks over your whole
+installation and shows a checklist. Run it every time you open a project; it finds a missing piece
+before that piece interrupts your work.
 
 If you do not have the AURA Lab R Companion, run this chunk instead:
 
@@ -53,88 +54,84 @@ If you do not have the AURA Lab R Companion, run this chunk instead:
 setup()
 ```
 
-**What you should see:** the R Companion prints `RESULT: everything this course needs is
-installed.` The chunk shows green check marks under **Required R packages**, and green checks
+**What you should see:** the R Companion opens a list at the top of VS Code. Its title ends with
+**everything is installed**. Press **Esc** to close it. The chunk shows green check marks under **Required R packages**, and green checks
 for the Quarto CLI and Git under **Command-line tools**.
 [What `setup()` does](https://aura-lab-siue.github.io/v2v-r/reference/setup.html)
 
 **If something is missing,** run **AURA: Install what is missing** from the Command Palette. Without
 the R Companion, `setup()` prints the exact command that fixes it under **What to do
-next**. Copy that command, paste it into the R console, press Enter, then run this chunk
+next**. Copy that command, paste it into the R console (the panel at the
+bottom whose last line starts with `>`), press Enter, then run this chunk
 again. If it tells you to quit R and open it again, do that: R only notices a newly installed
 program when it starts.
 
-## Step 3: Allow the project to live inside your workspace
+## Step 3: Get the White Paper template
 
-Your workspace folder is already a project, because it came from the course template. The
-tool that builds your White Paper folder notices that and stops to ask whether you really
-want one project inside another. You do, so this line answers that question ahead of time.
+This step has no code. The template is your White Paper as a folder of files, one file for each
+part of the paper. You fill it in from now to the end of the term, and in Chapter 14 you publish it.
+
+**If `white-paper` is already in your Explorer,** skip to Step 4. A second copy would replace your
+writing with blank files.
+
+1. Click your course's link. Your browser saves the ZIP file in your Downloads folder.
+   [MC 451 template](https://aura-lab.siue.edu/v2v-hub/starters/white-paper-mc451.zip) or
+   [MC 501 template](https://aura-lab.siue.edu/v2v-hub/starters/white-paper-mc501.zip).
+2. Open your Downloads folder, right-click the ZIP file, and click **Extract All**, then
+   **Extract** (on a Mac, double-click it). A folder named `white-paper` appears inside the
+   folder that opens.
+3. Move the `white-paper` folder into your workspace's top folder, next to `README.md`, the
+   way the guide *Put a Worksheet in Your Workspace* moves a file. Keep the name `white-paper`:
+   the later steps use it.
+
+**What you should see:** in VS Code's **Explorer**, `white-paper` is listed with `data` and
+`README.md`.
+
+Chapter 9 of the book makes a folder like this one with a line of R, `v2v::new_portfolio()`. The
+template takes its place in this course, and its files match your rubric.
+
+## Step 4: Check that R can find the folder
 
 ```{r}
-options(usethis.allow_nested_project = TRUE)
+project <- "white-paper"                           # your White Paper folder
+file.exists(file.path(project, "_quarto.yml"))     # TRUE means R found it
 ```
 
-**What you should see:** nothing at all. This line only changes a setting for the current R
-session; it creates no files.
+**What you should see:** `[1] TRUE`.
 
-## Step 4: Create your White Paper project
+**If you see `[1] FALSE`,** the `white-paper` folder is not in your workspace's top folder.
+Check the Explorer panel: `white-paper` should sit next to `README.md`, not inside another
+folder. Move it there and run the step again. If the top line of the Explorer reads
+`Untitled (Workspace)`, the folder is beside your workspace: Step 1 of the template's `README.md`
+shows how to move it in.
 
-This one line creates the whole project folder, already named and already wired together.
-The `v2v::` in front says the function comes from the course package.
+## Step 5: See what the template gave you
 
-The example below is named `twitch-portfolio`. **Change the name inside the quotes on the
-first line to something about your own study** before you run it, using lowercase letters and
-hyphens, no spaces. For example, `"podcast-ads-portfolio"`.
-
-The lines after it are a safety check. If the folder already exists, it leaves it alone, because
-building the project again would replace your files with blank ones.
-
-```{r}
-project <- "twitch-portfolio"
-if (dir.exists(project)) {
-  message("Already made: using the folder you have.")
-} else {
-  v2v::new_portfolio(project)
-}
-```
-
-**What you should see:** a green check and the line `V2V White Paper scaffolded at`, followed
-by the folder it made. A new folder with your project's name appears in the VS Code
-**Explorer** panel on the left.
-[What `new_portfolio()` does](https://aura-lab-siue.github.io/v2v-r/reference/new_portfolio.html)
-
-**If you see `Already made: using the folder you have.`,** you built this folder before. That
-is fine: nothing was changed. Carry on to Step 5.
-
-**If R asks "Do you want to create anyway?"** and lists numbered answers, you skipped Step 3.
-Type the number next to the answer that means **yes** (the order changes every time, so read
-the words), press Enter, and carry on.
-
-## Step 5: See what the scaffold gave you
-
-Click the small arrow next to your new folder in the **Explorer** panel to open it. You
-should see these, every one already created for you:
+Click `white-paper` in the **Explorer** panel to open it. You should see these, each one already
+made for you:
 
 - `index.qmd`, the abstract you write last
 - `01-introduction.qmd` through `05-reflection.qmd`, one file per White Paper section
-- `codebook/codebook.qmd`, the file you fill in today
-- `journals/`, `data/raw/`, `data/derived/`, and `figures/`
+- `references.qmd`, your list of sources
+- `appendix-codebook.qmd`, the file you fill in today
+- `README.md`, which says what goes in each file
 
 **If the folder looks empty,** click the **Refresh Explorer** button (a circular arrow) at the
 top of the Explorer panel.
 
-## Step 6: Move your codebook into the project
+## Step 6: Move your codebook into the folder
 
 This step has no code. Until now your variables lived in your planning work; from today the codebook is the document
 every later step follows.
 
-1. In the Explorer panel, open `codebook/codebook.qmd` inside your new project folder.
-2. Paste in what you have so far, your draft codebook or the definitions and decision rules
-   from Definitions Practice, below the line that says `title: "Codebook"` and the `---`
-   under it. Every variable needs its conceptual definition, its operational definition, and
-   its coding rules.
-3. Under the title, add a version line and today's date, for example
-   `Version 1.0, October 20, 2026`.
+1. In the Explorer panel, click `appendix-codebook.qmd` inside `white-paper`. It has a title,
+   `# Codebook`, and a gray note that starts with `<!--` and ends with `-->`.
+2. Click at the end of the file, on the empty line below `-->`. Add a version line and today's
+   date, for example `Version 1.0, October 20, 2026`.
+3. Leave an empty line, then paste in what you have so far: your draft codebook, or the definitions
+   and decision rules from Definitions Practice. If you wrote it in the course's codebook template,
+   copy only what sits under `# Part 1: Codebook` and stop before `# Part 2`. Every variable needs its conceptual definition,
+   its operational definition, and its coding rules.
 4. Save the file with **Ctrl+S** (Windows) or **Cmd+S** (Mac).
 
 ## Step 7: Render the codebook
@@ -142,16 +139,25 @@ every later step follows.
 Rendering turns the `.qmd` file into a page a coder can read. A codebook that renders
 cleanly is a codebook another person can follow.
 
-With `codebook/codebook.qmd` open, click the **Preview** button at the top right of the
+With `appendix-codebook.qmd` open, click the **Preview** button at the top right of the
 editor (an icon of a page with a magnifying glass), or press **Ctrl+Shift+K** (Windows) or
 **Cmd+Shift+K** (Mac).
 
-**What you should see:** after a few seconds, a preview pane opens beside your file showing
-your codebook as a formatted page.
+**What you should see:** a preview pane opens beside your file, showing your codebook as a
+formatted page with "Appendix A" in its title. The first time can take a minute, because Quarto
+builds the paper's other pages too.
 
-**If the render fails,** look at the last red lines in the **Terminal** panel. The usual cause
-is a missing or extra `---` at the top of the file. The file must begin with exactly three
-lines: `---`, `title: "Codebook"`, and `---`.
+**If the page is missing your text,** you pasted it inside the gray note. Move it below the line
+that ends with `-->`, save, and click **Preview** again.
+
+**If the title is not "Appendix A",** you also pasted the top of the codebook template, the lines
+from `---` to `---`. Delete them, save, and click **Preview** again.
+
+**If the render fails,** look at the last red lines in the **Terminal** panel. If they say
+`there is no package called` and a name such as `'effectsize'`, run
+`install.packages("effectsize", repos = "https://cloud.r-project.org")` in the R console, with the
+name from your message, and click **Preview** again. Any other message names the file and the line
+to fix.
 
 ## Step 8: Load the example data
 
@@ -245,8 +251,8 @@ screenshot, and the step number you were on.
 
 ## You are done when
 
-- Your project folder exists and `setup()` is all green
-- `codebook/codebook.qmd` holds your codebook, with a version line and a date, and renders
+- Your `white-paper` folder is in your workspace, and `setup()` is all green
+- `appendix-codebook.qmd` holds your codebook, with a version line and a date, and renders
 - You have a `glimpse()` of both `chat` and `streams`
 
 Bring your `glimpse()` output to the next class, where we read the data against your codebook.

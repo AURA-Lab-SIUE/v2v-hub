@@ -9,22 +9,24 @@ execute:
 ## What this file is
 
 This file walks you through turning your White Paper into the two things you submit: a PDF
-and a live website. You will set up the White Paper template, give your Results chapter its
-data, write a sentence whose numbers come from the code, add a figure that redraws itself,
-render the whole paper, and publish it.
+and a live website. You will open your White Paper folder, give your Results chapter its data,
+write a sentence whose numbers come from the code, add a figure that redraws itself, render the
+whole paper, and publish it.
 
 Every gray box below is a **code chunk**. Click **Run Cell** at its top left corner, or click
-inside the box and press **Ctrl+Enter** (Windows) or **Cmd+Enter** (Mac). Under each box this
-file tells you what should appear and what to do when it does not.
+inside the box and press **Ctrl+Shift+Enter** (Windows) or **Cmd+Shift+Enter** (Mac). Under each
+box this file tells you what should appear and what to do when it does not.
 
 Some boxes are not for running here. Those are marked **Paste this into
-`03-results.qmd`**: they are written for your Results chapter, and they only work there.
+`03-results.qmd`**: they are written for your Results chapter, and they only work there. Copy only the
+lines between the box's first line (backticks and the word `markdown`) and its last line of backticks.
 
 Save this file in the **top folder** of your workspace, next to `README.md`, and open it from
 there. The guide *Put a Worksheet in Your Workspace* shows how, step by step:
 [MC 451](https://aura-lab.siue.edu/v2v-hub/guides/mc451/14-put-a-worksheet-in-your-workspace.html)
 or [MC 501](https://aura-lab.siue.edu/v2v-hub/guides/mc501/14-put-a-worksheet-in-your-workspace.html).
-Your White Paper is the `white-paper` folder from the White Paper template, which Step 2 sets up.
+Your White Paper is the `white-paper` folder from the White Paper template. You set it up in
+Chapter 9, and Step 2 checks that it is there.
 
 The examples below use the Twitch data from the three worksheets, so you can see each step
 work before you change it. Your paper reports your own study: wherever a box names
@@ -43,18 +45,35 @@ packageVersion("v2v")
 
 **What you should see:** a short startup message, then `[1] '0.3.6'` or a higher number.
 
-**If the number is lower than 0.3.6,** close VS Code, open plain R (the R program itself, not
-VS Code), and run the line below. Answer no to any question about updating other packages,
+**If the number is lower than 0.3.6,** copy the line in the box below first. Close VS Code, open **R**
+from the Start menu (on a Mac, from Applications), paste the line, and press Enter. Answer no to any question about updating other packages,
 then open VS Code again and rerun this step.
 
 ```{r}
 remotes::install_github("AURA-Lab-SIUE/v2v-r@v1.0.0", upgrade = "never")
 ```
 
-## Step 2: Set up the White Paper template
+## Step 2: Find your White Paper folder
 
-The template is your White Paper with every part already in place: one file per part of the
-paper, each matching a row of your rubric, with a note inside saying what goes there.
+Your White Paper is the `white-paper` folder: one file per part of the paper, each matching a row
+of your rubric, with a note inside saying what goes there. You put it in your workspace in
+Chapter 9, with `09-coding-the-codebook.qmd`. This chunk checks that it is there, and names the
+folder once, so every later step can use it.
+
+```{r}
+project <- "white-paper"                           # your White Paper folder
+file.exists(file.path(project, "_quarto.yml"))     # TRUE means R found it
+```
+
+**What you should see:** `[1] TRUE`. Go on to Step 3. The folder's own `README.md` lists which
+file each part of your paper goes in.
+
+**If you see `[1] FALSE`,** look for `white-paper` in VS Code's **Explorer**:
+
+- **It is listed, but inside another folder.** Move it next to `README.md` and run the chunk again.
+- **The top line of the Explorer reads `Untitled (Workspace)`.** The folder is beside your
+  workspace. Step 1 of the `README.md` inside `white-paper` shows how to move it in.
+- **It is not there.** Get the template now:
 
 1. Click your course's link. Your browser saves the ZIP file in your Downloads folder.
    [MC 451 template](https://aura-lab.siue.edu/v2v-hub/starters/white-paper-mc451.zip) or
@@ -63,26 +82,7 @@ paper, each matching a row of your rubric, with a note inside saying what goes t
    **Extract** (on a Mac, double-click it). A folder named `white-paper` appears inside the
    folder that opens.
 3. Move the `white-paper` folder into your workspace's top folder, next to `README.md`, the
-   way the guide *Put a Worksheet in Your Workspace* moves a file.
-4. In VS Code's **Explorer**, `white-paper` is now listed with `data` and `README.md`.
-
-Then run this chunk. It names the folder once, so every later step can use it.
-
-```{r}
-project <- "white-paper"                           # your White Paper folder
-file.exists(file.path(project, "_quarto.yml"))     # TRUE means R found it
-```
-
-**What you should see:** `[1] TRUE`.
-
-**If you see `[1] FALSE`,** the `white-paper` folder is not in your workspace's top folder.
-Check the Explorer panel: `white-paper` should sit next to `README.md`, not inside another
-folder. Move it there and run the step again. If the top line of the Explorer reads
-`Untitled (Workspace)`, the folder is beside your workspace: Step 1 of the template's `README.md`
-shows how to move it in.
-
-The template's own `README.md`, inside `white-paper`, lists which file each part of your paper
-goes in.
+   way the guide *Put a Worksheet in Your Workspace* moves a file. Then run the chunk again.
 
 ## Step 3: Install the PDF tool
 
@@ -99,7 +99,7 @@ quarto install tinytex
 ```
 
 It downloads for a few minutes. When it finishes, quit VS Code completely and open it again,
-then run this line in the same Terminal:
+then open the **Terminal** panel the same way and run this line:
 
 ```bash
 quarto check
@@ -134,8 +134,9 @@ file.exists("data/twitch_analysis.RDS")          # TRUE means the file is there
 
 **What you should see:** `[1] TRUE`.
 
-**If you see `[1] FALSE`,** `twitch_analysis.RDS` is not in the `data` folder. The Data
-Wrangling worksheet saves it there at its last step; check the Explorer panel under `data`.
+**If you see `[1] FALSE`,** `twitch_analysis.RDS` is not in the `data` folder. Open
+`11-wrangling-data.qmd`, run it from the top through its last step, which saves the file, then run
+this box again.
 
 ## Step 5: Load the data the way your Results chapter will
 
@@ -189,8 +190,8 @@ carried a channel type.
 You will see the result in Step 9. In the rendered paper it reads: *The analysis dataset held
 35,267 messages, of which 34,766 carried a channel type.*
 
-Now find one number in your own Results that you typed by hand, and replace it the same way.
-The numbers in your test sentences may stay typed, with no points off.
+Now find one count of rows in your own Results that you typed by hand, and replace it the same way.
+The numbers in your test sentences, such as *t* and *p*, may stay typed, with no points off.
 
 ## Step 8: Add a figure that redraws itself
 
@@ -272,7 +273,11 @@ read its last lines.
 
 ## Step 12: Commit and push
 
-Publishing sends what you last committed, so commit first. In the **Source Control** panel,
+First, look at your data files. Everything in `data` goes to GitHub, where anyone can read it if your
+repository is public. If a file came with terms that bar sharing it, or holds something that should
+not be public, right-click it in the **Source Control** panel and click **Add to .gitignore**.
+
+Publishing sends what you last committed, so commit next. In the **Source Control** panel,
 write a message such as `Results chapter and first full render`, click **Commit**, then click
 **Sync Changes**. `01-commit-your-work.qmd` walks through this panel step by step.
 
