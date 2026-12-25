@@ -344,7 +344,7 @@ Look at the rows before reading on.
 ## The Data Moves
 
 ::: {.define}
-**Time series:** a set of measurements of the same thing taken one after another over time. Example: four channels recur across these rows, so each one's viewer count can be followed minute by minute.
+**Time series:** a set of measurements of the same thing taken one after another over time. Example: the same four channels repeat through the first ten rows of this table, so each one's viewer count can be followed minute by minute.
 :::
 
 - Sodapoppin climbs from 27,934 to 28,076 to 28,203

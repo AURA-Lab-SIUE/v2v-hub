@@ -70,7 +70,7 @@ game_counts <- streams %>%
 game_counts
 ```
 
-Two things in that table are worth saying out loud. First, Art leads, which is not what most people would predict about Twitch. That is Bob Ross, streaming continuously through the collection week. Second, sixty categories is a lot, and most of them are tiny. A handful of games account for most of the snapshots and a long tail accounts for the rest. That shape is going to constrain every chart in this chapter.
+Two things in that table are worth saying out loud. First, Art leads, which is not what most people would predict about Twitch. That is Bob Ross, streaming through most of the collection week. Second, sixty categories is a lot, and most of them are tiny. A handful of games account for most of the snapshots and a long tail accounts for the rest. That shape is going to constrain every chart in this chapter.
 
 The message-level equivalent is the gaming split you built in Chapter 4:
 
@@ -139,7 +139,7 @@ analysis %>%
 
 `group_by(viewer_band)` makes `sum(n)` add up inside one band at a time, so `share` is that band's share. The large band has one row because its non-gaming count is zero: a combination with no rows has no share to print.
 
-Now you can see not just *how many* messages in each audience-size band came from gaming channels, but *what percentage*. If small channels are 90% gaming and large channels are 60% gaming, that is a meaningful difference, even though the large channels contribute far more messages in total.
+Now you can see not just *how many* messages in each audience-size band came from gaming channels, but *what percentage*. If small channels are 90% gaming and large channels are 60% gaming, that is a meaningful difference, even though the small channels contribute far more messages in total.
 
 ## The Grammar of Graphics (ggplot2)
 

@@ -373,7 +373,7 @@ ggplot(viewers_over_time,
 
 - The "Other" category dominates, spiking above 20 million viewers
     - One reading: viewership really does have a long tail of small categories
-    - The other reading: lumping fifty categories into one guarantees that one wins
+    - The other reading: lumping more than fifty categories into one guarantees that one wins
 - That design choice has a real cost
     - The six panels share one scale, so the five named lines lie low
 

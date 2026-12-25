@@ -535,7 +535,7 @@ ggplot(viewers_over_time,
 
 - The towering line is "Other", the catch-all for everything beyond the top five games
     - As a finding: viewership really is spread across a long tail of games
-    - As a caution: lumping fifty categories into one guarantees that result
+    - As a caution: lumping more than fifty categories into one guarantees that result
 - There is a plain design cost too
     - The six panels share one scale, so the five named lines lie low
 

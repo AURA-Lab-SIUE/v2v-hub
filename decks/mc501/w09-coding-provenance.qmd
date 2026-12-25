@@ -152,7 +152,7 @@ streams <- v2v::twitch_streams()
 - A new user's first encounter with data is usually a pile of file-path errors
     - These functions reach inside the package and hand the data back
     - There is no path for you to get wrong
-- The working sample is not the entire 2018 collection
+- The working sample is not the entire November 2018 collection
     - The full collection runs to tens of millions of rows
     - What ships with the package is a working sample: real, and fast
 - Your own source will be loaded from a file, with a path, using `read_csv()`
@@ -281,7 +281,7 @@ $ date    <dbl> 1.542578e+12, 1.542578e+12, 1.542578e+12, …
 
 - The table has 32,276 rows, one snapshot of one stream in each
 - Row 1 is the row Chapter 2 opened with, at 27,934 viewers
-    - Row 5 is the same channel minutes later, at 28,076 viewers
+    - Row 5 is the same channel about a minute later, at 28,076 viewers
 - `title` is as messy as chat
     - One title holds a line break inside the string and a long run of digits
 
@@ -311,7 +311,8 @@ R prints ten rows, then `# ℹ 51 more rows`. Read `%>%` as "then".
 
 ## What the Count Tells You
 
-- The example streams cover 61 distinct games, more than a study can examine one by one
+- The count has 61 rows: 60 categories, and one for no category
+    - That is more than a study can examine one by one
 - A handful of games hold most of the snapshots, and the long tail holds the rest
 - Art tops the list, and one channel produced all of it
     - All 5,298 Art snapshots come from bobross, a channel restreaming old episodes of *The Joy of Painting*

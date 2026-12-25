@@ -51,7 +51,7 @@ All three come from [Chapter 5](https://aura-lab.siue.edu/v2v/chapters/chapter05
 
 - Coding one message by hand takes about forty-five seconds
     - The 35,267 messages in the example working sample would take over four hundred hours
-    - The full 2018 collection would outlast your degree
+    - The full November 2018 collection would outlast your degree
 
 ::: {.define}
 **Census:** studying every case in the population instead of a sample, which is practical for hand coding only when the population is small. Example: the example stream table ships whole, about 32,000 snapshots of one stream at one moment.
@@ -95,9 +95,9 @@ A well-drawn sample makes the work finishable and still supports the conclusions
 
 ## Chat Volume Is Right-Skewed
 
-- Chat volume in the example data is severely right-skewed
+- Chat volume in the full collection is severely right-skewed
     - The busiest channel logged over a million messages that week
-    - The median channel (the middle one by size) logged about 1,440, and the quietest logged one
+    - The median channel (the middle one of 1,690 by size) logged about 1,440, and the quietest logged one
 
 ::: {.define}
 **Right-skewed:** most values are small and a few are huge, so a chart of them has a long tail to the right. Example: a few giant channels and a long, thin tail of small ones.
@@ -106,13 +106,17 @@ A well-drawn sample makes the work finishable and still supports the conclusions
 ## Unbiased Is Not Representative
 
 - Forty-three of the fifty example channels are gaming channels
-- Draw at random and almost every message comes from giant gaming channels
+- The table you load is about nine-tenths gaming chat
+    - It keeps at most 1,000 messages a channel
+- In those channels' full week of chat, 68 percent is gaming
+    - One channel, xQc's, sent nearly nine in ten of the rest
+    - Most non-gaming chat drawn from that week comes from there
 
 ::: {.define}
 **Representative:** a sample that gives a fair picture of every group your question is about. Example: a sample with enough Bob Ross messages to say something about non-gaming chat.
 :::
 
-- A random draw here is unbiased and still unrepresentative of non-gaming chat
+- Here a random draw is unbiased, and still not representative
 
 ## Stratified Sampling
 

@@ -220,7 +220,7 @@ v2v 0.3.9 loaded.
 
 ## First Contact With the Data
 
-[stream_log, first ten rows]{.eyebrow}
+[stream_log, first rows for the 50 example channels]{.eyebrow}
 
 | channel | game | viewers | date |
 |---|---|---:|---:|
@@ -234,7 +234,7 @@ v2v 0.3.9 loaded.
 ## The Data Moves
 
 ::: {.define}
-**Time series:** a set of measurements of the same thing taken one after another over time. Example: four channels repeat across these ten rows, so each one's viewer count can be followed minute by minute.
+**Time series:** a set of measurements of the same thing taken one after another over time. Example: the same four channels repeat through the first ten rows of this table, so each one's viewer count can be followed minute by minute.
 :::
 
 - Sodapoppin climbs from 27,934 to 28,076 to 28,203
