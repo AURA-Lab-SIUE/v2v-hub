@@ -38,9 +38,9 @@ Get the two example files now. Click each of these links once: [episode-codes.cs
 
 Both files go in a folder named `data` in your course workspace, the folder you have open in VS Code. These steps make the folder and put the files in it.
 
-1. Look at the Explorer, the list of files and folders on the left side of VS Code. (If you do not see the word **EXPLORER** at the top of it, select **View** in the menu bar, then **Explorer**. The menu bar is at the top of the VS Code window on Windows, and at the top of the screen on a Mac.) Under the word **EXPLORER** at the top of this list, a line in capital letters shows the name of your course workspace. Do not click that line. Below it, each folder has a small arrow in front of its name. The arrow points right, like `>`, when the folder is closed, and points down, like `v`, when it is open. Click the name of every folder whose arrow points down, so that every arrow points right. Every folder is now closed, and the list is short.
+1. Look at the Explorer, the list of files and folders on the left side of VS Code. (If you do not see the word **Explorer** at the top of it, select **View** in the menu bar, then **Explorer**. The menu bar is at the top of the VS Code window on Windows, and at the top of the screen on a Mac.) Under the word **Explorer** at the top of this list, a line shows the name of your course workspace. Do not click that line. Below it, each folder has a small arrow in front of its name. The arrow points right, like `>`, when the folder is closed, and points down, like `v`, when it is open. Click the name of every folder whose arrow points down, so that every arrow points right. Every folder is now closed, and the list is short.
 2. Read down the short list. If one line reads `data`, you have the folder: skip to step 5 below.
-3. Right-click the empty space below the last line of the list. (On a Mac, hold the **Control** key and click. On a Windows laptop touchpad, tap with two fingers.) A small menu opens. Select **New Folder...**. An empty box opens in the list. (The bars named **OUTLINE** and **TIMELINE** at the bottom of the left side are not part of the list. The empty space is above them.)
+3. Right-click the empty space below the last line of the list. (On a Mac, hold the **Control** key and click. On a Windows laptop touchpad, tap with two fingers.) A small menu opens. Select **New Folder...**. An empty box opens in the list. (The bars named **Outline** and **Timeline** at the bottom of the left side are not part of the list. The empty space is above them.)
 4. Type `data` and press **Enter** (**Return** on a Mac). You should see a new line reading `data` in the list, with a small arrow in front of it.
 5. Open your Downloads folder. On Windows, click the yellow folder icon on the taskbar, the row of icons along the bottom of the screen, then select **Downloads** on the left of the window that opens. On a Mac, click the smiling-face icon in the Dock, the row of icons along the bottom or the side of the screen, then select **Downloads** on the left of the window that opens. You should see a window that lists the files you have downloaded.
 6. Put the Downloads window on top of VS Code. First make the Downloads window small: drag one of its corners toward its middle. (On Windows, if the window fills the whole screen, double-click its top edge first. The window gets smaller.) Next click the blue VS Code icon on the taskbar or the Dock, so that VS Code shows. Then click the icon from step 5 again, the yellow folder or the smiling face. You should see the small Downloads window on top of VS Code. Drag the Downloads window by its top edge until the word `data` in VS Code shows beside it.
@@ -54,7 +54,8 @@ Both files go in a folder named `data` in your course workspace, the folder you 
 ## Step 1: Open a script and load the packages
 
 1. In the Explorer, right-click (on a Mac, Control-click or click with two fingers) the empty space below the file list and select **New File...**. Type `wrangle.R` and press **Enter**.
-2. Open an R terminal: **View**, then **Command Palette...** (or **Ctrl+Shift+P**; **Cmd+Shift+P** on a Mac), type `AURA: Open an R terminal`, and press **Enter**. Wait for the `>` prompt.
+2. Open an R terminal if one is not open: **View**, then **Command Palette...** (or **Ctrl+Shift+P**; **Cmd+Shift+P** on a Mac), type `AURA: Open an R terminal`, and press **Enter**. Wait for the `>` prompt.
+
 Type these three lines into `wrangle.R`, select them, then right-click them (on a Mac, Control-click or click with two fingers) and select **Run the selected lines in R** (keyboard: **Ctrl+Enter**, or **Cmd+Enter** on a Mac):
 
 ```r
@@ -158,7 +159,7 @@ $ coder_notes   <chr> NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA
 
 **Check:** every column you expect is there, and the values look like what you typed. `NA` in `coder_notes` is fine: most rows have no note.
 
-**The R Companion shortcut, once you have typed it yourself:** **AURA: Import a data file (CSV or Excel)** from the Command Palette asks for the file and the name, then writes the same `read_csv()` and `glimpse()` lines into your script, with the `library()` lines and an `options()` line above them.
+**The R Companion shortcut, once you have typed it yourself:** **AURA: Import a data file (CSV or Excel)** from the Command Palette asks for the file and the name. In the last list, select **Write the code that loads this table**. It writes the same `read_csv()` and `glimpse()` lines into your script, with an `options()` line above them. It also adds `clean_names()`, the line you will type in Step 3.
 
 **In the worksheet (Twitch):** Task 1.1 loads the Twitch tables from the course package instead of a file (R Companion: **R2 Data**, then **Load the course Twitch corpus**), and Task 1.2 runs `glimpse()`: `Rows: 35,267` for `chat`. Task 5.1 reads your coding sheet with this same `read_csv()` line: `Rows: 30`.
 
@@ -609,19 +610,20 @@ $ desc_length   <int> 225, 396, 369, 574, 125, 482, 136, 177, 416, 91, 427, 288,
 
 ## If it does not work
 
-**`'data/episode-codes.csv' does not exist in current working directory`.** R did not find your file. Your red message has your own file's name where this one has `episode-codes.csv`. The example below typed the name wrong, `episode-code` for `episode-codes`:
+**`data/episode-codes.csv does not exist in current working directory`.** R did not find your file. Your red message has your own file's name where this one has `episode-codes.csv`. The example below typed the name wrong, `episode-code` for `episode-codes`:
 
 ```
 > library(readr)
 
 > coded <- read_csv("data/episode-code.csv")
-Error: 'data/episode-code.csv' does not exist in current working directory ('C:/Users/yourname/MC451-workspace').
-Execution halted
+Error:
+! data/episode-code.csv does not exist in current working directory:
+  C:/Users/yourname/MC451-workspace.
 ```
 
 The line you ran tells R to open a file inside the folder named `data` in your course workspace, the folder you have open in VS Code. Go through these checks in order, in the Explorer, the list of files and folders on the left side of VS Code. After each fix, run the same line again, the way Step 1 showed, and look at the bottom of the Terminal panel, the panel along the bottom of VS Code where the red message printed. **It worked if** the newest lines there show `Rows:` and `Columns:`, and nothing red comes after them. If the same red message prints, go on to the next check. If a different red message prints, find its first words among the bold headings in this section.
 
-1. **Close every folder in the Explorer.** Under the word **EXPLORER** at the top of this list, a line in capital letters shows the name of your course workspace. Do not click that line. Below it, each folder has a small arrow in front of its name. The arrow points right, like `>`, when the folder is closed, and points down, like `v`, when it is open. Click the name of every folder whose arrow points down, so that every arrow points right. Every folder is now closed, and the list is short. You should see `03_Project`, `04_Resources`, and `README.md` in it. If those three are not in the short list, VS Code has a different folder open: open your course workspace with [guide 02](02-open-your-course-workspace.md), then start this check again.
+1. **Close every folder in the Explorer.** Under the word **Explorer** at the top of this list, a line shows the name of your course workspace. Do not click that line. Below it, each folder has a small arrow in front of its name. The arrow points right, like `>`, when the folder is closed, and points down, like `v`, when it is open. Click the name of every folder whose arrow points down, so that every arrow points right. Every folder is now closed, and the list is short. You should see `03_Project`, `04_Resources`, and `README.md` in it. If those three are not in the short list, VS Code has a different folder open: open your course workspace with [guide 02](02-open-your-course-workspace.md), then start this check again.
 2. **Look for `data` in the short list.** If no line reads `data`, make the folder with steps 3 and 4 of [Before you start](#before-you-start-put-both-files-in-your-data-folder), then come back to check 3.
 3. **Find out whether your file is inside `data`.** Your file's name is the same as, or close to, the name after `data/` in your red message. Read the short list, with `data` still closed. If your file's name is in it, the file is outside `data`: drag its name onto the word `data` and let go, and if a box asks whether to move it, select **Move**. Then click the word `data` once, so that its arrow points down. The names that appear right below `data` when you click are the files inside it. You should see your file's name among them. If it is not there, bring it in from Downloads with steps 5 to 8 of [Before you start](#before-you-start-put-both-files-in-your-data-folder), using your file where those steps name the example files, then come back here and run your line again.
 4. **Compare the two names, letter by letter.** One is your file's name below `data` in the Explorer. The other is in `wrangle.R`, the file you type your lines into: in the line you ran, it is the part between `data/` and the next quote mark. Every letter, every `-` and `_`, every capital letter, and the ending `.csv` must be the same in both. If they differ, retype that part of your line to match the Explorer, and leave `"data/` in front of it as it is. Or paste it again with **Copy Relative Path**, as in Step 2. On Windows, a `\` left in the line can print this same red message, so change each `\` to `/`.
@@ -704,7 +706,9 @@ Caused by warning:
 
 `1 failed to parse` is the `2022`. Count and decide on those `NA` rows as in Step 9.
 
-**Running a line opens a box titled Choose where to run the selected code.** Press **Esc**. Do not pick **New R Interactive window** or **Create R terminal**: both start a new R that has none of your tables. Click the **AURA Lab R Companion** icon on VS Code's left edge and select **Run my steps from the top**. It runs your file from the first line, in the same R as **Run it**.
+**Running a line opens a box titled Run R code.** Press **Esc**. Do not pick **New R Interactive window** or **Create R terminal**: both start a new R that has none of your tables. Instead, open the Command Palette, type `AURA: Run my steps from the top`, and press **Enter**. It runs your script from the first line. In a worksheet that still has blanks (`__`), it stops at the first blank, so use the steps in [guide 04](04-load-the-course-data.md#if-it-does-not-work) there.
+
+**A red notice says `Backend 'lintr' requires lintr`.** Close it. It is about an extra this course does not use, and your lines still run.
 
 **`could not find function "read_csv"`** (or `glimpse`, `pull`, `%>%`, or any other function). R prints:
 
