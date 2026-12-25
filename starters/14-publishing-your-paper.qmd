@@ -277,6 +277,10 @@ First, look at your data files. Everything in `data` goes to GitHub, where anyon
 repository is public. If a file came with terms that bar sharing it, or holds something that should
 not be public, right-click it in the **Source Control** panel and click **Add to .gitignore**.
 
+That works only for a file you have never committed. If the file is not in the panel's list, it may
+already be on GitHub. Open your repository's page and look in `data`. If the file is there, stop
+here and email your instructor before you publish.
+
 Publishing sends what you last committed, so commit next. In the **Source Control** panel,
 write a message such as `Results chapter and first full render`, click **Commit**, then click
 **Sync Changes**. `01-commit-your-work.qmd` walks through this panel step by step.
