@@ -191,7 +191,7 @@ Look for values that don't make sense:
 
 ## Step 3: Clean
 
-Now build what the analysis needs. The order matters: make the timestamps readable first, then derive the variables your codebook named, then join in the information that lives in the other table.
+Now build what the analysis needs. The order matters: make the timestamps readable first, then derive the variables your codebook named, then join in the information from the other table.
 
 ### 3a: Make the Timestamp Readable
 
@@ -205,7 +205,7 @@ streams <- streams %>%
   mutate(ts = as_datetime(date / 1000))
 ```
 
-`date / 1000` divides by 1,000, because `date` counts milliseconds and R's date-times count seconds. `as_datetime()`, from lubridate (which the tidyverse loads), then turns the seconds into a date and time, stored in a new `ts` column. Your own data will usually carry dates as text, such as `2024-03-01 14:22:05`; lubridate reads those with `ymd_hms()`, `ymd()`, or `mdy()`, named for the order the text writes the year, month, and day.
+`date / 1000` divides by 1,000, because `date` counts milliseconds and R's date-times count seconds. `as_datetime()`, from lubridate (which the tidyverse loads), then turns the seconds into a date and time, stored in a new `ts` column. Your own data will usually have dates as text, such as `2024-03-01 14:22:05`; lubridate reads those with `ymd_hms()`, `ymd()`, or `mdy()`, named for the order the text writes the year, month, and day.
 
 ```r
 
@@ -261,7 +261,7 @@ A single-word message at eight characters, a row of punctuation at twenty-three,
 
 ### 3c: Match Each Message to Its Stream
 
-The information the research question turns on lives in the *other* table, so the chat and stream tables have to meet. The first join attaches to each message the stream snapshot taken at or before it, on the same channel. It takes two blocks. The first keeps the four stream columns the question needs and renames the snapshot's time to `snapshot_ts`, so it cannot be confused with the message's own `ts`. The second is the join itself:
+The information the research question needs is in the *other* table, so you join the chat and stream tables. The first join attaches to each message the stream snapshot taken at or before it, on the same channel. It takes two blocks. The first keeps the four stream columns the question needs and renames the snapshot's time to `snapshot_ts`, so it cannot be confused with the message's own `ts`. The second is the join itself:
 
 ```r
 
@@ -283,7 +283,7 @@ chat_streams %>%
 2 TRUE           11
 ```
 
-Each message now carries the `game` and `viewers` of the latest snapshot before it, and `snapshot_ts`, the time of that snapshot. Eleven messages arrived before their channel's first snapshot, so they carry `NA`. `left_join()` keeps every message, and `join_by(channel, closest(ts >= snapshot_ts))` is a **rolling join** key: snapshots come every few minutes and messages every second, so the key is "the same channel and the nearest earlier snapshot," not an exact match. The same two blocks work on any pair of tables where one holds events and the other holds readings taken now and then: change the table and column names and nothing else.
+Each message now has the `game` and `viewers` of the latest snapshot before it, and `snapshot_ts`, the time of that snapshot. Eleven messages arrived before their channel's first snapshot, so they have `NA`. `left_join()` keeps every message, and `join_by(channel, closest(ts >= snapshot_ts))` is a **rolling join** key: snapshots come every few minutes and messages every second, so the key is "the same channel and the nearest earlier snapshot," not an exact match. The same two blocks work on any pair of tables where one holds events and the other holds readings taken now and then: change the table and column names and nothing else.
 
 ::: {.callout-note}
 ## Or Use the R Companion

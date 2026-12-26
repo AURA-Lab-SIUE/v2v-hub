@@ -34,13 +34,13 @@ pagetitle: "MC 501 Research Proposal Template"
 <details class="tmpl-section" id="tmpl-how-to-use-this-template">
 <summary>How to use this template</summary>
 
-This template shows you, section by section, what each part is worth, the question it answers, and the checks that cost points on Topic Selection, which carry directly into this outline. It is not a form to fill in. An outline that fills each slot without answering the question underneath it will lose the same points a blank page would.
+This template shows you, section by section, what each part is worth, the question it answers, and the checks that cost points on Topic Selection. The same checks apply to this outline. It is not a form to fill in. An outline that fills each slot without answering the question underneath it will lose the same points a blank page would.
 
 - Each section below gives you its points, the question it answers, the expected number of outline points, what the section has to contain, a short list of checks, and a weaker and a stronger version of the same section.
 - **The counts and the word range are a coverage check, not a box to fit inside.** Each count comes with the list of things that section has to contain. If a section comes in short, one of those things is usually missing: add the missing piece rather than more words. Writing more than the range is not penalized; material that belongs to a later assignment, such as the codebook, can move there.
 - **Every outline point is a full sentence that makes a claim, never a topic label.** "Sponsorship and trust" is a label. "Viewers who recognize a sponsor read as advertising should write about the product more skeptically" is a point. Labels instead of sentences is the failure this assignment is named for.
 - Answer each question in your own words, about your own study. The examples follow one made-up study, sponsor disclosure in YouTube tech reviews and the comments under those videos, so you can watch one project develop section by section. Your topic and your data source are your own choice.
-- Do not copy this template's questions, checks or instructions into your document.
+- Do not copy this template's questions, checks, or instructions into your document.
 - Anything in square brackets, such as [Study A, 2021], marks the place where your outline names a real source you read. The example study, and every finding attributed to [Study A], [Study B] or [Study C], is invented for illustration. Do not cite it. The two theories named in the examples are real.
 
 </details>
@@ -48,7 +48,7 @@ This template shows you, section by section, what each part is worth, the questi
 <details class="tmpl-section" id="tmpl-the-three-habits-that-cost-the-most-points-on-topic-selection">
 <summary>The three habits that cost the most points on Topic Selection</summary>
 
-All three come back in this outline: in the theory, questions and design sections, and in the literature, gap and contribution sections.
+All three come back in this outline: in the theory, questions, and design sections, and in the literature, gap, and contribution sections.
 
 1. **Hypotheses that predict one thing, or rest on what earlier studies found.** A hypothesis links two things you can record and says which way the link runs. The reason for the direction comes from a theory's account of why it should happen. "Earlier studies found it" is evidence, not a reason, and whether earlier patterns carry over to your setting is often what your study tests.
 2. **Variables without their unit or their kind of answer.** For each variable, say what one thing you code at a time (the unit of analysis) and what kind of answer it records: named categories with no order (nominal), categories with an order (ordinal), or a count or amount (ratio). Most of the variables on Topic Selection were missing one or both.
@@ -118,7 +118,7 @@ All three come back in this outline: in the theory, questions and design section
 > 5. On that account, regular viewers forgive a sponsor read wherever it appears, so placement should make little difference to skepticism.
 > 6. Comparing videos by placement, while recording whether commenters address the host as someone they know, lets the data favor one account over the other.
 >
-> *Why it is stronger:* one lens carries the prediction and the reason behind it, the rival predicts something different, and point 6 says how the design decides between them.
+> *Why it is stronger:* one lens gives the prediction and the reason behind it, the rival predicts something different, and point 6 says how the design decides between them.
 
 </details>
 
@@ -229,10 +229,10 @@ All three come back in this outline: in the theory, questions and design section
 
 **Check before you submit:**
 
-- **One unit of analysis per kind of material.** "Posts, pages, titles and comments" is four things. Name one thing coded at a time for each kind of material, for example one video and one comment.
+- **One unit of analysis per kind of material.** "Posts, pages, titles, and comments" is four things. Name one thing coded at a time for each kind of material, for example one video and one comment.
 - **For each variable, what it records and what kind of answer it is**: named categories with no order (nominal), ordered categories (ordinal), or a count or amount (ratio).
-- **At least one variable you code yourself.** Followers, views and vote totals are welcome beside coded variables but cannot replace them. An outcome measured once per campaign or per team gives you two or three data points, not a variable you can analyze.
-- **A sample someone else could rebuild.** Record capture dates and the sort order you used, because what a platform shows changes by viewer and over time. If a hypothesis says one thing comes before another, capture at two points in time.
+- **At least one variable you code yourself.** Followers, views, and vote totals are welcome beside coded variables but cannot replace them. An outcome measured once per campaign or per team gives you two or three data points, not a variable you can analyze.
+- **A sample someone else could rebuild.** Record the dates you collected and the sort order you used, because what a platform shows changes by viewer and over time. If a hypothesis says one thing comes before another, collect at two points in time.
 - **Sized to your coding time.** Budget two to four hours of coding in total and say which row of the sizing table under Sampling Plan and Pilot you used. Splitting the budget across two kinds of material is fine; say how.
 - **A reliability protocol for one coder.** You are the only coder in this course. Plan to re-code your pilot items yourself after a gap of at least 48 hours, with your first codes hidden. In this course the pilot re-code is the stability test for the whole study; a study meant for publication re-codes 10 to 20 percent of its items. A plan that relies on a second coder does not fit this course.
 - **An analysis named now.** For each question, say which comparison or test answers it. A design that names no analysis is the second failure the [assignments page](mc501-assignments.qmd#research-proposal-sentence-outline) names.
@@ -273,7 +273,7 @@ All three come back in this outline: in the theory, questions and design section
 
 **Check before you submit:**
 
-- **Written for a researcher in your field**, not for a campaign, a brand, consumers or me.
+- **Written for a researcher in your field**, not for a campaign, a brand, consumers, or me.
 - **It claims only what your data can show.** If you code videos and comments, you cannot speak to how a platform's algorithm works or whether anyone bought the product.
 - **Nothing promised that the design never uses.** A coding tool or distinction offered here has to appear in a variable.
 
@@ -303,7 +303,7 @@ All three come back in this outline: in the theory, questions and design section
 - At least 1,200 words. Under 1,200 usually means something a section has to contain is missing, or some points are labels rather than sentences: go back through each section's list and find it. Writing more is not penalized.
 - Seven headed sections in the order above, plus References.
 - Every point is a full sentence that makes a claim. No topic labels.
-- No template text, instructions or bracketed placeholders left in your document.
+- No template text, instructions, or bracketed placeholders left in your document.
 - Each research question or hypothesis names the theory point it comes from.
 - The design names one unit per kind of material, the kind of answer for every variable, a one-coder reliability plan and an analysis for every question.
 - Submitted in Blackboard. Committing to GitHub is not submitting.

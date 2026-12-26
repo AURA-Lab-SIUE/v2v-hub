@@ -43,7 +43,7 @@ If the worksheet is not in the top folder yet, follow *Put a Worksheet in Your W
 ## Let the R Companion write a step {#companion}
 
 The R Companion is the course add-on in VS Code. Its menu can write the code for many steps.
-What it writes lands in your file and counts as your code, so be ready to explain every line.
+What it writes goes into your file and counts as your code, so be ready to explain every line.
 
 1. In the chunk you are working on, click at the end of the last line before the closing
    three backticks and press **Enter**. Your cursor now sits on a new empty line.

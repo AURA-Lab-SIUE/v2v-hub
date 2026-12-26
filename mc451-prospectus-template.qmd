@@ -38,7 +38,7 @@ This template shows you, section by section, what each part is worth, the questi
 - Each section below gives you its points, the question it answers, what it has to contain, a short list of checks, and a weaker and a stronger version of the same section.
 - **The lengths are a coverage check, not a box to fit inside.** Each length comes with the list of things that section has to contain. If a section comes in short, one of those things is usually missing: add the missing piece rather than more words. Writing more than the suggested length is not penalized.
 - Answer each question in your own words, about your own study. The examples follow one made-up study, restaurant owners' replies to negative Google reviews, so you can watch a single project develop section by section. Your topic and your data source are your own choice.
-- Do not copy this template's questions, checks or instructions into your document. Your document carries your section headings and your answers, nothing else. Instruction text left in a submission cost points on Topic Selection.
+- Do not copy this template's questions, checks, or instructions into your document. Your document has your section headings and your answers, nothing else. Instruction text left in a submission cost points on Topic Selection.
 - Anything in square brackets, such as [Study A, 2022], marks the place where your paper names a real source you annotated. The example study, and anything said about [Study A] or [Study B], is invented for illustration. Do not cite it. The two theories named in the examples are real.
 
 </details>
@@ -46,10 +46,10 @@ This template shows you, section by section, what each part is worth, the questi
 <details class="tmpl-section" id="tmpl-the-three-habits-that-cost-the-most-points-on-topic-selection">
 <summary>The three habits that cost the most points on Topic Selection</summary>
 
-These carry straight into the prospectus, mostly into the questions and the method overview, which are worth 8 of the 25 points together.
+You use these again in the prospectus, mostly into the questions and the method overview, which are worth 8 of the 25 points together.
 
 1. **A question only a person could answer.** Feelings, opinions, ratings and plans need a survey or an interview, and this project collects neither. Your study examines something people already made: a post, a comment, a reply, a video, an ad, a review.
-2. **Only numbers you look up.** Star ratings, view counts, box office and sales figures are welcome, but only beside at least one thing you code yourself. Without one, your codebook has nothing to work on.
+2. **Only numbers you look up.** Star ratings, view counts, box office figures, and sales figures are welcome, but only beside at least one thing you code yourself. Without one, your codebook has nothing to work on.
 3. **A unit nobody could pin down.** "Reviews and replies" is two things. Name the one thing you will code at a time.
 
 </details>
@@ -85,7 +85,7 @@ These carry straight into the prospectus, mostly into the questions and the meth
 
 **Check before you submit:**
 
-- **You can answer it without asking anyone anything.** If the answer depends on what someone feels, thinks or plans, move the question to something they wrote or made.
+- **You can answer it without asking anyone anything.** If the answer depends on what someone feels, thinks, or plans, move the question to something they wrote or made.
 - **It is a question or a prediction, not a claim.** "Owners respond defensively to criticism" is a statement. Rewrite it as a question (RQ1) or as a hypothesis (H1).
 - **A hypothesis links two things you can record and says which way the link runs.** Your theory section supplies the reason for that direction. If you have no reason from a theory, write a research question instead. Neither form scores higher.
 - **It does not claim a cause.** Words like "influence", "impact" and "drive" claim that one thing made another happen, and coding can show only what appears together. Ask what appears, how often, and alongside what.
@@ -165,7 +165,7 @@ These carry straight into the prospectus, mostly into the questions and the meth
 
 **Check before you submit:**
 
-- **Unit of analysis.** Name one thing coded at a time ("one owner reply"), not a list ("reviews, replies and ratings"). If two questions use different units, name each one.
+- **Unit of analysis.** Name one thing coded at a time ("one owner reply"), not a list ("reviews, replies, and ratings"). If two questions use different units, name each one.
 - **At least one thing you code.** At least one variable comes from you reading and sorting your material into categories. Looked-up numbers sit beside it.
 - **A source with a boundary.** Name the platform and a defined set (which accounts, which dates), not "wherever I find them". Record the date you collect, because what a platform shows changes over time.
 - **A rough amount, sized by time.** Budget two to four hours of coding in total. Use the sizing table under [Sampling Plan and Pilot](mc451-assignments.qmd#sampling-plan-and-pilot) on the assignments page and say which row you used. Sample sizes copied from published studies are written at professional scale and are usually far too large for this project.
@@ -173,7 +173,7 @@ These carry straight into the prospectus, mostly into the questions and the meth
 
 > **Weaker:** I will look at Google reviews for restaurants and see how owners respond to them, and compare star ratings to how busy the restaurants are.
 >
-> *Why it is weaker:* there is no unit, no boundary and no amount, and the only comparison is between two numbers looked up rather than coded.
+> *Why it is weaker:* there is no unit, no boundary, and no amount, and the only comparison is between two numbers looked up rather than coded.
 
 > **Stronger:** The unit of analysis is one owner reply to a one-star or two-star Google review. I will collect 150 replies from 25 independent restaurants in one metropolitan area, logging each restaurant's listing and the date I collected it. Short replies sit on the 75-seconds-each row of the sizing table, so 150 replies is about three hours of coding. I will code each reply for its main repair strategy and each review for what it blames (staff, food, price, wait time, other), with the star rating recorded beside them as a looked-up number.
 >
@@ -227,7 +227,7 @@ These carry straight into the prospectus, mostly into the questions and the meth
 > - Data Wrangling in R, Friday, November 13: pilot codes loaded and cleaned in R.
 > - Describing Data in R, Friday, November 20: full set of 150 replies coded; counts of each strategy by what the review blames.
 > - Inferencing Data in R, Friday, December 4: the test of H1.
-> - White Paper, Friday, December 18: this prospectus revised into the introduction, plus method, results and discussion.
+> - White Paper, Friday, December 18: this prospectus revised into the introduction, plus method, results, and discussion.
 >
 > *Why it is stronger:* every line has an assignment, a date and a result you could point to.
 
@@ -238,7 +238,7 @@ These carry straight into the prospectus, mostly into the questions and the meth
 
 - At least 250 words, about one page. Under 250 usually means something a section has to contain is missing: go back through each section's list and find it. Writing more is not penalized; if part of what you wrote belongs to a later assignment, such as the codebook or the sampling plan, move it there.
 - A title, then the six sections, each under its own heading.
-- No template text, instructions or bracketed placeholders left in your document.
+- No template text, instructions, or bracketed placeholders left in your document.
 - One to three questions or hypotheses, each answerable from something you code.
 - Every source named in the gap is one you annotated.
 - Submitted in Blackboard. Committing to GitHub is not submitting.

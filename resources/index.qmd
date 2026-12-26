@@ -111,7 +111,7 @@ Your VS Code course workspace holds your journals, notes, and project files in o
 [Use the template on GitHub](https://github.com/AURA-Lab-SIUE/v2v-workspace){.btn .btn-primary .btn-lg}
 [Setup guide](workspace-setup.qmd){aria-label="Setup guide: Get the course workspace" .btn .btn-secondary}
 
-**What's inside:** `00_Inbox` (quick capture), `01_Journal` (weekly reflections), `02_Literature` (reading notes), `03_Project` (prospectus, codebook, data, drafts), `04_Resources` (attachments), and `_templates` (journal and codebook templates).
+**What's inside:** `00_Inbox` (quick notes), `01_Journal` (weekly reflections), `02_Literature` (reading notes), `03_Project` (prospectus, codebook, data, drafts), `04_Resources` (attachments), and `_templates` (journal and codebook templates).
 
 ---
 
@@ -225,7 +225,7 @@ paper, and publishing it to GitHub Pages, with what each step should print. Save
 
 ## Codebook templates
 
-One template per course, with a heading for every part the rubric grades and a fill-in table you repeat for each variable. Fill it in as it is, or use it as inspiration for your own layout.
+One template per course, with a heading for every part the rubric grades and a fill-in table you repeat for each variable. Fill it in as it is, or use it as a starting point for your own layout.
 
 - [MC 451 template (.qmd)](templates/MC451-codebook-template.qmd)
 - [MC 451 template (.docx)](templates/MC451-codebook-template.docx)
@@ -345,7 +345,7 @@ Ready-to-use templates live in your course workspace under `_templates/`.
 No. *From Vibes to Variables* is free and open access. [Read it online](https://aura-lab.siue.edu/v2v/).
 
 **Q: Can I use RStudio or another editor instead of VS Code?**
-This course standardizes on VS Code so everyone shares one environment and one set of instructions. Learning it deeply is part of the course.
+This course standardizes on VS Code so everyone shares one environment and one set of instructions. Learning it well is part of the course.
 
 **Q: Do I need a separate note-taking app?**
 No. Your notes live as Markdown files in the course workspace. Keeping everything in VS Code is the whole point.

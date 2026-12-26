@@ -44,12 +44,12 @@ Open `README.md` in the file explorer (left sidebar). It explains the folder str
 
 The workspace is pre-organized:
 
-- **00_Inbox** captures ideas quickly.
+- **00_Inbox** holds quick notes and ideas.
 - **01_Journal** holds your weekly reflections (committed to GitHub).
 - **02_Literature** holds reading notes and Zotero annotations.
 - **03_Project** holds your active research work.
 - **04_Resources** holds images, PDFs, and attachments.
-- **_templates** holds reusable templates.
+- **\_templates** holds reusable templates.
 
 Those capitals are part of the folder names. Git treats `01_Journal` and
 `01_journal` as two different folders, so match what you see in the file explorer.
@@ -165,7 +165,7 @@ It will, and your GitHub password will not work. That is not a mistake on your p
 stopped accepting passwords for this in 2021 and wants a token instead.
 
 VS Code handles the whole exchange for you. When the browser window opens, sign in and
-authorise it. It asks once and then never again on that machine.
+authorize it. It asks once and then never again on that machine.
 
 If you would rather do it by hand, or the browser flow loops, generate a personal access
 token at **github.com, Settings, Developer settings, Personal access tokens, Tokens

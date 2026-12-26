@@ -358,7 +358,7 @@ Version 0.7.2 of the AURA Lab R Companion writes the same check for you, from yo
 5. Keep the table name it suggests, or type your own, and press **Enter**.
 6. The next list shows each variable with a `_p1` and a `_p2` column, all ticked. Click **OK** to check them all. If your two pass columns have other names, tick **Choose the two columns myself** instead, then click your pass 1 column and your pass 2 column.
 
-The code lands in your script with a comment above every step, and a message at the bottom right offers **Run it**. It prints percent agreement, every pair of codes, Cohen's kappa, and Krippendorff's alpha for each variable, then the same kappa from the course package's `reliability()` as a check.
+The code goes into your script with a comment above every step, and a message at the bottom right offers **Run it**. It prints percent agreement, every pair of codes, Cohen's kappa, and Krippendorff's alpha for each variable, then the same kappa from the course package's `reliability()` as a check.
 
 **Check:** the numbers match the ones the steps above printed. In the example: agreement 0.85 and 0.9, kappa 0.746 and 0.844, alpha 0.747 and 0.846. The Companion reads every column as text too, so long ids keep their digits.
 

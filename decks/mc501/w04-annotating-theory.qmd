@@ -18,7 +18,7 @@ format:
 - Effect sizes: the number you are really reading for
 - The assigned article, Cohen (1992), and the discussion built on it
 - Four kinds of gap, and the literature map
-- Theory as a lens: paradigms, middle-range theories, and a catalogue
+- Theory as a lens: paradigms, middle-range theories, and a catalog
 - Two lenses on four example chat messages, and what is due before Week 5
 
 ## What Tonight Covers
@@ -30,7 +30,7 @@ format:
 
 ## This Is a Heavy Evening
 
-- Tonight covers two chapters, a statistics primer, and a catalogue of theories
+- Tonight covers two chapters, a statistics primer, and a catalog of theories
 - The middle section involves effect sizes, and it will feel like a math class for about fifteen minutes
 - You are not being asked to derive anything. You are being asked to find a number in somebody else's paper and write it down
 - If the theory half feels abstract, the last slides read four example chat messages through two lenses
@@ -64,7 +64,7 @@ format:
 
 - **It groups** sources by theme rather than by author or date
 - **It names the convergence:** what these studies together have established
-- **It adds nuance:** where they disagree, or where one qualifies another
+- **It adds detail:** where they disagree, or where one qualifies another
 - **It names a shared limitation**, which is usually where your gap lives
 - Worked: survey research converges on livestream viewing being socially motivated, but all of it is self-report, so nobody has checked the behavioral trace
 
@@ -246,7 +246,7 @@ motivated. Three research programs explain that differently:
 - **Appraisal theory** points at individual cognitive evaluation, so you build surveys and experiments measuring individual reaction
 - **Social identity theory** points at group meaning, so you analyze how members talk about the stream and how boundaries get policed
 - The same phenomenon gets different designs, and neither one is wrong
-- You cannot use every lens at once. That produces blur rather than richness
+- You cannot use every lens at once. That produces blur, not depth
 
 ## Three Paradigms
 
@@ -261,15 +261,15 @@ motivated. Three research programs explain that differently:
 ## Grand and Middle-Range Theories
 
 - **Grand theories** explain human behavior across all contexts: Marxism, psychoanalysis, and structuralism
-    - They are intellectually powerful, and too broad to design a study that could disprove them
+    - They explain a lot, and are too broad to design a study that could disprove them
 
 ::: {.define}
 **Middle-range theory:** a theory specific enough to produce hypotheses you can test and general enough to apply beyond a single case. Example: social identity theory, which predicts how fans treat a rival community.
 :::
 
-- Merton named the zone, most communication research lives in it, and every theory in the catalogue ahead is middle-range
+- Merton named the zone, most communication research lives in it, and every theory in the catalog ahead is middle-range
 
-## The Catalogue: Relationships and Groups
+## The Catalog: Relationships and Groups
 
 [Horton & Wohl, 1956; Tajfel & Turner, 1979]{.eyebrow}
 
@@ -281,7 +281,7 @@ motivated. Three research programs explain that differently:
 **Social identity:** the part of a person's sense of self that comes from belonging to a group, which leads people to favor their own group over others. Example: regulars policing who belongs through the channel's own emotes and slang.
 :::
 
-## The Catalogue: Agendas and Frames
+## The Catalog: Agendas and Frames
 
 [McCombs & Shaw, 1972; Goffman, 1974; Entman, 1993]{.eyebrow}
 
@@ -293,7 +293,7 @@ motivated. Three research programs explain that differently:
 **Framing:** selecting some aspects of an issue and making them more prominent, which steers how an audience interprets and judges it. Example: how streamers title their own broadcasts.
 :::
 
-## The Catalogue: Audiences and Exposure
+## The Catalog: Audiences and Exposure
 
 [Katz, Blumler, & Gurevitch, 1973; Gerbner & Gross, 1976]{.eyebrow}
 

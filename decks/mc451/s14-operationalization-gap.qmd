@@ -124,7 +124,7 @@ The conceptual half is clear about the idea, and **not yet a recipe**.
 
 - It says exactly what a coder does
     - Detailed enough for a stranger to measure the same thing
-    - The at-mention, second-person and reply rules are it
+    - The at-mention, second-person, and reply rules are it
 - Conceptual tells you what the variable is for
 - Operational tells you what counts as evidence
 

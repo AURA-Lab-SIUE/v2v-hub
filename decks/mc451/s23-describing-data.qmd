@@ -614,7 +614,7 @@ An unannounced cap is a quiet distortion. Label the axis with the cap, as `labs(
     - Most Twitch chat messages are brief: a word or an emote
 - A minority of long messages stretches the range
 
-The skew is the most important thing the figure reveals, and no single summary number can show it.
+The skew is the most important thing the figure shows, and no single summary number can tell you that.
 
 ## Summarize Each Group
 

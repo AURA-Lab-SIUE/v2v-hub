@@ -23,7 +23,7 @@ The terminal lists the columns of `chat` (35,267 rows) and `streams` (32,276 row
 
 If pressing **Run Cell** (the words just above a code cell, on the left) opens a box titled **Run R code**, press **Esc**. No R is open yet. Do not pick **New R Interactive window** or **Create R terminal**. Instead, open the Command Palette, type `AURA: Open an R terminal`, and press **Enter**. Wait for the `>` at the bottom. Then press **Run Cell** on the first cell in the file, and on each cell after it, because a new R has none of your tables.
 
-If your code lands in a terminal named **powershell** (**zsh** on a Mac), it did not run in R, and your R Companion is older than 0.7.7. Select the Extensions icon in the bar at the far left of VS Code, select **AURA Lab R Companion**, and select **Update**. Then run your code again.
+If your code goes to a terminal named **powershell** (**zsh** on a Mac), it did not run in R, and your R Companion is older than 0.7.7. Select the Extensions icon in the bar at the far left of VS Code, select **AURA Lab R Companion**, and select **Update**. Then run your code again.
 
 If the terminal prints a message that starts with `vscode-R could not prepare optional jdv`, or lines that end with `was built under R version` and a number, nothing is wrong. Your code still ran.
 

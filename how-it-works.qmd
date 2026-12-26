@@ -4,7 +4,7 @@ title: "How This Ecosystem Works"
 
 ## Four Tools, One Workflow
 
-This course uses four connected tools. Each one has a specific job, and they all live inside VS Code or link out from it. Here is where to go for what.
+This course uses four connected tools. Each one has its own job. You open them all in VS Code or in your browser. Here is where to go for what.
 
 ---
 
@@ -35,7 +35,7 @@ This course uses four connected tools. Each one has a specific job, and they all
 :::{.callout-note}
 ## Copilot is a helper, not a fifth tool
 
-If you enable [GitHub Education Copilot](resources/copilot-setup.qmd), it suggests code inside VS Code as you type. Treat it as an autocomplete you supervise, not another platform to manage. You are responsible for understanding every line you keep.
+If you enable [GitHub Education Copilot](resources/copilot-setup.qmd), it suggests code inside VS Code as you type. Treat it as an autocomplete you check. You are responsible for understanding every line you keep.
 :::
 
 :::{.callout-note}
