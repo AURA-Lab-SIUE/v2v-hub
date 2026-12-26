@@ -57,7 +57,7 @@ The code appears where your cursor was, with a comment above each step, as in th
 below. The chunk now holds that step twice: the finished lines the menu wrote and the unfinished
 lines with `___`. Delete the unfinished lines.
 
-![](../../guides/mc451/img/write-r-code-load.png){fig-alt="The VS Code editor after the R Companion wrote a block of code. Each step has a comment line above it, then the code: library(tidyverse), library(v2v), chat <- twitch_chat(), streams <- twitch_streams(), glimpse(chat), and glimpse(streams)."}
+![](../../guides/mc451/img/write-r-code-load.png){fig-alt="The VS Code editor after the R Companion wrote a block of code. Each step has a comment line above it, then the code: library(tidyverse), library(v2v), options(scipen = 10), chat <- twitch_chat(), streams <- twitch_streams(), glimpse(chat), and glimpse(streams)."}
 
 ## When R prints an error {#errors}
 

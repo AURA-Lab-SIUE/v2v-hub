@@ -117,30 +117,30 @@ chat %>%
 
 ## filter() Keeps Rows
 
-[What the filter() command printed on the course chat data]{.eyebrow}
+[What the filter() command printed on the course chat data, with account names replaced]{.eyebrow}
 
 ::: {.wrap-output}
 ```
 # A tibble: 1,000 × 5
        id channel sender                   message          date
     <int> <chr>   <chr>                    <chr>           <dbl>
- 1 128884 bobross jumpyfishv2              @Greninja110… 1.54e12
- 2 182383 bobross kristofficer             BIG TREE      1.54e12
- 3 218480 bobross iwashungrysoi            Confirm the … 1.54e12
- 4 250890 bobross mikestirner              @xyParadox l… 1.54e12
- 5 400336 bobross drdoktor45               Hi Bob Kappa… 1.54e12
- 6 400796 bobross larsmybars               Biob Montage  1.54e12
- 7 433887 bobross diabloawesome            @marcinenn Y… 1.54e12
- 8 530097 bobross pearlvision              Mountains on… 1.54e12
- 9 542075 bobross caladuravaleriani_forgov Yes MrAndyP   1.54e12
-10 549597 bobross veronica_sawyer          szeves dead … 1.54e12
+ 1 128884 bobross viewer_13                @viewer_28 …  1.54e12
+ 2 182383 bobross viewer_20                BIG TREE      1.54e12
+ 3 218480 bobross viewer_21                Confirm the … 1.54e12
+ 4 250890 bobross viewer_15                @viewer_29 l… 1.54e12
+ 5 400336 bobross viewer_22                Hi Bob Kappa… 1.54e12
+ 6 400796 bobross viewer_23                Biob Montage  1.54e12
+ 7 433887 bobross viewer_24                @viewer_30 Y… 1.54e12
+ 8 530097 bobross viewer_25                Mountains on… 1.54e12
+ 9 542075 bobross viewer_26                Yes viewer_32 1.54e12
+10 549597 bobross viewer_27                szeves dead … 1.54e12
 # ℹ 990 more rows
 ```
 :::
 
 ## select() Keeps Columns
 
-[What the select() command printed on the course chat data]{.eyebrow}
+[What the select() command printed on the course chat data, with account names replaced]{.eyebrow}
 
 ```{=html}
 <style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
@@ -151,16 +151,16 @@ chat %>%
 # A tibble: 35,267 × 3
    channel     sender            message
    <chr>       <chr>             <chr>
- 1 sodapoppin  madzee            "???????????????????????"
- 2 xqcow       prometheanow      "TriEasy Clap TriEasy Clap Tri…
- 3 forsen      spectre155        "cmonBruh"
- 4 sodapoppin  itsjer            "sodaTHINKING"
- 5 xqcow       laserfruit        "@xQcOW PLAY JACKBOX PARTY GAM…
- 6 forsen      mojito_is_amazing "POSTURE monkaS \U0001f449 \U0…
- 7 sodapoppin  planetjuke420     "Pepega"
- 8 giantwaffle akswitch          "EZ Clap"
- 9 xqcow       unhuman           "PogU"
-10 sodapoppin  azurify           "DuckerZ"
+ 1 sodapoppin  viewer_1          "???????????????????????"
+ 2 xqcow       viewer_2          "TriEasy Clap TriEasy Clap Tri…
+ 3 forsen      viewer_3          "cmonBruh"
+ 4 sodapoppin  viewer_4          "sodaTHINKING"
+ 5 xqcow       viewer_5          "@xQcOW PLAY JACKBOX PARTY GAM…
+ 6 forsen      viewer_6          "POSTURE monkaS \U0001f449 \U0…
+ 7 sodapoppin  viewer_7          "Pepega"
+ 8 giantwaffle viewer_8          "EZ Clap"
+ 9 xqcow       viewer_9          "PogU"
+10 sodapoppin  viewer_10         "DuckerZ"
 # ℹ 35,257 more rows
 ```
 :::
@@ -537,8 +537,8 @@ $ viewer_band    <fct> large, medium, medium, …
 
 ## Never Overwrite Raw Data
 
-- Keep what you collected in `data/raw/` exactly as it arrived; never edit it or save over it
-    - Your script reads from it and writes new files, such as `data/twitch_analysis.RDS`, never back into it
+- Keep the files you collected in your `data` folder exactly as they arrived; never edit them or save over them
+    - Your script reads from them and writes new files, such as `data/twitch_analysis.RDS`, never back into them
 - That separation lets you rebuild everything from unchanged raw data
     - Overwriting the raw data breaks that guarantee, and it cannot be undone
 - Test it: render the worksheet with **Quarto: Preview** ([Render a Quarto Document](https://aura-lab.siue.edu/v2v-hub/guides/mc501/11-render-a-quarto-document.html)), which runs every chunk from the top in a fresh R session

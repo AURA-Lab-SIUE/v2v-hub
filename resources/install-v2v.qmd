@@ -3,9 +3,7 @@ title: "Installing the v2v Package"
 ---
 
 :::{.phase-header}
-# Installing the `v2v` package
-
-**The course package does not come from the usual place, so the usual command does not work.**
+[]{#installing-the-v2v-package}**The course package does not come from the usual place, so the usual command does not work.**
 :::
 
 Most R packages install from CRAN, the official archive, with `install.packages()`. The
@@ -190,7 +188,7 @@ code it stands for. The course teaches that plain code, not the shortcuts.
 (`scale_colour_v2v_c()`, `scale_fill_v2v_c()`) for continuous values such as message
 length. American spellings (`scale_color_v2v()`) work identically.
 
-**White Paper scaffolding.** `new_portfolio()` and `deploy_portfolio()`.
+**Publishing your White Paper.** `deploy_portfolio()`. (`new_portfolio()`, from Chapter 9 of the book, makes a blank paper folder; this course uses the [White Paper template](index.qmd#white-paper-templates).)
 
 **A troubleshooting page** for the errors this dataset produces most often:
 

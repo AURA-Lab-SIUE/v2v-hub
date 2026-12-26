@@ -212,8 +212,10 @@ sentences for the client on what it means for H2. Say the size of the difference
 
 ### Task 3.3: Power for this focal test (MC 501)
 
-What difference could thirty messages have detected? Put in your own group sizes and leave `d`
-out: `pwr` solves for it.
+What difference could thirty messages have detected? In the first call, put in your own group
+sizes and leave `d` out: `pwr` solves for it. In the second call, fill in `d`: a number you
+choose, the smallest difference that would matter to the client. Do not copy the `d` from Task
+3.2, because thirty messages are too few to plan with.
 
 ```{r}
 #| label: power
@@ -221,13 +223,13 @@ pwr::pwr.t2n.test(n1 = ___, n2 = ___,      # your two group sizes from Task 3.1
                   sig.level = .05,
                   power = .80)                   # the usual target: an 80% chance of detecting it
 
-pwr::pwr.t.test(d = 0.52,                        # the d you observed
+pwr::pwr.t.test(d = ___,                         # the smallest d that would matter to the client
                 sig.level = .05,
                 power = .80)                     # n is the messages needed in EACH group
 ```
 
-**What you should see,** with 17 and 13: `d = 1.069343`. Then `n = 59.03` per group for the d of
-0.52.
+**What you should see,** with 17 and 13: `d = 1.069343`. Then an `n` per group for the d you chose:
+a d of 0.5 gives `n = 63.77`.
 [Help with Task 3.3](https://aura-lab.siue.edu/v2v-hub/resources/help/inferencing-data.html#task-3-3)
 
 **Write:** what effect this sample could detect, and what that means for the null result in
@@ -262,12 +264,16 @@ which is `0.004` when rounded.
 #| label: anova-501
 oneway.test(outcome ~ group3, data = analysis)   # Welch's ANOVA
 omega_squared(fit_anova)
-TukeyHSD(fit_anova)
+TukeyHSD(fit_anova)                              # which bands differ, if spreads are equal
+pairwise.t.test(analysis$outcome,                # the same pairs, when spreads are not equal
+                analysis$group3,
+                pool.sd = FALSE)
 ```
 
 **What you should see:** Welch's `F = 109.83`, `p-value < 2.2e-16`; `Omega2` `3.68e-03`, which
 is `0.004` when rounded; and under Tukey, `large-small` `diff` `-10.75`, `large-medium` `diff`
-`-11.38`, and `medium-small` `diff` `0.63`.
+`-11.38`, and `medium-small` `diff` `0.63`. The last test prints one p for each pair: `0.41` for
+medium and small, and `<2e-16` for the other two. If the last two tests disagree, report the last one.
 [Help with Task 4.2](https://aura-lab.siue.edu/v2v-hub/resources/help/inferencing-data.html#task-4-2)
 
 **Write:** the APA report of Test 3 (F, both dfs, p, N, eta-squared), then two to three

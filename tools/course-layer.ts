@@ -18,7 +18,9 @@
 //      the section (Pagefind reads ids on headings only);
 //   6. the week-by-week list on each course home (mc451/index.html, mc501/index.html), built from
 //      the rendered syllabus schedule, the lab-weeks table, the slides index, and the self-checks,
-//      so the syllabus stays the one place the schedule is written.
+//      so the syllabus stays the one place the schedule is written. "This week" changes on the
+//      day after the course's work is due (TURNS_ON), so a due date still shows the work due;
+//   7. a skip link, a named site menu, and row headers (see access() below).
 // Then it builds the search index: npx pagefind (version pinned below) on the whole folder.
 //
 // Idempotent: a page that already carries <meta name="v2v-layer"> is left alone, so a partial
@@ -41,6 +43,7 @@ interface Info {
   bar: boolean;
   deck: boolean;
   current?: string; // which course-bar item is this page
+  term?: string; // an archived page of a past term ("Fall 2026"): its own bar, and never searched
 }
 
 const BOTH = ["MC 451", "MC 501"];
@@ -71,6 +74,11 @@ function classify(rel: string, s: string): Info {
   if ((m = rel.match(/^(mc451|mc501)\/index\.html$/))) {
     const c = m[1] as Course;
     return { ...base, course: c, courses: [NAME[c]], kind: "Course page", crumbs: [[NAME[c], null]], title: `${NAME[c]} course home`, current: "week" };
+  }
+  if ((m = rel.match(/^archive\/([a-z]+)-(\d{4})\/(mc451|mc501)-.+\.html$/))) {
+    const c = m[3] as Course;
+    const term = `${m[1][0].toUpperCase()}${m[1].slice(1)} ${m[2]}`;
+    return { ...base, course: c, courses: [NAME[c]], kind: "Archive", crumbs: [], title: h1, term };
   }
   if (rel === "syllabus.html" || rel === "mc501-syllabus.html") {
     const c: Course = rel === "syllabus.html" ? "mc451" : "mc501";
@@ -179,6 +187,13 @@ function bar(p: string, which: Course | "none", current: string | undefined, sha
     searchForm(p, which, which === "mc427" ? null : which) + `</div></nav>`;
 }
 
+// An archived page swaps the course bar for one that stays on screen, so a link into the middle of
+// the page still shows which term it is from.
+function archiveBar(p: string, c: Course, term: string): string {
+  return `<aside class="v2v-archivebar" aria-label="${term} archive"><p><strong>${term} archive.</strong> ` +
+    `<a href="${p}${c}-assignments.html">Current ${NAME[c]} assignments</a></p></aside>`;
+}
+
 function crumbsHtml(p: string, crumbs: Crumb[]): string {
   if (!crumbs.length) return "";
   return `<nav class="v2v-crumbs" aria-label="Breadcrumb"><ol>` + crumbs.map(([l, h]) =>
@@ -201,12 +216,30 @@ function tags(info: Info, s: string): string {
     `<span hidden data-pagefind-filter="kind">${info.kind}</span>`;
 }
 
+// Keyboard and screen reader repairs to Quarto's page frame (2026-12-24):
+//   - a "Skip to main content" link, the first Tab stop (styled by .skip-to-content);
+//   - the site menu gets a name, and its phone button is a button again: Quarto gives it
+//     role="menu", so a screen reader announced a menu and never said open or closed (WCAG 4.1.2);
+//   - a table in a ::: {.row-headers} block, label on the left and answer on the right, has its
+//     bold first cells marked as row headers (WCAG 1.3.1). Markdown tables cannot say so.
+function access(s: string): string {
+  let out = s;
+  if (/<main[^>]*id="quarto-document-content"/.test(out)) {
+    out = out.replace(/<body[^>]*>/, (m) =>
+      `${m}\n<a class="skip-to-content" href="#quarto-document-content">Skip to main content</a>`);
+  }
+  out = out.replace(/<nav class="navbar /, '<nav aria-label="Site" class="navbar ')
+    .replace(/(<button class="navbar-toggler"[^>]*?) role="menu"/, "$1");
+  return out.replace(/<div class="row-headers">[\s\S]*?<\/table>/g, (t) =>
+    t.replace(/(<tr[^>]*>\s*)<td([^>]*)>(<strong>[\s\S]*?<\/strong>)<\/td>/g, '$1<th scope="row"$2>$3</th>'));
+}
+
 function layer(rel: string, s: string): string {
   if (s.includes(MARK)) return s;
   const info = classify(rel, s);
   const depth = rel.split("/").length - 1;
   const p = "../".repeat(depth);
-  let out = s.replace("</head>", `${MARK}\n</head>`);
+  let out = s.replace("</head>", `${MARK}\n${info.term ? '<meta name="robots" content="noindex">\n' : ""}</head>`);
   if (info.title !== undefined) {
     out = out.replace(/<title>[^<]*<\/title>/, `<title>${esc(info.title)} – V2V Hub</title>`);
   }
@@ -216,13 +249,15 @@ function layer(rel: string, s: string): string {
       `<div class="reveal"${a} data-pagefind-body data-pagefind-weight="0.3">${tags(info, s)}`);
   }
   if (info.bar) {
-    const bars = info.course
+    const bars = info.term && info.course
+      ? archiveBar(p, info.course, info.term)
+      : info.course
       ? bar(p, info.course, info.current, false)
       : bar(p, "none", info.current, true) + bar(p, "mc451", info.current, true) + bar(p, "mc501", info.current, true);
     out = out.replace(/(<header id="quarto-header"[\s\S]*?<\/header>)/, `$1\n${bars}`);
   }
   const main = /<main([^>]*)>/;
-  const searchable = rel !== "search.html";
+  const searchable = rel !== "search.html" && !info.term;
   out = out.replace(main, (_m, a) =>
     `<main${a}${searchable ? " data-pagefind-body" : ""}>${crumbsHtml(p, info.crumbs)}${searchable ? tags(info, s) : ""}`);
   const steps = stepsHtml(out);
@@ -230,7 +265,7 @@ function layer(rel: string, s: string): string {
   // Section ids onto headings (moved, not copied: an id appears once).
   out = out.replace(/<section id="([^"]+)"([^>]*)>(\s*)<h([1-6])(?![^>]*\sid=)([^>]*)>/g,
     (_m, id, rest, ws, n, h) => `<section${rest}>${ws}<h${n} id="${id}"${h}>`);
-  return out;
+  return access(out);
 }
 
 // ---------- course homes: the weeks ----------
@@ -246,12 +281,16 @@ function tables(s: string): { head: string[]; rows: string[][] }[] {
   return out;
 }
 const MON: Record<string, number> = { Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5, Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11 };
-function monday(dates: string, year: number): string {
+// The day each course's page moves to the next week, in days after Monday. MC 451 work is due on
+// Fridays, so its week starts on Monday. MC 501 work is due at 11:59 PM on the Monday after class,
+// so its week starts on Tuesday. Finals Week starts on Monday in both: no work is due that day.
+const TURNS_ON: Record<"mc451" | "mc501", number> = { mc451: 0, mc501: 1 };
+function weekStart(dates: string, year: number, turnsOn: number): Date | null {
   const m = text(dates).match(/^([A-Z][a-z]{2})\s+(\d{1,2})/);
-  if (!m) return "";
+  if (!m) return null;
   const d = new Date(Date.UTC(year, MON[m[1]], +m[2]));
-  d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
-  return d.toISOString().slice(0, 10);
+  d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7) + turnsOn);
+  return d;
 }
 function relink(cell: string, fromRoot: string): string {
   // Cells come from root-level pages; the course home sits one folder down.
@@ -290,14 +329,15 @@ async function weeks(course: "mc451" | "mc501"): Promise<string> {
   for (const r of reading?.rows ?? []) readBy[text(r[0])] = `${r[1]} ${relink(r[2], "")}`;
   const year = 2026;
   const blocks: string[] = [];
+  let before = ""; // the week before's Due cell and week number, for a break week
   for (const r of sched.rows) {
     const wk = text(r[0]);
     if (!/^\d+$/.test(wk)) continue;
     const dl: string[] = [];
     const slot = (label: string, html: string) => { if (text(html)) dl.push(`<dt>${label}</dt><dd>${html}</dd>`); };
-    let dates: string;
+    const dates = text(r[1]);
+    const start = weekStart(dates, year, /\bfinals week\b/i.test(text(r[2])) ? 0 : TURNS_ON[course]);
     if (course === "mc451") {
-      dates = text(r[1]);
       for (const [day, cell] of [["Tuesday", r[2]], ["Thursday", r[3]]] as const) {
         const sess = text(cell).match(/^S(\d+)/);
         const deck = sess && deckBy[`S${sess[1]}`];
@@ -306,18 +346,25 @@ async function weeks(course: "mc451" | "mc501"): Promise<string> {
       if (labBy[wk]) { slot("Watch before Thursday", labBy[wk][0]); slot("Guides", labBy[wk][1]); }
       slot("Due", relink(r[4] ?? "", ""));
     } else {
-      dates = text(r[1]);
       const deck = deckBy[`Week ${wk}`];
       slot("Wednesday", relink(r[2], "") + (deck ? ` <a href="${deck}">Slides for Week ${wk}</a>` : ""));
       if (readBy[wk]) slot("Reading", readBy[wk]);
       if (labBy[wk]) { slot("Watch for the lab time", labBy[wk][0]); slot("Guides", labBy[wk][1]); }
-      slot("Due", relink(r[3] ?? "", ""));
+      // Work from the class before a break is due on the Monday that ends the break week, so the
+      // break week names it too.
+      const due = relink(r[3] ?? "", "");
+      if (!text(due) && before && start && /\bno class\b/i.test(text(r[2]))) {
+        const end = new Date(start);
+        end.setUTCDate(end.getUTCDate() + 6);
+        const day = end.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", timeZone: "UTC" });
+        slot("Due", `${before}, by ${day}`);
+      } else slot("Due", due);
+      before = text(due) ? `${due} from Week ${wk}` : "";
     }
     if (await exists(`${OUT}/self-checks/${course}-week${wk}.html`)) {
       slot("Self-check", `<a href="../self-checks/${course}-week${wk}.html">Week ${wk} Self-Check</a>`);
     }
-    const mon = monday(dates, year);
-    blocks.push(`<details class="v2v-week" id="week-${wk}" data-monday="${mon}">` +
+    blocks.push(`<details class="v2v-week" id="week-${wk}" data-start="${start?.toISOString().slice(0, 10) ?? ""}">` +
       `<summary><span class="v2v-week-name">Week ${wk}</span> <span class="v2v-week-dates">${esc(dates)}</span></summary>` +
       `<dl>${dl.join("")}</dl></details>`);
   }
@@ -325,17 +372,18 @@ async function weeks(course: "mc451" | "mc501"): Promise<string> {
 }
 
 const THIS_WEEK_JS = `<script>
-/* this-week-2026-11-14: open the current week and copy it into "This week". With scripting
+/* this-week-2026-12-24: open the current week and copy it into "This week". With scripting
    off, every week stays in the list below and the box says so. */
 (function(){
-  var weeks = [].slice.call(document.querySelectorAll('details.v2v-week[data-monday]'));
+  var weeks = [].slice.call(document.querySelectorAll('details.v2v-week[data-start]'));
   var box = document.getElementById('v2v-this-week');
   if (!weeks.length || !box) return;
   var now = new Date(); var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  function start(w){ var p = w.getAttribute('data-monday').split('-'); return new Date(+p[0], +p[1]-1, +p[2]); }
+  function start(w){ var p = w.getAttribute('data-start').split('-'); return new Date(+p[0], +p[1]-1, +p[2]); }
   var pick = null, note = '';
   for (var i = 0; i < weeks.length; i++) {
     var s = start(weeks[i]), e = new Date(s); e.setDate(e.getDate() + 7);
+    if (weeks[i + 1] && start(weeks[i + 1]) < e) e = start(weeks[i + 1]);
     if (today >= s && today < e) { pick = weeks[i]; break; }
     if (today < s) { pick = weeks[i]; note = 'The next week of class:'; break; }
   }
@@ -363,7 +411,7 @@ async function courseHome(course: "mc451" | "mc501"): Promise<void> {
   const list = await weeks(course);
   if (list.includes("<div")) throw new Error("course-layer: a week cell holds a <div>; the placeholder rule needs a change");
   const out = s.replace(slot, () => `<div id="v2v-weeks" data-course="${course}">${list}</div>`)
-    .replace("</body>", () => `${s.includes("this-week-2026-11-14") ? "" : THIS_WEEK_JS}
+    .replace("</body>", () => `${s.includes("this-week-2026-12-24") ? "" : THIS_WEEK_JS}
 </body>`);
   await Deno.writeTextFile(path, out);
   console.log(`course-layer: ${NAME[course]} weeks: ${(list.match(/class="v2v-week"/g) ?? []).length}`);

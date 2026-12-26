@@ -49,7 +49,7 @@ Key terms from this workbook, defined in plain English.
 : A number that describes the "size" of your statistical test. For a chi-square test on a contingency table, df = (number of rows - 1) × (number of columns - 1).
 
 **Effect Size**
-: A measure of how *strong* a relationship is, separate from whether it's statistically significant. A relationship can be real but tiny, or real and large. Cramér's V is one effect size measure.
+: A measure of how *strong* a relationship is, separate from whether it's statistically significant. A relationship can be statistically significant and tiny, or significant and large. Cramér's V is one effect size measure.
 
 **Factor**
 : R's data type for categorical variables. A factor stores both the values and their labels (called "levels"). Setting your categorical columns as factors ensures R treats them correctly in charts and tests.
@@ -88,7 +88,7 @@ Key terms from this workbook, defined in plain English.
 : A number showing how much a specific cell in a contingency table deviates from what you'd expect under the null hypothesis. Values above +2 or below -2 indicate cells that are notably different from expected; these are the combinations "driving" your chi-square result.
 
 **Statistical Significance**
-: A result is "statistically significant" when the p-value falls below a chosen threshold (usually .05). It means the pattern in the data is unlikely to have occurred by chance alone. It does NOT mean the finding is important, meaningful, or large.
+: A result is "statistically significant" when the p-value falls below a chosen threshold (usually .05). It means the pattern would be surprising if there were nothing going on. It does NOT mean the finding is important, meaningful, or large.
 
 **Tidyverse**
 : A collection of R packages (`dplyr`, `ggplot2`, `tidyr`, `readr`, `stringr`, etc.) that share a consistent design philosophy and work well together. The main toolkit for data wrangling and visualization in this course.

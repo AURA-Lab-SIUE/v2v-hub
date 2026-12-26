@@ -96,7 +96,10 @@ Add `--no-render` to check a `docs/` folder you have already rendered. The check
 
 - the site is over **150 MB** in total, or any single file is over **4 MB**;
 - a slide deck loads anything from the network, so it would not open offline in the classroom;
-- a slide deck is missing an AURA font (Archivo, Newsreader, Spline Sans Mono) or still carries the unused Source Sans Pro faces.
+- a slide deck is missing an AURA font (Archivo, Newsreader, Spline Sans Mono) or still carries the unused Source Sans Pro faces;
+- a link inside the site opens nothing: the page, file, section, or slide is not there, or its name has other capital letters.
+
+Links to other sites are listed as warnings and never stop a publish. To check only the links, run `quarto run tools/link-check.js`, with `--outside` for the other sites too; the first run downloads [lychee](https://github.com/lycheeverse/lychee) (7 MB).
 
 Every pull request runs the same check on GitHub (`.github/workflows/pr-check.yml`), and the deploy workflow runs it again before uploading, so a pull request that fails it should not be merged. The budgets and the reasons for them are at the top of `tools/predeploy-check.ts`; change a budget there, deliberately, with the reason beside it.
 

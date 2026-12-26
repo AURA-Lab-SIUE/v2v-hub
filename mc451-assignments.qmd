@@ -3,9 +3,7 @@ title: "MC 451 Assignments"
 ---
 
 :::{.phase-header}
-# MC 451 Assignments
-
-**Every assignment in this course, grouped by phase, with what it asks for and when it is due.**
+[]{#mc-451-assignments}**Every assignment in this course, grouped by phase, with what it asks for and when it is due.**
 
 Each assignment shows a short description. Open the section under it for what to submit and the printable rubric, which lists what to include, how long, and what earns full credit.
 :::
@@ -53,7 +51,7 @@ Submit when your work is ready to be graded. If you upload the wrong file, submi
 
 ## Phase I: The Journalist {#phase-i-the-journalist}
 
-*Foundation.* The habit that runs the whole term. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/01_journalist/?edition=mc451)
+*Foundation.* The habit that runs the whole term. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/01_journalist/?edition=mc451){aria-label="Phase page: The Journalist"}
 
 ### Weekly reading journal {#weekly-reading-journal}
 
@@ -95,7 +93,7 @@ There is **no Week 14**, because of Thanksgiving.
 
 ## Phase II: The Architect {#phase-ii-the-architect}
 
-*Planning.* Get the tools working and the project pointed at something answerable. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/02_architect/?edition=mc451)
+*Planning.* Get the tools working and the project pointed at something answerable. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/02_architect/?edition=mc451){aria-label="Phase page: The Architect"}
 
 ### Syllabus Contract {#syllabus-contract}
 
@@ -164,7 +162,7 @@ Submit it as a PDF.
 
 ## Phase III: The Builder {#phase-iii-the-builder}
 
-*Operationalization.* Turn concepts into an instrument a stranger could apply. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/03_builder/?edition=mc451)
+*Operationalization.* Turn concepts into an instrument a stranger could apply. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/03_builder/?edition=mc451){aria-label="Phase page: The Builder"}
 
 ### CITI Ethics Certification {#citi-ethics-certification}
 
@@ -202,7 +200,7 @@ Find and annotate one peer-reviewed research article related to your topic, then
 <details class="syl-policy">
 <summary>Full requirements</summary>
 
-**Worked example:** [Annotated manuscript example (PDF)](resources/annotation-example.pdf).
+**Worked example:** [Nuhn et al. (2025)](https://doi.org/10.1080/10410236.2024.2411098), a content analysis of TikTok workout videos. The link opens the article at its publisher. The annotated copy is in Blackboard, with this assignment.
 
 **What you submit:** one PDF of the article carrying your highlights and comments, plus a one-page document holding items 2 through 8 below. Two files packed into one ZIP file, or one file if your annotations and notes are in the same PDF.
 
@@ -368,7 +366,7 @@ Build the instrument, and write down what watching taught you. The qualitative r
 
 **Second example:** [the VR codebook](examples/vr-codebook/mc451-vr-codebook-walkthrough.html), a real published study with its downloads.
 
-**Template:** [Codebook and Qualitative Memo template (Quarto .qmd)](resources/templates/MC451-codebook-template.qmd) or [the same template (Word .docx)](resources/templates/MC451-codebook-template.docx). Use it directly as your `codebook/codebook.qmd` or as inspiration for your own layout.
+**Template:** [Codebook and Qualitative Memo template (Quarto .qmd)](resources/templates/MC451-codebook-template.qmd) or [the same template (Word .docx)](resources/templates/MC451-codebook-template.docx). Fill it in as it is, or use it as inspiration for your own layout.
 
 </details>
 
@@ -401,7 +399,7 @@ Decide what you will code, then prove the codebook survives contact with it. The
 
 ## Phase IV: The Analyst {#phase-iv-the-analyst}
 
-*Execution.* Draw the sample, wrangle the data, and describe what is there. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/04_analyst/?edition=mc451)
+*Execution.* Draw the sample, wrangle the data, and describe what is there. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/04_analyst/?edition=mc451){aria-label="Phase page: The Analyst"}
 
 ### Data Wrangling in R {#data-wrangling-in-r}
 
@@ -440,7 +438,7 @@ Decide what you will code, then prove the codebook survives contact with it. The
 
 **Your job.** Say what is in the data before you test anything.
 
-**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc451/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
+**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc451/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Viewers' account names in it are replaced with labels such as `viewer_1`; every count stays the same. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
 
 <details class="syl-policy">
 <summary>What to submit, and the rubric</summary>
@@ -471,7 +469,7 @@ Decide what you will code, then prove the codebook survives contact with it. The
 
 **Your job.** Test four relationships, one per test, and report how big each is.
 
-**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc451/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
+**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc451/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Viewers' account names in it are replaced with labels such as `viewer_1`; every count stays the same. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
 
 <details class="syl-policy">
 <summary>What to submit, and the rubric</summary>
@@ -498,7 +496,7 @@ Decide what you will code, then prove the codebook survives contact with it. The
 
 ## Phase V: The Publisher {#phase-v-the-publisher}
 
-*Inference and Publication.* Test the relationship and publish the result. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/05_publisher/?edition=mc451)
+*Inference and Publication.* Test the relationship and publish the result. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/05_publisher/?edition=mc451){aria-label="Phase page: The Publisher"}
 
 ### White Paper {#white-paper}
 
@@ -506,7 +504,7 @@ Decide what you will code, then prove the codebook survives contact with it. The
 
 The final deliverable: your study written up in IMRaD, reporting the quantitative results from your coded sample along with the qualitative themes from the close reading that built your codebook, rendered to PDF and published to the web.
 
-**Dated step, Friday, December 4, 11:59 PM:** push your full coded dataset to your project repository. Your Methods reports stability from your pilot re-code; there is no second re-code. Nothing about your analysis is due that day.
+**Dated step, Friday, December 4, 11:59 PM:** push your full coded dataset to your project repository. Your Methods reports stability from your pilot re-code; you do not re-code the full sample. Nothing about your analysis is due that day.
 
 **Example:** [the No Man's Sky White Paper](https://aura-lab-siue.github.io/no-mans-sky-white-paper/), a finished paper built from the White Paper template and published the same way yours will be. Compare your own render against it: the website, [its PDF](https://aura-lab-siue.github.io/no-mans-sky-white-paper/white-paper.pdf), and the numbered tables and figures. It was built from the MC 501 template, which has the same files as yours and renders the same way; some section headings differ, so follow your own template's headings. Its [project repository](https://github.com/AURA-Lab-SIUE/no-mans-sky-white-paper) shows the files behind it.
 
@@ -525,7 +523,7 @@ The final deliverable: your study written up in IMRaD, reporting the quantitativ
 
 **Rubric:** [White Paper rubric (PDF)](resources/rubrics/MC451-rubric-white-paper.pdf). It lists what each section carries, the source and citation requirements, and the points for each.
 
-**Template:** [white-paper-mc451.zip](starters/white-paper-mc451.zip), your White Paper as a set of files, one for each rubric row, with a note in each on what goes there. Unzip it into your workspace's top folder; Step 2 of the worksheet below walks each click.
+**Template:** [white-paper-mc451.zip](starters/white-paper-mc451.zip), your White Paper as a set of files, one for each rubric row, with a note in each on what goes there. You set it up in Chapter 9; Step 2 of the worksheet below checks that it is there.
 
 **Worksheet:** [14-publishing-your-paper.qmd](starters/14-publishing-your-paper.qmd){download="14-publishing-your-paper.qmd"}, run in class, takes your project from Results to a live site.
 

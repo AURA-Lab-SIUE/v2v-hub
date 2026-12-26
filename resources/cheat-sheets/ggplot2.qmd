@@ -59,26 +59,31 @@ ggplot(by_type, aes(x = channel_type, y = mean_len, fill = channel_type)) +
 
 Counts the rows in each group and draws a bar that tall. With `position = "fill"` each bar is
 scaled to 100%, so you compare shares, not counts. A percent axis comes from
-`scale_y_continuous(labels = scales::percent_format())`.
+`scale_y_continuous(labels = scales::percent_format())`. `geom_label()` prints each group's name inside
+its part, so nobody has to match colors to a legend; `show.legend = FALSE` leaves the legend out.
 
 ```
 analysis %>%
   filter(!is.na(channel_type)) %>%
   ggplot(aes(x = viewer_band, fill = channel_type)) +
-  geom_bar(position = "fill") +
+  geom_bar(position = "fill", show.legend = FALSE) +
+  geom_label(aes(label = channel_type, group = channel_type), stat = "count",
+             position = position_fill(vjust = 0.5), fill = "white") +
   scale_y_continuous(labels = scales::percent_format()) +
   scale_fill_v2v() +
   labs(title = "Channel type within each viewer band",
-       x = "Viewer band", y = "Share of messages", fill = "Channel type") +
+       x = "Viewer band", y = "Share of messages") +
   theme_v2v()
 ```
 
-![Stacked bars showing the share of gaming and non-gaming messages within each viewer band.](images/bar-percent.png){fig-alt="Stacked bars showing the share of gaming and non-gaming messages within each viewer band. Non-gaming is about nine percent of small, twenty percent of medium, and none of large."}
+![Stacked bars showing the share of gaming and non-gaming messages within each viewer band.](images/bar-percent.png){fig-alt="Stacked bars showing the share of gaming and non-gaming messages within each viewer band, with the channel type's name printed inside each part. Non-gaming is about nine percent of small, twenty percent of medium, and none of large."}
 
 **On your data:** `ggplot(your_data, aes(x = group, fill = category)) + geom_bar(position = "fill")`
 
 **If it breaks:** giving `geom_bar()` a `y` as well gives
-`Problem while computing stat`. Drop the `y`, or switch to `geom_col()`.
+`Problem while computing stat`. Drop the `y`, or switch to `geom_col()`. If R says
+`geom_label() requires the following missing aesthetics: label`, the part that is missing is
+`group =`: add `group = channel_type` after the `label`.
 
 ## `geom_histogram()`: the shape of one number
 
@@ -118,7 +123,7 @@ analysis %>%
   theme_v2v()
 ```
 
-![Box plots of message length for small, medium, and large viewer bands; the median sits near 17 in each.](images/geom-boxplot.png){fig-alt="Box plots of message length for small, medium, and large viewer bands. The median is near 17 characters in each, and the box shrinks toward the large band."}
+![Box plots of message length for small, medium, and large viewer bands; the median falls from about 18 to 12 to 9 as the band grows.](images/geom-boxplot.png){fig-alt="Box plots of message length for small, medium, and large viewer bands. The median is about 18 characters in the small band, 12 in the medium band, and 9 in the large band, and the box shrinks toward the large band."}
 
 **On your data:** `ggplot(your_data, aes(x = group, y = number_col)) + geom_boxplot()`
 
@@ -127,28 +132,29 @@ analysis %>%
 
 ## `geom_line()`: a value over time
 
-Connects points in order along the x axis, one line per group when a column is mapped to `color`.
-Use it for a trend over time.
+Connects points in order along the x axis. Use it for a trend over time. `facet_wrap(~ category)` draws
+a panel for each group, with the group's name on top; it works on any chart. `~` means "by".
 
 ```
 over_time <- twitch_viewers_over_time() %>%
   filter(category %in% c("Fortnite", "Just Chatting", "Art"))
 
-ggplot(over_time, aes(x = six_hour, y = total_viewers, color = category)) +
-  geom_line(linewidth = 1) +
-  scale_color_v2v() +
+ggplot(over_time, aes(x = six_hour, y = total_viewers)) +
+  geom_line(linewidth = 1, color = "#0072B2") +
+  facet_wrap(~ category) +
   scale_y_continuous(labels = scales::label_comma()) +
   labs(title = "Viewers over time, by category",
-       x = NULL, y = "Total viewers", color = "Category") +
+       x = NULL, y = "Total viewers") +
   theme_v2v()
 ```
 
-![Line chart of total viewers over time for Art, Fortnite, and Just Chatting, November 18 to 24, 2018.](images/geom-line.png){fig-alt="Line chart of total viewers over time for Art, Fortnite, and Just Chatting from November 18 to 24, 2018. Fortnite and Just Chatting spike above five million at intervals, while Art stays near one million."}
+![Total viewers over time, with a panel each for Art, Fortnite, and Just Chatting, November 18 to 24, 2018.](images/geom-line.png){fig-alt="Three line charts side by side on one scale, showing total viewers over time for Art, Fortnite, and Just Chatting from November 18 to 24, 2018. Fortnite and Just Chatting spike above five million at intervals, while Art stays near one million."}
 
-**On your data:** `ggplot(your_data, aes(x = time_col, y = number_col, color = group)) + geom_line()`
+**On your data:** `ggplot(your_data, aes(x = time_col, y = number_col)) + geom_line() + facet_wrap(~ group)`
 
-**If it breaks:** a jagged line that doubles back means the rows are out of time order, or that you
-mapped `group` to `color` but not every line is separated. Sort by the time column first.
+**If it breaks:** a line that jumps straight up and down in one place means several groups share one
+panel. Add the `facet_wrap()` line, with the column that names your groups. If a long name is cut off,
+put fewer panels in a row: `facet_wrap(~ group, ncol = 2)`.
 
 ## `labs()`: the words around the chart
 

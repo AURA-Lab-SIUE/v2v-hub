@@ -40,9 +40,9 @@ msgs %>% slice_head(n = 5)
 5 xqcow      non-gaming   medium           NA            206    21
 ```
 
-# Look at the table
+## Look at the table
 
-## `glimpse()`: see every column at once
+### `glimpse()`: see every column at once
 
 Prints one line per column with its type and first few values. The fastest way to remember what
 is in a table.
@@ -67,9 +67,9 @@ $ hour           <int> 21, 21, 21, 21, 21, 21, 21, 21, 21, 22, 22, 22, 22,…
 **If it breaks:** `object 'your_data' not found` means the table does not exist yet. Run the line
 that creates it first.
 
-# Pick rows and columns
+## Pick rows and columns
 
-## `select()`: keep the columns you name
+### `select()`: keep the columns you name
 
 Keeps only the columns you list, in the order you list them.
 
@@ -95,7 +95,7 @@ msgs %>%
 **If it breaks:** `Column 'messege_length' doesn't exist` means a typo in a name. Column names
 must match exactly, capitals included.
 
-## `rename()`: give a column a new name
+### `rename()`: give a column a new name
 
 Renames a column; the new name goes on the left of the `=`.
 
@@ -121,7 +121,7 @@ msgs %>%
 **If it breaks:** getting the sides backwards (`old_name = new_name`) gives
 `object 'old_name' not found`. The name that already exists goes on the right.
 
-## `filter()`: keep the rows that pass a test
+### `filter()`: keep the rows that pass a test
 
 Keeps only the rows where the test is true. Use `>`, `<`, `==` (equal to), and `!=` (not equal).
 
@@ -147,7 +147,7 @@ msgs %>%
 **If it breaks:** one `=` where you meant `==` gives
 `We detected a named input`. Use `==` to test for equality; a single `=` assigns.
 
-## `arrange()`: sort the rows
+### `arrange()`: sort the rows
 
 Sorts the rows by a column, smallest first. Wrap the column in `desc()` for largest first.
 
@@ -174,7 +174,7 @@ msgs %>%
 **If it breaks:** nothing errors if you forget `desc()`; you just get smallest first. Check the
 top row is the end you wanted.
 
-## `slice_head()`: keep the first few rows
+### `slice_head()`: keep the first few rows
 
 Keeps the first `n` rows. Used all over this sheet to show a short preview.
 
@@ -197,7 +197,7 @@ msgs %>%
 **If it breaks:** nothing to break. For a random few instead of the first few, use
 `slice_sample()` below.
 
-## `slice_sample()`: draw a random few rows
+### `slice_sample()`: draw a random few rows
 
 Draws `n` rows at random. Put `set.seed()` on the line before it so everyone draws the same rows.
 
@@ -221,9 +221,9 @@ msgs %>%
 **If it breaks:** your rows differ from a classmate's when you skip `set.seed()`, or set a
 different seed. Same seed, same draw.
 
-# Make and change columns
+## Make and change columns
 
-## `mutate()`: add or change a column
+### `mutate()`: add or change a column
 
 Adds a new column computed from the others, or overwrites one. Everything else stays.
 
@@ -250,7 +250,7 @@ msgs %>%
 **If it breaks:** `object 'message_lenght' not found` inside `mutate()` is a typo in the column
 you are reading.
 
-## `if_else()`: pick one of two values per row
+### `if_else()`: pick one of two values per row
 
 Inside a `mutate()`, gives the first value where the test is true and the second where it is
 false.
@@ -278,7 +278,7 @@ msgs %>%
 **If it breaks:** `must be a logical vector, not the string "long"` means the three parts are out
 of order. The test comes first, then the true value, then the false value.
 
-## `transmute()`: keep only the columns you build
+### `transmute()`: keep only the columns you build
 
 Like `mutate()`, but it drops every column you do not name. Use it to carve a wide table down to
 the few columns a test needs.
@@ -305,9 +305,9 @@ msgs %>%
 **If it breaks:** a column you expected is gone. `transmute()` keeps only what you list; name the
 ones you want to carry through, as `channel` is named above.
 
-# Count and summarize
+## Count and summarize
 
-## `count()`: how many rows in each group
+### `count()`: how many rows in each group
 
 Counts the rows for each value of a column. Add `sort = TRUE` to put the biggest group first.
 Notice `count()` shows `NA` as its own group, which is a quick way to spot missing values.
@@ -331,7 +331,7 @@ msgs %>%
 **If it breaks:** nothing to break. An unexpected `NA` row is telling you some rows have no value
 for that column.
 
-## `group_by()` plus `summarize()`: one row per group
+### `group_by()` plus `summarize()`: one row per group
 
 `group_by()` sets the grouping column; `summarize()` then collapses each group to one row of
 numbers you ask for. `n()` counts the rows in the group. End with `ungroup()` so later steps see
@@ -359,7 +359,7 @@ msgs %>%
 **If it breaks:** a mean of `NA` means a blank slipped in; add `na.rm = TRUE`. Numbers that look
 too much alike across groups usually mean you forgot `group_by()`.
 
-## `distinct()` and `n_distinct()`: count the unique values
+### `distinct()` and `n_distinct()`: count the unique values
 
 `distinct()` keeps one row per unique value; `n_distinct()` counts them inside a `summarize()`.
 
@@ -390,7 +390,7 @@ msgs %>%
 **If it breaks:** nothing to break; a count higher than you expect usually means stray spaces or
 capitals making "Bob" and "bob" count twice.
 
-## `pull()`: take one column out as a plain vector
+### `pull()`: take one column out as a plain vector
 
 Pulls a single column out of a table as a bare vector, for when a later step wants values, not a
 one-column table.
@@ -411,9 +411,9 @@ Levels: small medium large
 **If it breaks:** `pull()` with no column name returns the last column. Name the column to be sure
 which one you get.
 
-# Join tables
+## Join tables
 
-## `left_join()`: add another table's columns by a shared key
+### `left_join()`: add another table's columns by a shared key
 
 Adds the columns of a second table onto the first, matching on a shared key column. Every row of
 the first table is kept; where no match is found, the new columns are `NA`.
@@ -444,7 +444,7 @@ msgs %>%
 second table. Run `nrow()` before and after; the two must be equal. (`inner_join()` is the same
 call but drops rows with no match instead of keeping them as `NA`.)
 
-## `join_by()` with `closest()`: match on the nearest earlier time
+### `join_by()` with `closest()`: match on the nearest earlier time
 
 For a join on something other than an exact match. `closest(ts >= snapshot_ts)` pairs each message
 with the most recent stream snapshot at or before it, which is how the wrangling worksheet attaches
@@ -477,7 +477,7 @@ chat_bits %>%
 **If it breaks:** `` `>=` is not a valid join condition `` usually means the two time columns are
 not both real date-times. Convert them with `as_datetime()` first (see the lubridate sheet).
 
-## `anti_join()`: find the rows that did not match
+### `anti_join()`: find the rows that did not match
 
 Returns the rows of the first table that have no match in the second. The worksheet uses it to
 catch codes that did not land on a message: it should return zero rows.
@@ -500,9 +500,9 @@ codes %>%
 **If it breaks:** a row you expected to match shows up here. Its key differs from the key in the
 other table, often a changed `id` or a stray space.
 
-# Reshape and recode
+## Reshape and recode
 
-## `factor()`: store a category in the order you choose
+### `factor()`: store a category in the order you choose
 
 Turns text into a factor, a category with its values held in the order you set, so `small` sorts
 before `medium` and `large` instead of alphabetically.
@@ -530,7 +530,7 @@ bands %>%
 **If it breaks:** a value becomes `NA` after `factor()` when it is misspelled in `levels`. Every
 value in the column must appear in the `levels` list exactly.
 
-## `fct_reorder()`: order a category by a number
+### `fct_reorder()`: order a category by a number
 
 From **forcats**. Sets a factor's order by another column's values, so a bar chart draws its bars
 shortest to tallest instead of alphabetically.
@@ -553,7 +553,7 @@ levels(by_type$channel_type)
 **If it breaks:** `` could not find function "fct_reorder" `` means forcats is not attached; it
 comes with `library(tidyverse)`.
 
-## `cut()`: turn a number into bands
+### `cut()`: turn a number into bands
 
 Splits a number into labeled bands at the break points you give. The breaks run from one edge to
 the next; `Inf` means "and everything above."
@@ -580,7 +580,7 @@ tibble(viewers = c(3, 847, 5200, 21548)) %>%
 **If it breaks:** you need one more break than you have labels. Three labels need four break
 points, as above.
 
-## `pivot_wider()`: spread one column into many
+### `pivot_wider()`: spread one column into many
 
 Turns the values of one column into their own columns, so a long list of counts becomes a table
 you can read across. `values_fill = 0` writes `0` where a combination never occurred.
@@ -606,7 +606,7 @@ msgs %>%
 **If it breaks:** `` Values in `n` are not uniquely identified `` means the rows are not counted
 yet. Run `count()` first so each combination appears once.
 
-## `pivot_longer()`: stack many columns into one
+### `pivot_longer()`: stack many columns into one
 
 The reverse of `pivot_wider()`: folds several columns back into one name column and one value
 column. Charts usually want the long shape.
@@ -638,7 +638,7 @@ wide %>%
 **If it breaks:** a column name with a space, such as `non-gaming`, needs backticks around it in
 the `cols` list, as shown.
 
-## `drop_na()`: remove rows with a blank
+### `drop_na()`: remove rows with a blank
 
 Drops every row that has `NA` in the column you name.
 
@@ -660,12 +660,12 @@ tibble(channel = c("a", "b", "c"), viewers = c(10, NA, 30)) %>%
 **If it breaks:** `drop_na()` with no column name drops a row if *any* column is blank, which can
 remove more than you meant. Name the column you care about.
 
-# Also written by the R Companion
+## Also written by the R Companion
 
 These turn up in the code the R Companion writes for the describing and inferencing steps. You do
 not usually type them by hand, but you should be able to read them.
 
-## `across()`: do the same thing to several columns
+### `across()`: do the same thing to several columns
 
 Applies one calculation to several columns at once, inside `summarize()` or `mutate()`.
 
@@ -684,7 +684,7 @@ msgs %>%
 2 non-gaming             33.7   6773.
 ```
 
-## `starts_with()`: choose columns by the start of their name
+### `starts_with()`: choose columns by the start of their name
 
 A helper for `select()` and `rename()` that matches every column whose name begins with the text
 you give.
@@ -706,7 +706,7 @@ msgs %>%
 5 xqcow      non-gaming
 ```
 
-## `bind_cols()`: set two tables side by side
+### `bind_cols()`: set two tables side by side
 
 Glues two tables together column-wise. They must have the same number of rows, in the same order.
 
@@ -724,7 +724,7 @@ bind_cols(a, b)
 2 xqcow     19381
 ```
 
-## `slice()`: keep rows by position
+### `slice()`: keep rows by position
 
 Keeps the rows at the positions you name. `slice(1)` keeps the first row.
 
@@ -740,7 +740,7 @@ msgs %>%
 1 sodapoppin gaming       large            NA             23    21
 ```
 
-## `last()`: the last value in a column
+### `last()`: the last value in a column
 
 Returns the last value of a vector, used inside `summarize()`.
 

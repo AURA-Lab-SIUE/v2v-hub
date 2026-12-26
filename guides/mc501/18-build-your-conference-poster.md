@@ -20,7 +20,7 @@ Your poster is one PowerPoint slide, 48 by 36 inches, with a QR code that opens 
     ```
 
 3. In your browser, click the address bar of your site's tab (the whole address turns blue) and press **Ctrl+C**.
-4. In the R panel, type `library(qrcode)` and press **Enter**. The `>` sign comes back with no red text.
+4. In the R panel, type `library(qrcode)` and press **Enter**. The `>` sign comes back. A warning that ends with `was built under R version` and a number is fine.
 5. Type `code <- qr_code("`, press **Ctrl+V** to paste your address, type `")`, and press **Enter**. The `>` sign comes back with no red text.
 6. Type each line, press **Enter**, and wait for the `>` sign before the next. After the last line, R prints `null device` and `1`: the file `poster-qr.png` is now in your `figures` folder.
 
@@ -88,5 +88,7 @@ Use **Cmd** where a step says **Ctrl**. Open PowerPoint with **Cmd+Space**. Slid
 ### If it does not work
 
 - **`there is no package called 'qrcode'`**: do step 2 again, then step 4.
+- **`unable to start png() device`**: your workspace has no `figures` folder yet, so nothing was saved, even though `null device` still prints. Type `dir.create("figures")`, press **Enter**, and do step 6 again.
+- **VS Code lists no `AURA` commands**: do step 4 of [guide 02](02-open-your-course-workspace.md#steps), then step 1 again.
 - **The QR code opens the wrong page**: do steps 3 to 6 again. Right-click the QR code on the slide, select **Change Picture**, then **From a File...**, and choose `poster-qr.png` in `figures`.
 - **The chart is blurry in the PDF**: it was pasted in, not inserted. Select it, press **Delete**, and do step 15 again.

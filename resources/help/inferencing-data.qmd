@@ -57,7 +57,7 @@ The code appears where your cursor was, with a comment above each step, as in th
 below. The chunk now holds that step twice: the finished lines the menu wrote and the unfinished
 lines with `___`. Delete the unfinished lines.
 
-![](../../guides/mc451/img/write-r-code-load.png){fig-alt="The VS Code editor after the R Companion wrote a block of code. Each step has a comment line above it, then the code: library(tidyverse), library(v2v), chat <- twitch_chat(), streams <- twitch_streams(), glimpse(chat), and glimpse(streams)."}
+![](../../guides/mc451/img/write-r-code-load.png){fig-alt="The VS Code editor after the R Companion wrote a block of code. Each step has a comment line above it, then the code: library(tidyverse), library(v2v), options(scipen = 10), chat <- twitch_chat(), streams <- twitch_streams(), glimpse(chat), and glimpse(streams)."}
 
 ## When R prints an error {#errors}
 
@@ -84,7 +84,7 @@ lines with `___`. Delete the unfinished lines.
 
 ## Help by task
 
-Every blank in Parts 2 to 5 is one of the six names on the left of an `=` sign in the
+Except in Task 3.3, every blank in Parts 2 to 5 is one of the six names on the left of an `=` sign in the
 settings block in Part 1: `outcome`, `group2`, `group3`, `predictor`, `cat_a`, or `cat_b`. The
 note after `#` on the blank's own line says which column it means, and the notes above the
 settings block say which name holds that column. The
@@ -117,7 +117,7 @@ block with `group2 = factor(channel_type)`; change that one line to your hand-co
 If R says `there is no package called 'effectsize'` (or `'pwr'`, in MC 501), see
 [When R prints an error](#errors).
 
-If your Data Wrangling worksheet did not produce `twitch_analysis.RDS`, download the reference copy, [twitch_analysis.RDS](../examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}, and move it from **Downloads** into the folder named `data`.
+If your Data Wrangling worksheet did not produce `twitch_analysis.RDS`, download the reference copy, [twitch_analysis.RDS](../examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}, and move it from **Downloads** into the folder named `data`. Viewers' account names in it are replaced with labels such as `viewer_1`; every count stays the same.
 
 ### Task 2.1: The test and its effect size {#task-2-1}
 
@@ -157,12 +157,14 @@ With the instructor's codes R prints `t = 1.4499`, `df = 27.701`, `p-value = 0.1
 
 ### Task 3.3: Power for this focal test (MC 501) {#task-3-3}
 
-The two blanks are your two group sizes: the two `n` values R printed in Task 3.1, in the same
-order. The stats cheat sheet explains the line that starts with `pwr::pwr.t2n.test(`:
+The first two blanks are your two group sizes: the two `n` values R printed in Task 3.1, in the
+same order. The third blank is a number you choose: the smallest `d` that would matter to the
+client. Do not copy the `d` from Task 3.2. It comes from thirty messages, so it is too uncertain to
+plan with. The stats cheat sheet explains the line that starts with `pwr::pwr.t2n.test(`:
 [pwr.t2n.test()](../cheat-sheets/stats.qmd#pwr.t2n.test-power-for-two-groups-of-set-sizes).
 
 R Companion menu: **R4 Test**, then **Power analysis for your sample size**. It writes the line
-that starts with `pwr::pwr.t.test(`, the second one in this chunk.
+that starts with `pwr::pwr.t.test(`, the second one in this chunk, with `d = 0.5` for you to change.
 
 ### Task 4.1: The test and its effect size {#task-4-1}
 
@@ -180,7 +182,9 @@ R Companion menu: **R4 Test**, then **One-way ANOVA with eta squared**.
 follow-up that says which pairs of bands differ, with p adjusted for making three comparisons.
 Under Tukey, R prints `large-small` `diff` `-10.7466059`, `p adj` `0.0000000`; `large-medium`
 `diff` `-11.3791998`, `p adj` `0.0000000`; and `medium-small` `diff` `0.6325938`, `p adj`
-`0.5497618`.
+`0.5497618`. Tukey's test assumes the groups spread out equally. `pairwise.t.test()` with
+`pool.sd = FALSE` compares the same pairs without assuming that: R prints `0.41` for medium and
+small, and `<2e-16` for the other two pairs. If the two tests disagree, report this one.
 
 ### Task 5.1: The test and its effect size {#task-5-1}
 
@@ -215,9 +219,9 @@ work* in the same guide moves it: [MC 451](../../guides/mc451/11-render-a-quarto
 | Term | What it means |
 |---|---|
 | **Hypothesis** | A sentence, written before you look, that says what you expect to find about two variables. |
-| **Statistical test** | A calculation that asks whether a pattern in the data is bigger than chance alone would produce. |
+| **Statistical test** | A calculation that asks whether a pattern in the data is bigger than chance alone would usually produce. |
 | **p-value** | How likely a pattern at least this big would be if the two variables were really unrelated. Below .05 is called *statistically significant*. R prints a very small one as `< 2.2e-16`, which you report as *p* < .001. |
-| **Statistically significant** | The p-value is under .05. It says a pattern is unlikely to be chance. It does not say the pattern is big or important. |
+| **Statistically significant** | The p-value is under .05. It says the pattern would be surprising if the two variables were unrelated. It does not say the pattern is big or important. |
 | **Effect size** | How big a difference or relationship is, on a scale that does not grow with the number of messages. |
 | **Chi-square test** | The test for two categories, such as viewer band and channel type. It compares the real counts with the counts you would expect if the two were unrelated. |
 | **t-test** | The test for a number across two groups, such as message length for commentary and reaction. |

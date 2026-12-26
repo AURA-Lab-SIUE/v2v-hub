@@ -88,7 +88,7 @@ format:
 
 ## Methods, 60 Points (cont.)
 
-- The reliability report: your stability figure from the pilot re-code, and how it was produced
+- The reliability report: your stability figure from the pilot re-code, how it was produced, and any codebook rule you changed after it
 - The single-coder limitation, named as such
 - The full codebook goes in `appendix-codebook.qmd`; Methods points to it
 - **Where points go:** one piece is thin, most often the reliability report or what was excluded
@@ -139,10 +139,10 @@ Which parts of the Results row does this sentence miss?
 ## Example: A Discussion Sentence
 
 - The result: non-gaming messages average 33.7 characters, gaming 28.5; *p* below .001, Cohen's *d* = 0.13
-- The *p*-value says the gap is larger than chance would produce
+- The *p*-value says the gap is larger than chance alone would usually produce, if every message counts as separate evidence
 - The raw gap is about five characters
 - The *d* of 0.13 says that gap is very small next to how much message lengths vary
-- **In one plain sentence:** gaming messages ran about five characters shorter, a real gap but a very small one
+- **In one plain sentence:** messages on the five non-gaming channels ran about five characters longer, a very small gap, and five channels are too few to say more
 
 ## Abstract and References, 20 Points
 

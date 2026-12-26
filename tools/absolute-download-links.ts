@@ -9,15 +9,23 @@
 // This step rewrites the downloaded copies in docs/ (the sources are left as written):
 //   1. a relative link (Markdown, href, or src) becomes a full address on SITE_HOST, resolved from
 //      the file's own place on the site; a link to a page's .qmd or .md becomes its .html;
-//   2. a full address on either AURA Lab host becomes the same path on SITE_HOST.
+//   2. a full address on either AURA Lab host becomes the same path on SITE_HOST, except for the sites
+//      in GITHUB_ONLY, which open only at the github.io address and get that one (2026-12-25).
 // It only rewrites a file that changes, so it is safe to run more than once.
 // tools/predeploy-check.ts runs findDownloadLinkProblems() and fails if any download still carries a
-// relative link or a link to the other host.
+// relative link or a link to the wrong host.
 
 // The host every downloaded file links to. aura-lab.siue.edu and aura-lab-siue.github.io serve the
 // same site; downloads use the SIUE address (owner, 2026-11-10).
 export const SITE_HOST = "https://aura-lab.siue.edu";
 const AURA_HOSTS = /https?:\/\/(?:aura-lab\.siue\.edu|aura-lab-siue\.github\.io)(?=[/\s)"'<>\]`]|$)/gi;
+// aura-lab.siue.edu serves the lab site, v2v-hub, and v2v. The package's reference pages answer 404 there
+// until SIUE's server also serves /v2v-r/; take the name out of this list when it does.
+const GITHUB_HOST = "https://aura-lab-siue.github.io";
+const GITHUB_ONLY = ["v2v-r"];
+const ONLY_THERE = new RegExp(`https?://(?:aura-lab\\.siue\\.edu|aura-lab-siue\\.github\\.io)(?=/(?:${GITHUB_ONLY.join("|")})(?![\\w-]))`, "gi");
+// Every AURA address in a text, on the host that serves it.
+const rehost = (text: string) => text.replace(AURA_HOSTS, SITE_HOST).replace(ONLY_THERE, GITHUB_HOST);
 const SITE_ROOT = "/v2v-hub/"; // where docs/ is served on SITE_HOST
 export const DOWNLOAD_EXT = [".qmd", ".R", ".Rmd", ".md", ".txt"];
 
@@ -65,7 +73,7 @@ export async function absolutize(text: string, sitePath: string, outDir: string)
     links.push(m[1] + SITE_HOST + abs + (frag !== undefined ? "#" + frag : ""));
   }
   let i = 0;
-  return text.replace(LINK, () => links[i++]).replace(AURA_HOSTS, SITE_HOST);
+  return rehost(text.replace(LINK, () => links[i++]));
 }
 
 export async function* downloads(outDir: string, dir = outDir): AsyncGenerator<string> {
@@ -76,17 +84,15 @@ export async function* downloads(outDir: string, dir = outDir): AsyncGenerator<s
   }
 }
 
-// For tools/predeploy-check.ts: every relative link, and every link to the other AURA host, left in a download.
+// For tools/predeploy-check.ts: every relative link, and every link to the wrong AURA host, left in a download.
 export async function findDownloadLinkProblems(outDir: string): Promise<string[]> {
   const problems: string[] = [];
-  const other = SITE_HOST.includes("github.io") ? /https?:\/\/aura-lab\.siue\.edu/i : /https?:\/\/aura-lab-siue\.github\.io/i;
   for await (const f of downloads(outDir)) {
     const text = await Deno.readTextFile(f);
     for (const m of text.matchAll(LINK)) {
       if (!HAS_SCHEME.test(m[2]) && !m[2].startsWith("#")) problems.push(`${f}: relative link ${m[2]} opens nothing from a downloaded copy`);
     }
-    const o = text.match(other);
-    if (o) problems.push(`${f}: links to ${o[0]}; downloads link to ${SITE_HOST} (tools/absolute-download-links.ts did not run?)`);
+    if (rehost(text) !== text) problems.push(`${f}: has a link on the wrong AURA Lab host (tools/absolute-download-links.ts did not run?)`);
   }
   return problems;
 }

@@ -14,6 +14,7 @@ A strategic communicator uses research to decide what a client should say, to wh
 
 ## Example 1: Creative brief {#brief}
 
+::: {.row-headers}
 | | |
 |:--|:--|
 | **Project** | Launch campaign for the game's next free update |
@@ -25,6 +26,7 @@ A strategic communicator uses research to decide what a client should say, to wh
 | **Channels and timing** | Most posts and reviews arrive on release day and the day after; spend the effort there |
 | **Mandatories** | Platform names and store links; no claims the update cannot support |
 | **KPIs** | Share of reviews that recommend the game in days 0 to 7; review volume in days 0 to 2 |
+:::
 
 What changed from the White Paper: no tests and no p-values. The brief keeps one finding that explains behavior (hours played) and one that sets timing, and turns each into an instruction.
 
@@ -45,7 +47,7 @@ See it set as a document: [the creative brief, formatted](field/brief.html).
 
 **Three numbers for the launch team**
 
-- **96 percent:** Frontiers' share of recommending reviews, the best of the three updates studied (Beyond was 78 percent). The difference is real, and small to moderate in size.
+- **96 percent:** Frontiers' share of recommending reviews, the best of the three updates studied (Beyond was 78 percent). The difference is small to moderate in size.
 - **Day 1:** the busiest review day across the three updates, and every update's reviews peaked within two days of release. Release day is for announcing; the days right after are when players decide what to say about it.
 - **13.6 hours:** the middle playtime of players who did not recommend the game. Help new players through the first hours.
 

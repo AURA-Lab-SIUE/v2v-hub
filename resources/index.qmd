@@ -29,7 +29,7 @@ For a problem outside the worksheets, see [Something broken?](#something-broken)
 ## Course documents
 
 :::{.resource-card}
-#### Syllabus Contract
+### Syllabus Contract {.unnumbered .unlisted}
 <span class="resource-badge time">5 min</span>
 
 Download the PDF for your course, fill it in, sign it, and upload it to Blackboard. A photo or scan of a printed copy is fine.
@@ -38,7 +38,7 @@ Download the PDF for your course, fill it in, sign it, and upload it to Blackboa
 :::
 
 :::{.resource-card}
-#### AI-use Log
+### AI-use Log {.unnumbered .unlisted}
 
 The log you submit with each assignment that asks for it, with an entry for each time an AI tool shaped the work.
 
@@ -46,16 +46,16 @@ The log you submit with each assignment that asks for it, with an entry for each
 :::
 
 :::{.resource-card}
-#### Annotated Manuscript Example
+### Annotated Manuscript Example {.unnumbered .unlisted}
 <span class="resource-badge time">15 min</span>
 
-An example of a properly annotated research article, showing the critical reading protocol.
+A research article with highlights and comments that show the critical reading protocol. The button opens the article at its publisher; the annotated copy is in Blackboard, with the Annotated Manuscript assignment.
 
-[Download (PDF)](annotation-example.pdf){.btn .btn-sm .btn-secondary}
+[Article at the publisher](https://doi.org/10.1080/10410236.2024.2411098){.btn .btn-sm .btn-secondary}
 :::
 
 :::{.resource-card}
-#### Assignment Templates
+### Assignment Templates {.unnumbered .unlisted}
 
 Section-by-section guides with the points, the checks that cost points, and a weaker and a stronger example for each section.
 
@@ -63,7 +63,7 @@ Section-by-section guides with the points, the checks that cost points, and a we
 :::
 
 :::{.resource-card}
-#### Worked Examples
+### Worked Examples {.unnumbered .unlisted}
 
 A finished submission for six assignments, so you can see the form before you write yours. Each assignment's page links its own example beside the rubric.
 
@@ -71,15 +71,15 @@ A finished submission for six assignments, so you can see the form before you wr
 :::
 
 :::{.resource-card}
-#### White Paper Templates
+### White Paper Templates {.unnumbered .unlisted}
 
-Your White Paper as a set of files, one for each rubric row, with a note in each on what goes there. Unzip it into your workspace's top folder. The example is a finished paper built from the template, to compare your own render against.
+Your White Paper as a set of files, one for each rubric row, with a note in each on what goes there. You put it in your workspace's top folder in Chapter 9. The example is a finished paper built from the template, to compare your own render against.
 
 [MC 451 template (ZIP)](../starters/white-paper-mc451.zip){.btn .btn-sm .btn-secondary} [MC 501 template, with the poster (ZIP)](../starters/white-paper-mc501.zip){.btn .btn-sm .btn-secondary} [Example: the No Man's Sky White Paper](https://aura-lab-siue.github.io/no-mans-sky-white-paper/){.btn .btn-sm .btn-secondary}
 :::
 
 :::{.resource-card}
-#### One Study, Four Outputs
+### One Study, Four Outputs {.unnumbered .unlisted}
 
 One real study, the MC 427 No Man's Sky data, published as a white paper, a campaign brief, a news story, and a documentary treatment.
 
@@ -87,7 +87,7 @@ One real study, the MC 427 No Man's Sky data, published as a white paper, a camp
 :::
 
 :::{.resource-card}
-#### R Cheat Sheets
+### R Cheat Sheets {.unnumbered .unlisted}
 
 One page per package covering every R command the course uses: a plain sentence per command, a worked example on the Twitch data with the exact output R prints, the same call for your own columns, and the error you are most likely to hit.
 
@@ -109,7 +109,7 @@ Numbered click paths with screenshots for the R Companion, Quarto, Git, and publ
 Your VS Code course workspace holds your journals, notes, and project files in one Git-tracked folder. You do not download a ZIP: open the template on GitHub, click **Use this template** to create your own copy, then clone it into VS Code.
 
 [Use the template on GitHub](https://github.com/AURA-Lab-SIUE/v2v-workspace){.btn .btn-primary .btn-lg}
-[Setup guide](workspace-setup.qmd){.btn .btn-secondary}
+[Setup guide](workspace-setup.qmd){aria-label="Setup guide: Get the course workspace" .btn .btn-secondary}
 
 **What's inside:** `00_Inbox` (quick capture), `01_Journal` (weekly reflections), `02_Literature` (reading notes), `03_Project` (prospectus, codebook, data, drafts), `04_Resources` (attachments), and `_templates` (journal and codebook templates).
 
@@ -156,7 +156,7 @@ template, so if it appears in your repository, you put it there.
 
 ## Coding the codebook (Chapter 9)
 
-`09-coding-the-codebook.qmd` walks you through creating your White Paper project, moving your
+`09-coding-the-codebook.qmd` walks you through setting up your White Paper folder, moving your
 codebook into it, and taking a first look at the example data, with what each step should
 print. Save it into the **top folder** of your workspace, next to `README.md`. The guide *Put a Worksheet in Your Workspace* shows how, step by step: [MC 451](../guides/mc451/14-put-a-worksheet-in-your-workspace.md) or [MC 501](../guides/mc501/14-put-a-worksheet-in-your-workspace.md).
 
@@ -192,8 +192,8 @@ Save it in the same folder as the Data Wrangling worksheet, the top folder of yo
 The guide *Put a Worksheet in Your Workspace* shows how, step by step: [MC 451](../guides/mc451/14-put-a-worksheet-in-your-workspace.md) or [MC 501](../guides/mc501/14-put-a-worksheet-in-your-workspace.md). Download the one for your course. The
 [Describing Data risks guide](risks/describing-data.qmd) shows the traps on this job.
 
-[Download the MC 451 worksheet](../starters/12-describing-data-mc451.qmd){.btn .btn-primary download="12-describing-data-mc451.qmd"}
-[Download the MC 501 worksheet](../starters/12-describing-data-mc501.qmd){.btn .btn-primary download="12-describing-data-mc501.qmd"}
+[Download the MC 451 worksheet](../starters/12-describing-data-mc451.qmd){aria-label="Download the MC 451 worksheet: Describing the data" .btn .btn-primary download="12-describing-data-mc451.qmd"}
+[Download the MC 501 worksheet](../starters/12-describing-data-mc501.qmd){aria-label="Download the MC 501 worksheet: Describing the data" .btn .btn-primary download="12-describing-data-mc501.qmd"}
 
 ---
 
@@ -207,8 +207,8 @@ as the other two worksheets, the top folder of your workspace. The guide *Put a 
 your course. The
 [Inferencing Data risks guide](risks/inferencing-data.qmd) shows the traps on this job.
 
-[Download the MC 451 worksheet](../starters/13-inferencing-data-mc451.qmd){.btn .btn-primary download="13-inferencing-data-mc451.qmd"}
-[Download the MC 501 worksheet](../starters/13-inferencing-data-mc501.qmd){.btn .btn-primary download="13-inferencing-data-mc501.qmd"}
+[Download the MC 451 worksheet](../starters/13-inferencing-data-mc451.qmd){aria-label="Download the MC 451 worksheet: Testing the data" .btn .btn-primary download="13-inferencing-data-mc451.qmd"}
+[Download the MC 501 worksheet](../starters/13-inferencing-data-mc501.qmd){aria-label="Download the MC 501 worksheet: Testing the data" .btn .btn-primary download="13-inferencing-data-mc501.qmd"}
 
 ---
 
@@ -225,7 +225,7 @@ paper, and publishing it to GitHub Pages, with what each step should print. Save
 
 ## Codebook templates
 
-One template per course, with a heading for every part the rubric grades and a fill-in table you repeat for each variable. Use it directly as your `codebook/codebook.qmd` or as inspiration for your own layout.
+One template per course, with a heading for every part the rubric grades and a fill-in table you repeat for each variable. Fill it in as it is, or use it as inspiration for your own layout.
 
 - [MC 451 template (.qmd)](templates/MC451-codebook-template.qmd)
 - [MC 451 template (.docx)](templates/MC451-codebook-template.docx)
@@ -246,8 +246,8 @@ Your single workspace for writing, R, Quarto, and Git.
 
 <span class="resource-badge">Free</span>
 
-[Download](https://code.visualstudio.com/){.btn .btn-sm .btn-secondary}
-[Install guide](install-vscode.qmd){.btn .btn-sm}
+[Download](https://code.visualstudio.com/){aria-label="Download VS Code" .btn .btn-sm .btn-secondary}
+[Install guide](install-vscode.qmd){aria-label="Install guide: VS Code" .btn .btn-sm}
 :::
 
 ::: card
@@ -257,7 +257,7 @@ Statistical analysis and visualization, run inside VS Code.
 <span class="resource-badge">Free</span>
 
 [Download R](https://cran.r-project.org/){.btn .btn-sm .btn-secondary}
-[Install guide](install-r.qmd){.btn .btn-sm}
+[Install guide](install-r.qmd){aria-label="Install guide: R" .btn .btn-sm}
 :::
 
 ::: card
@@ -267,7 +267,7 @@ Turns your `.qmd` files into finished documents. This is the program, not the VS
 <span class="resource-badge">Free</span>
 
 [Download Quarto](https://quarto.org/docs/get-started/){.btn .btn-sm .btn-secondary}
-[Install guide](install-quarto.qmd){.btn .btn-sm}
+[Install guide](install-quarto.qmd){aria-label="Install guide: Quarto" .btn .btn-sm}
 :::
 
 ::: card
@@ -277,7 +277,7 @@ Version control for your work and your White Paper.
 <span class="resource-badge">Free</span>
 
 [Sign up](https://github.com/signup){.btn .btn-sm .btn-secondary}
-[Setup guide](github-setup.qmd){.btn .btn-sm}
+[Setup guide](github-setup.qmd){aria-label="Setup guide: Git & GitHub" .btn .btn-sm}
 :::
 
 ::: card
@@ -286,8 +286,8 @@ A visual Git interface if you prefer buttons to the command line.
 
 <span class="resource-badge">Free</span>
 
-[Download](https://desktop.github.com/){.btn .btn-sm .btn-secondary}
-[Setup guide](github-desktop-setup.qmd){.btn .btn-sm}
+[Download](https://desktop.github.com/){aria-label="Download GitHub Desktop" .btn .btn-sm .btn-secondary}
+[Setup guide](github-desktop-setup.qmd){aria-label="Setup guide: GitHub Desktop" .btn .btn-sm}
 :::
 
 ::: card
@@ -297,7 +297,7 @@ The VS Code extension the step-by-step guides use. Its commands start with **AUR
 <span class="resource-badge">Free</span>
 
 [Marketplace listing](https://marketplace.visualstudio.com/items?itemName=aura-lab-siue.r-companion){.btn .btn-sm .btn-secondary}
-[Install guide](install-vscode.qmd#aura-lab-r-companion-recommended){.btn .btn-sm}
+[Install guide](install-vscode.qmd#aura-lab-r-companion-recommended){aria-label="Install guide: AURA Lab R Companion" .btn .btn-sm}
 :::
 
 ::::::
@@ -309,21 +309,21 @@ The VS Code extension the step-by-step guides use. Its commands start with **AUR
 Once the tools are installed, spend a few minutes owning your editor. These guides go deeper than setup.
 
 :::{.resource-card}
-#### Customizing VS Code
+### Customizing VS Code {.unnumbered .unlisted}
 <span class="resource-badge time">15 min</span>
 
 Themes, settings, keyboard shortcuts, and profiles, so the editor fits how you work.
 
-[Read the guide](vscode-customization.qmd){.btn .btn-sm .btn-secondary}
+[Read the guide](vscode-customization.qmd){aria-label="Read the guide: Customizing VS Code" .btn .btn-sm .btn-secondary}
 :::
 
 :::{.resource-card}
-#### GitHub Education Copilot
+### GitHub Education Copilot {.unnumbered .unlisted}
 <span class="resource-badge time">15 min</span>
 
 Claim the free student plan and use Copilot as a supervised code-completion aid.
 
-[Read the guide](copilot-setup.qmd){.btn .btn-sm .btn-secondary}
+[Read the guide](copilot-setup.qmd){aria-label="Read the guide: GitHub Education Copilot" .btn .btn-sm .btn-secondary}
 :::
 
 ---

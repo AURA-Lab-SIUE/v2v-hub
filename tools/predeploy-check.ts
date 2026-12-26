@@ -2,6 +2,7 @@
 //
 //   quarto run tools/predeploy-check.ts              full render, then check docs/
 //   quarto run tools/predeploy-check.ts --no-render  check the docs/ already rendered
+//   add --no-outside to leave out the look at links to other sites (warnings only, about 10 seconds)
 //
 // It exits nonzero when any check fails. CI runs the same script with --no-render on
 // every pull request (.github/workflows/pr-check.yml) after rendering the site.
@@ -23,6 +24,13 @@
 //   7. No page has an <a> with aria-label but no href or role (axe aria-prohibited-attr,
 //      WCAG 4.1.2; added 2026-11-25 after Quarto 1.11.9 wrote one on every code line of
 //      every deck). CI pins Quarto to 1.9.38 for this reason.
+//   8. No page or script loads a script from another site (tools/outside-scripts.ts, 2026-12-24).
+//      The check first proves itself on known-bad and known-good pages.
+//   9. Archived assignment pages (archive/, 2026-12-24) are unchanged since they were frozen, are marked
+//      as past-term pages, and every link on them still opens (tools/archive-check.ts).
+//  10. Every link inside the site opens a page, file, section, or slide that is there, with the same
+//      capital letters (tools/link-check.js, 2026-12-25). The check first proves itself on planted faults.
+//      Links to other sites are looked at too, but only as warnings: they never stop a publish.
 //
 // Budgets (2026-11-06). The artifact was 238 MB, 194 MB of it in 44 decks that each
 // carried about 3 MB of unused Source Sans Pro. With that stripped the site is about
@@ -33,7 +41,10 @@
 // Raise a budget only on purpose, in this file, with the reason beside it.
 
 import { downloads, findDownloadLinkProblems } from "./absolute-download-links.ts";
+import { checkArchive } from "./archive-check.ts";
 import { checkCourses } from "./deck-overlap.ts";
+import { checkLinks, printWarnings, readSettings } from "./link-check.js";
+import { outsideScriptsInHtml, outsideScriptsInJs, selfTest } from "./outside-scripts.ts";
 
 const TOTAL_BUDGET_MB = 150;
 const FILE_BUDGET_MB = 4;
@@ -122,6 +133,11 @@ function checkAriaAnchors(path: string, html: string): void {
   if (labeled.length) failures.push(`${path}: ${labeled.length} link(s) with aria-label but no href, such as ${labeled[0][0].slice(0, 60)} (axe aria-prohibited-attr; check the Quarto version against the pin in .github/workflows/publish.yml)`);
 }
 
+// 8. Another site's script would run with this site's address, which the student Workspace shares.
+function checkOutsideScripts(path: string, found: string[]): void {
+  if (found.length) failures.push(`${path}: loads a script from another site: ${found.slice(0, 3).map((u) => u.slice(0, 100)).join(", ")} (see tools/outside-scripts.ts)`);
+}
+
 if (!args.has("--no-render")) await render();
 
 try {
@@ -131,8 +147,12 @@ try {
   Deno.exit(2);
 }
 
+failures.push(...selfTest().map((l) => `tools/outside-scripts.ts self-test, ${l}`));
+
 let total = 0;
 let decks = 0;
+let scriptSources = 0;
+const flaggedScripts: Array<[string, string[]]> = [];
 const sizes: Array<[number, string]> = [];
 for await (const f of walk(OUT_DIR)) {
   const { size } = await Deno.stat(f);
@@ -142,13 +162,32 @@ for await (const f of walk(OUT_DIR)) {
   if (f.endsWith(".html")) {
     const html = await Deno.readTextFile(f);
     checkAriaAnchors(f, html);
+    scriptSources++;
+    checkOutsideScripts(f, outsideScriptsInHtml(html));
     // decks/mc451/index.html and decks/mc501/index.html inherit the folder's revealjs format
     // but are listing pages, not class decks, and are not rendered self-contained.
     if (/<div class="reveal"/.test(html) && !f.endsWith("/index.html")) {
       decks++;
       checkDeck(f, html);
     }
+  } else if (/\.m?js$/.test(f)) {
+    const found = outsideScriptsInJs(await Deno.readTextFile(f));
+    scriptSources++;
+    if (found.length) flaggedScripts.push([f, found]);
   }
+}
+// A flagged .js file counts when a page or another script refers to it. Quarto copies RevealJS's
+// math plugin, which names MathJax's address, into site_libs whether or not a deck uses math.
+if (flaggedScripts.length) {
+  const used = new Set<string>();
+  // Library files are matched with their folder, because names such as math.js are common words.
+  const tail = (p: string) => p.split("/").slice(p.includes("/site_libs/") ? -2 : -1).join("/");
+  for await (const f of walk(OUT_DIR)) {
+    if (!/\.(?:html|m?js)$/.test(f)) continue;
+    const text = await Deno.readTextFile(f);
+    for (const [js] of flaggedScripts) if (js !== f && text.includes(tail(js))) used.add(js);
+  }
+  for (const [js, found] of flaggedScripts) if (used.has(js)) checkOutsideScripts(js, found);
 }
 if (total > TOTAL_BUDGET_MB * MB) {
   failures.push(`${OUT_DIR}/ totals ${(total / MB).toFixed(1)} MB, over the ${TOTAL_BUDGET_MB} MB Pages artifact budget`);
@@ -159,6 +198,7 @@ console.log(`\nPages artifact (${OUT_DIR}/): ${(total / MB).toFixed(1)} MB in ${
 console.log("Largest files:");
 for (const [s, f] of sizes.slice(0, 10)) console.log(`  ${(s / MB).toFixed(2).padStart(6)} MB  ${f}`);
 console.log(`Decks checked for offline use and fonts: ${decks}`);
+console.log(`Pages and scripts checked for scripts from another site: ${scriptSources}`);
 console.log(`Pages checked for code-line ARIA (aria-label without href): ${ariaPages}`);
 
 if (decks === 0) failures.push(`no RevealJS decks found under ${OUT_DIR}/; the deck checks did not run`);
@@ -186,9 +226,21 @@ for (const c of ["mc451", "mc501"]) {
   if (weeks < 10) failures.push(`${OUT_DIR}/${c}/index.html lists ${weeks} weeks; the course layer did not build them`);
 }
 
+// 8. Past-term assignment pages, kept for resubmissions.
+const archive = await checkArchive("archive", OUT_DIR);
+console.log(`Archived pages checked: ${archive.pages}, links: ${archive.links}`);
+failures.push(...archive.failures);
+
+// 10. Links.
+const askOutside = !args.has("--no-outside");
+const links = await checkLinks(readSettings({ dir: OUT_DIR }), { alsoOutside: askOutside });
+console.log(`Links inside the site: ${links.links} in ${links.files} files (${links.seconds.toFixed(1)} seconds)`);
+if (askOutside) printWarnings(links);
+failures.push(...links.failures);
+
 if (failures.length) {
   console.error(`\nFAIL: ${failures.length} problem(s)`);
   for (const f of failures) console.error(`  - ${f}`);
   Deno.exit(1);
 }
-console.log("\nPASS: within budget, every deck is self-contained and embeds the AURA fonts, and no page has an aria-label link without href.");
+console.log("\nPASS: within budget, every deck is self-contained and embeds the AURA fonts, no page has an aria-label link without href, no page loads another site's script, and every link inside the site opens.");

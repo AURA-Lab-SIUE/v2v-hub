@@ -78,14 +78,15 @@ episodes %>%
 
 fig_threat_producer <- episodes %>%
   ggplot(aes(x = producer, fill = threat)) +
-  geom_bar(position = "fill") +
+  geom_bar(position = "fill", show.legend = FALSE) +
+  geom_label(aes(label = threat, group = threat), stat = "count",
+             position = position_fill(vjust = 0.5), fill = "white") +
   scale_y_continuous(labels = scales::percent_format()) +
   scale_fill_v2v() +
   labs(
     title = "The threat in each episode, by producer",
     x = "Producer of the season",
     y = "Share of coded episodes",
-    fill = "Threat (hand-coded)",
     caption = "Source: 120 Power Rangers episodes, drawn at random and hand-coded.",
     alt = "Filled bars by producer: Disney mostly villain, Saban Brands half no threat."
   ) +

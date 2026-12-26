@@ -29,7 +29,7 @@ format:
 We check the book's [example codebook](https://aura-lab.siue.edu/v2v/chapters/chapter08.html#a-codebook-for-the-chat-study) against the example data first. Then you repeat each step
 with your own codebook and your own source.
 
-Open `codebook/codebook.qmd` ([template](https://aura-lab.siue.edu/v2v-hub/resources/templates/MC451-codebook-template.docx)) beside the R Companion's data viewer: run **AURA: Open the data viewer**, then pick **Twitch chat (the course sample)**.
+Open your codebook, `appendix-codebook.qmd` in your `white-paper` folder ([codebook template](https://aura-lab.siue.edu/v2v-hub/resources/templates/MC451-codebook-template.docx)) beside the R Companion's data viewer: run **AURA: Open the data viewer**, then pick **Twitch chat (the course sample)**.
 
 ## Check That the Data Contains What Each Variable Needs
 
@@ -103,7 +103,7 @@ Each of these needs a written rule before coding starts.
 
 ## The Edge Case in the Data Viewer
 
-![](images/companion-data-viewer.png){fig-alt="The R Companion data viewer showing the Twitch chat sample, 35,267 rows. Row 5 has channel xqcow and a message beginning @xQcOW PLAY JACKBOX. Row 1 is a string of question marks and row 2 repeats TriEasy Clap." width="100%"}
+![](images/companion-data-viewer.png){fig-alt="The R Companion data viewer showing the Twitch chat sample, 35,267 rows. Row 5 has channel xqcow and a message beginning @xQcOW PLAY JACKBOX. Row 1 is a string of question marks and row 2 repeats TriEasy Clap. The sender column shows viewer_1 to viewer_6 in place of the real account names." width="100%"}
 
 - Run AURA: Open the data viewer, then pick Twitch chat (the course sample)
 - Row 5: the message says "@xQcOW" and the channel says "xqcow"
@@ -132,7 +132,7 @@ chat %>%
 
 ## Hunting Your Own Edge Cases (cont.)
 
-[What the block printed on the course chat data, with "@"]{.eyebrow}
+[What the block printed on the course chat data, with "@"; account names are replaced]{.eyebrow}
 
 ```{=html}
 <style>.reveal .wrap-output pre code { white-space: pre-wrap; overflow: visible; max-height: none; font-size: 0.7em; line-height: 1.25; }</style>
@@ -143,16 +143,16 @@ chat %>%
 # A tibble: 3,360 × 5
        id channel    sender          message                date
     <int> <chr>      <chr>           <chr>                 <dbl>
- 1   2803 xqcow      laserfruit      @xQcOW PLAY JACKBO… 1.54e12
- 2  59516 xqcow      stolesomelemons WORLD OF LIGHT TRA… 1.54e12
- 3  99650 xqcow      xilefyt         @xQcOW Play Citade… 1.54e12
- 4 128884 bobross    jumpyfishv2     @Greninja110 unles… 1.54e12
- 5 143305 forsen     cornholio_      @forsen NICE FORSAN 1.54e12
- 6 250890 bobross    mikestirner     @xyParadox lol ok   1.54e12
- 7 278278 xqcow      giinko          @QUOTE_WHEN_XQC_GO… 1.54e12
- 8 337603 perrkz     kocunar1960     @gammelgamer3 yes … 1.54e12
- 9 338187 sodapoppin ifartedecksdee  @Greekgodx <3       1.54e12
-10 339343 sodapoppin hubschraubbaer  @Greekgodx HYPERS … 1.54e12
+ 1   2803 xqcow      viewer_5        @xQcOW PLAY JACKBO… 1.54e12
+ 2  59516 xqcow      viewer_11       WORLD OF LIGHT TRA… 1.54e12
+ 3  99650 xqcow      viewer_12       @xQcOW Play Citade… 1.54e12
+ 4 128884 bobross    viewer_13       @viewer_28 unles…   1.54e12
+ 5 143305 forsen     viewer_14       @forsen NICE FORSAN 1.54e12
+ 6 250890 bobross    viewer_15       @viewer_29 lol ok   1.54e12
+ 7 278278 xqcow      viewer_16       @viewer_33 …        1.54e12
+ 8 337603 perrkz     viewer_17       @viewer_31 yes …    1.54e12
+ 9 338187 sodapoppin viewer_18       @Greekgodx <3       1.54e12
+10 339343 sodapoppin viewer_19       @Greekgodx HYPERS … 1.54e12
 # ℹ 3,350 more rows
 ```
 :::

@@ -104,7 +104,8 @@ Research is disciplined because the process **exposes bias to scrutiny**.
 **p-value:** how likely a pattern at least this big would be if the null hypothesis were true. Below .05 is called *statistically significant*.
 :::
 
-- A *p*-value of 0.001 means the old story is so incompatible with the evidence that keeping it takes willful blindness
+- A *p*-value of 0.001 means that data like these would be rare if the old story were true
+- The smaller it is, the worse the old story fits the evidence
 
 ## When the Established Story Was Wrong
 
@@ -157,7 +158,7 @@ Research is disciplined because the process **exposes bias to scrutiny**.
 
 ## What This Course Teaches
 
-- The shared example is one week of Twitch: **21,964,296 chat messages**, 1,695 channels, and 590,876 stream snapshots
+- The shared example is one week of Twitch: **21,964,296 chat messages** from 1,695 channels, and 590,876 stream snapshots
 - You do original research end to end and publish a **White Paper**
 - The example dataset is the vehicle, and the destination is **methodological literacy**
 - The book has five parts: Foundations, Planning, Operationalization, Execution, and Publication
@@ -173,7 +174,7 @@ Research is disciplined because the process **exposes bias to scrutiny**.
 ## Looking Ahead to Thursday
 
 - Thursday covers **Chapter 2, The Open Workspace**: the tools that make research reproducible, VS Code, R, Quarto, and Git
-- You meet the example dataset for the first time: ten real rows from one minute in November 2018
+- You meet the example dataset for the first time: ten real rows from about two minutes in November 2018
 - **Sign the Syllabus Contract**, 25 points, due Friday, August 28, 11:59 PM
 - Skim Chapter 2's setup walkthrough on the course site before Thursday
 

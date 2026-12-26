@@ -97,7 +97,8 @@ Every R function used in this workbook, organized by task. Use this as a lookup 
 | `effectsize::eta_squared()` | effectsize | Eta squared for an `aov()` fit, with its interval | `effectsize::eta_squared(fit)` |
 | `effectsize::omega_squared()` | effectsize | Omega squared, the less biased cousin of eta squared | `effectsize::omega_squared(fit)` |
 | `oneway.test()` | base R | Welch's ANOVA, which drops the equal-spread assumption | `oneway.test(y ~ g3, data = df)` |
-| `TukeyHSD()` | base R | Post-hoc pairwise comparisons after `aov()`, with adjusted p-values | `TukeyHSD(fit)` |
+| `TukeyHSD()` | base R | Post-hoc pairwise comparisons after `aov()`, with adjusted p-values, when the groups have equal spread | `TukeyHSD(fit)` |
+| `pairwise.t.test()` | base R | The same comparisons when the spreads differ | `pairwise.t.test(df$number, df$group, pool.sd = FALSE)` |
 | `effectsize::standardize_parameters()` | effectsize | Standardized slopes for an `lm()` fit | `effectsize::standardize_parameters(fit)` |
 
 ## Exporting Data
@@ -113,7 +114,7 @@ Every R function used in this workbook, organized by task. Use this as a lookup 
 |---------|-------------|
 | `quarto render` | Render all chapters into PDF + HTML |
 | `knitr::kable()` | Format a data frame as a publication-ready table |
-| `@citationkey` | Insert an in-text citation from `references.bib` |
+| `@citationkey` | Insert an in-text citation, in a project that has a `references.bib` file |
 
 ## The Pipe: `%>%`
 

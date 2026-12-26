@@ -3,9 +3,7 @@ title: "Course Workspace"
 ---
 
 :::{.phase-header}
-# Course Workspace
-
-**One VS Code folder for everything you write and build this term.**
+[]{#course-workspace}**One VS Code folder for everything you write and build this term.**
 
 A course template you copy on GitHub and open in VS Code. It keeps your journals, reading notes, project files, and reusable templates in a single folder, version-controlled with Git. Everything is plain Markdown and plain files, so your work is readable anywhere and yours to keep.
 

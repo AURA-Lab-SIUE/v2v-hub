@@ -18,7 +18,7 @@ The White Paper is the graded deliverable. A **Quarto Book** is the format it ta
 
 One render (Step 10 of `14-publishing-your-paper.qmd`) produces:
 
-1. **A PDF**: print-ready, submitted to Blackboard
+1. **A PDF**: print-ready, turned in on Blackboard
 2. **A website**: hosted free on GitHub Pages, accessible to anyone with the link
 
 This is real academic publishing. Graduate students, researchers, and data journalists use this exact workflow.
@@ -27,29 +27,32 @@ This is real academic publishing. Graduate students, researchers, and data journ
 
 Your White Paper follows **IMRaD**: Introduction, Methods, Results, and Discussion, in that order, with a short abstract in front and references at the close. The structure is a contract with the reader, who knows where to look for the question, the procedure, the finding, and the meaning. Your syllabus rubric is organized by these same sections, so the file layout below maps one to one onto how the paper is graded.
 
-## Scaffolding the Project
+## Your White Paper Folder
 
-You made your White Paper project in Chapter 9, with `09-coding-the-codebook.qmd`: it ran `v2v::new_portfolio()` and made a folder (the example name is `twitch-portfolio`) inside your course workspace. Do not run `new_portfolio()` again; it refuses to overwrite a project that exists.
-
-That made the White Paper skeleton, a `journals/` directory for your weekly reading journal, a `codebook/` directory, a data tree with `data/raw/` already gitignored, and a `_quarto.yml` wired as a Quarto Book:
+You put your White Paper folder in your workspace in Chapter 9, with `09-coding-the-codebook.qmd`. It is the `white-paper` folder from the White Paper template, and it sits in your workspace's top folder, next to `README.md` and `data`. If it is not there, Step 2 of `14-publishing-your-paper.qmd` shows how to get it.
 
 ```
-twitch-portfolio/
-├── _quarto.yml          ← Master configuration file
-├── index.qmd            ← Abstract (write this LAST)
-├── 01-introduction.qmd  ← Question, theory, research questions
-├── 02-methods.qmd       ← Data provenance, sampling, variables, reliability
-├── 03-results.qmd       ← R code + output (tables, charts, tests, effect sizes)
-├── 04-discussion.qmd    ← Interpretation, limitations, conclusion
-├── 05-reflection.qmd    ← What was hard, what was ambiguous, what you'd change
-├── references.qmd       ← Auto-generated bibliography
-├── references.bib       ← Your citations (from Zotero)
-├── journals/            ← Weekly reading journal entries
-├── codebook/            ← Draft and final codebooks
-├── data/raw/            ← Source data (gitignored)
-├── data/derived/        ← Cleaned, analysis-ready data
-└── figures/             ← Exported plots
+your workspace/
+├── README.md
+├── data/                    ← Your data files, such as twitch_analysis.RDS
+└── white-paper/
+    ├── _quarto.yml          ← Settings: your title, your name, the order of the parts
+    ├── README.md            ← What goes in each file, step by step
+    ├── index.qmd            ← Abstract (write this LAST)
+    ├── 01-introduction.qmd  ← Question, theory, research questions
+    ├── 02-methods.qmd       ← Data provenance, sampling, variables, reliability
+    ├── 03-results.qmd       ← R code + output (tables, charts, tests, effect sizes)
+    ├── 04-discussion.qmd    ← Interpretation, limitations, conclusion
+    ├── 05-reflection.qmd    ← What was hard, what was ambiguous, what you'd change
+    ├── references.qmd       ← Your reference list
+    ├── appendix-codebook.qmd ← Your final codebook
+    ├── styles.css           ← How the website looks
+    └── docs/                ← The finished website and PDF (made when you render)
 ```
+
+The MC 501 folder also holds `poster-template.pptx`, your conference poster already laid out.
+
+Files in `data` go to GitHub when you push, where anyone can read them if your repository is public. Step 12 of the worksheet shows how to keep a file out when its terms bar sharing it.
 
 ### How the Files Map to Your Prior Work
 
@@ -57,39 +60,42 @@ twitch-portfolio/
 |--------------|---------------|-------------------|
 | `01-introduction.qmd` | Question, theoretical lens, research questions | Project Prospectus + Topic Selection & RQs |
 | `02-methods.qmd` | Data provenance, sampling strategy, variable definitions, reliability, wrangling steps | Codebook & Qual Memo + Sampling Plan & Pilot |
-| `03-results.qmd` | Distributions, group comparisons, test statistics, effect sizes | Data Wrangling + Describing Data + Inferencing Data |
+| `03-results.qmd` | Distributions, group comparisons, test statistics, effect sizes | The scripts for your own study: `wrangle.R`, `describe.R`, and `test.R`, from guides 08 to 10 |
 | `04-discussion.qmd` | Answer your RQs, connect to theory, state the limits | Your own analysis |
 | `05-reflection.qmd` | What proved harder than expected, and what a second attempt would change | Your own experience of the term |
 | `index.qmd` | Abstract summarizing all four IMRaD sections | Write this LAST |
-| `references.bib` | BibTeX citations for all sources | Export from Zotero |
+| `references.qmd` | Your reference list, one entry per paragraph, in alphabetical order | Your sources, in the one citation style you chose |
+| `appendix-codebook.qmd` | Your final codebook | Codebook, as it stands after your pilot |
 
 ::: {.callout-important}
 ## You Are Not Starting from Scratch
 
-Every section draws from an assignment you have already completed. This is assembly and revision, not new writing. Your Introduction comes from your Prospectus. Your Methods come from your Codebook and Sampling Plan. Your Results come from your three R assignments.
+Much of the paper starts from work you did earlier in the term. Your Introduction comes from your Prospectus. Your Methods come from your Codebook and Sampling Plan. The code for your Results comes from the scripts you make for your own study. The three R assignments used the class Twitch data, and the same kinds of steps run on your own data.
 :::
 
 ## Setup: Getting the Project Running
 
 ### Step 1: Keep Your Workspace Open
 
-Keep your course workspace open in VS Code, the folder with `README.md` at its top. Your project folder sits inside it, so do not open the project folder by itself. Then run Steps 1 and 2 of `14-publishing-your-paper.qmd`, which name your project folder for every later step.
+Keep your course workspace open in VS Code, the folder that holds `data` and `white-paper`. Then run Steps 1 and 2 of `14-publishing-your-paper.qmd`, which check that R can find `white-paper` and name it for every later step.
 
 ### Step 2: Install Required Packages
 
-In an R session inside VS Code's terminal, run:
+Open the Command Palette (**View**, then **Command Palette...**) and run **AURA: Check my setup**. If a line says something is missing, run **AURA: Install what is missing**. That covers every package the template uses.
+
+### Step 3: Check Your Data
+
+Your data files stay where they are, in the `data` folder at the top of your workspace. The template runs its code from that same top folder, so a line that worked in your worksheet works in `03-results.qmd` unchanged:
 
 ```r
-install.packages(c("tidyverse", "knitr", "kableExtra", "scales"))
+analysis <- read_rds("data/twitch_analysis.RDS")
 ```
 
-### Step 3: Place Your Data
-
-Run Step 4 of `14-publishing-your-paper.qmd`. It copies `twitch_analysis.RDS`, the file your Data Wrangling worksheet saved in the `data` folder at the top of your workspace, into the project's `data/derived/` folder. `03-results.qmd` reads it with `read_rds("data/derived/twitch_analysis.RDS")`.
+Steps 4 and 5 of `14-publishing-your-paper.qmd` check that the file is there and loads. For your own study, use your own file's name.
 
 ### Step 4: First Render
 
-Install the PDF tool first: follow Step 3 of `14-publishing-your-paper.qmd`. Then run Step 10 of that file, which renders every chapter into the website and the PDF. It worked if a `docs` folder appears inside your project with `index.html` and a PDF in it.
+Install the PDF tool first: follow Step 3 of `14-publishing-your-paper.qmd`. Then run Step 10 of that file, which renders every chapter into the website and the PDF. It worked if a `docs` folder appears inside `white-paper`, with `index.html` and `white-paper.pdf` in it.
 
 ## Writing Each Section
 
@@ -98,7 +104,7 @@ Install the PDF tool first: follow Step 3 of `14-publishing-your-paper.qmd`. The
 **Structure:**
 
 1. **Opening hook** (2 to 3 sentences): why should anyone care about your topic? Start with a concrete example or a surprising fact.
-2. **Background** (1 to 2 paragraphs): what do we already know? Cite your sources using `@citationkey` syntax (Quarto auto-generates the reference list).
+2. **Background** (1 to 2 paragraphs): what do we already know? Cite your sources in the text in the style you chose, and add each one to `references.qmd`.
 3. **Theory** (1 paragraph): which communication theory frames your study, and how does it connect to your variables? The rubric asks for a lens that is doing work rather than decoration, so the theory has to set up something your study can actually deliver.
 4. **Research Questions** (list): state both RQs exactly as you wrote them in your Topic Selection & RQs assignment.
 
@@ -144,13 +150,13 @@ A Methods section missing any of the three is incomplete regardless of how well 
 
 Report what you found, plainly and without interpretation. Interpretation belongs in the Discussion, and moving it there is worth points in both sections.
 
-The scaffold's `03-results.qmd` holds guidance text and no code. You build it from code you have already written and had graded:
+The template's `03-results.qmd` holds a setup chunk, a heading for each part, and a gray note under each heading. You add your code and your writing:
 
-1. Open with the setup chunk from Step 6 of `14-publishing-your-paper.qmd`, which reads your data as `analysis`.
-2. Paste the chunks from your Describing Data and Inferencing Data assignments, one chunk per table, figure, or test
-3. Add your reporting paragraphs between the code chunks
+1. Add the line that reads your data to the `setup` chunk, as Step 6 of `14-publishing-your-paper.qmd` shows.
+2. Under each heading, paste the code for its table, figure, or test, one chunk for each.
+3. Write your reporting paragraphs between the code chunks.
 
-| Component | What to Include | Source Assignment |
+| Component | What to Include | Where It Was Taught |
 |-----------|----------------|-------------------|
 | Frequency table | `knitr::kable()` formatted table with counts and percentages | Describing Data |
 | Bar chart | `ggplot2` publication-ready chart, labeled and captioned | Describing Data |
@@ -169,7 +175,7 @@ Report the **power statistics behind the design** alongside your effect sizes: t
 ::: {.callout-tip}
 ## Don't Reinvent the Wheel
 
-The R code in your graded assignments is the foundation. Copy your working code from the Describing Data and Inferencing Data assignments into `03-results.qmd`; it already uses your variable names and your data file.
+Copy working code. The scripts from guides 08 to 10 already use your variable names and your data file, and their lines work in `03-results.qmd` unchanged. A script has no chunk lines, so type three backticks and `{r}` on a line above the lines you paste, and three backticks on a line below them.
 :::
 
 ### Discussion (04-discussion.qmd)
@@ -201,12 +207,14 @@ The reflection is scored on precision, not on whether the study went well. A res
 
 ### Abstract (index.qmd)
 
-Write this **last**. The abstract summarizes all four IMRaD sections in one paragraph of about 150 words:
+Write this **last**. The abstract summarizes all four IMRaD sections in one paragraph of 150 to 250 words:
 
 - What you studied (1 sentence)
 - How you studied it (1 sentence)
 - What you found (2 to 3 sentences)
 - Why it matters (1 sentence)
+
+On its own line below the abstract, name your citation style in one sentence.
 
 ::: {.graduate-extension}
 Graduate submissions carry an **executive summary** in addition to the abstract. The abstract is written for a researcher deciding whether to read the paper; the executive summary is written for a client or editor deciding what to do about it. Lead with the finding and its practical consequence, not with the method.
@@ -220,13 +228,15 @@ The rubric awards points for a document that **renders from source with no paste
 The analysis dataset held `r format(nrow(analysis), big.mark = ",")` messages.
 ```
 
+One exception: the numbers in your test sentences may stay typed, with no points off.
+
 If you retype a number and later re-run the analysis on a corrected dataset, the prose silently goes stale and disagrees with the table beside it. Inline code cannot go stale. It is also the single easiest place in the paper to lose points, because a grader can spot it by changing one row of your data and re-rendering.
 
 ## Publishing to GitHub Pages
 
 Publishing is one command from the course package, `v2v::deploy_portfolio()`. It checks your project, renders it, and pushes the rendered site to GitHub Pages.
 
-Follow `14-publishing-your-paper.qmd`, Steps 12 to 14, in class. Your project sits inside your workspace repository, which is already on GitHub, so you do not make a new repository and you do not run `git init`.
+Follow `14-publishing-your-paper.qmd`, Steps 12 to 14, in class. Your `white-paper` folder sits inside your workspace repository, which is already on GitHub, so the site is published from there.
 
 ### Step 1: Commit and Push
 
@@ -234,16 +244,16 @@ Commit and push with the Source Control panel. The guide *Commit and Push with G
 
 ### Step 2: Run the Publish Command
 
-In the R terminal, run this line, with your own project folder's name in the quotes:
+In the R terminal, run this line. The name in the quotes is your White Paper folder:
 
 ```r
-v2v::deploy_portfolio("twitch-portfolio")
+v2v::deploy_portfolio("white-paper")
 ```
 
 The command prints a short pre-flight list and stops if something is wrong:
 
 - **uncommitted changes detected**: commit and push with the Source Control panel (Step 1), then run the command again.
-- **_quarto.yml not found**: the name in the quotes does not match your project folder. Check its spelling in the Explorer, then run the command again.
+- **_quarto.yml not found**: the name in the quotes is a different folder. Type `white-paper`, then run the command again.
 
 When the checks pass it renders every page and asks `Publish to GitHub Pages? [y/N]`. Click in the R terminal, type `y`, and press **Enter**.
 
@@ -268,32 +278,32 @@ If `v2v::deploy_portfolio()` stops with a message the two fixes above do not cov
 ## Submission Checklist
 
 - [ ] All IMRaD sections plus the abstract and reflection are complete and in your own words
-- [ ] Every reported number comes from inline R, with nothing retyped from the console
+- [ ] Every reported number comes from inline R (the numbers in your test sentences may be typed)
 - [ ] Test results include the statistic, its degrees of freedom, the p-value, and the effect size
-- [ ] `references.bib` contains all your citations (exported from Zotero), and every reference uses the one citation style you chose
+- [ ] `references.qmd` lists every source you cite, and every entry uses the one citation style you chose
 - [ ] The full render (Step 10 of `14-publishing-your-paper.qmd`) produces both PDF and HTML without errors
-- [ ] The PDF in the `docs/` folder displays all sections
+- [ ] `white-paper.pdf`, in the `docs` folder inside `white-paper`, shows all sections and your codebook
 - [ ] Your workspace repository is public and every change is committed and pushed
 - [ ] `v2v::deploy_portfolio()` ended with "Portfolio live on GitHub Pages." and the site loads in an incognito window
-- [ ] PDF uploaded to Blackboard
-- [ ] GitHub Pages URL pasted into Blackboard submission text
+- [ ] One ZIP file uploaded to Blackboard, holding `white-paper.pdf` and your AI-use log
+- [ ] GitHub Pages URL pasted into the same Blackboard submission
 
 ::: {.graduate-extension}
 - [ ] Executive summary included alongside the abstract
 - [ ] Literature review draws on 15 or more sources
 - [ ] Methods carries all three transparency markers, including the pre-registration file cited by path and commit
 - [ ] Power statistics reported with the effect sizes
-- [ ] **Conference poster** submitted (a separate requirement, shared with MC 500)
+- [ ] **Conference poster** PDF added to the ZIP file (a separate requirement, shared with MC 500)
 :::
 
 ## Try It Yourself
 
-1. **Find your project** in the Explorer: the folder you made with `09-coding-the-codebook.qmd`, inside your workspace.
+1. **Find your `white-paper` folder** in the Explorer, next to `README.md`, and open its own `README.md`.
 2. **Run the full render** (Step 10 of `14-publishing-your-paper.qmd`) without making any changes. Does it produce output in the `docs/` folder?
-3. **Read each `.qmd` file** and identify which of your prior assignments provides the content for each section.
-4. **Paste one graded chunk** from your Describing Data assignment into `03-results.qmd`, after a chunk that reads `data/derived/twitch_analysis.RDS`. Re-render and check the output.
+3. **Read the gray note in each `.qmd` file** and name the earlier work that gives you a start on that section.
+4. **Load the data, then paste one chunk.** In `03-results.qmd`, add `analysis <- read_rds("data/twitch_analysis.RDS")` to the setup chunk, under `library(v2v)` (Step 6 of the worksheet). Below that chunk, paste one chunk from your Describing Data worksheet. Render again and check the output.
 5. **Convert one retyped number** in your prose into inline R and re-render to confirm it still reads correctly.
-6. **Commit and push**, run `v2v::deploy_portfolio()` with your project folder's name in the quotes, and verify the site loads in an incognito window.
+6. **Commit and push**, run `v2v::deploy_portfolio("white-paper")`, and verify the site loads in an incognito window.
 
 ::: {.callout-tip}
 ## Connection to Your Project

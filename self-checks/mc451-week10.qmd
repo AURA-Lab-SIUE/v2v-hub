@@ -59,16 +59,16 @@ of the fifty channels, except where a channel had fewer than thirty to give.
 
 ## 4. Biased or representative
 
-You draw 1,000 messages at random from the whole chat table. Almost all of them come from giant
-gaming channels, and only one or two come from Bob Ross's channel. Is the sample **biased**? Is it
-**representative** of non-gaming chat?
+You draw 1,000 messages at random from everything the fifty example channels posted that week.
+About 320 come from non-gaming channels, and nearly nine in ten of those come from one channel,
+xQc's. Is the sample **biased**? Is it **representative** of non-gaming chat?
 
 <details class="tmpl-section"><summary>Show the answer to question 4</summary>
 
 **Not biased, and not representative.** The draw is unbiased because every message had the same
-chance of being picked. It is still not representative of non-gaming chat, because one or two
-messages cannot give a fair picture of that group. A sample can avoid one problem and still have
-the other.
+chance of being picked. It is still not representative of non-gaming chat, because one channel
+supplies nearly nine in ten of those messages, and one channel cannot give a fair picture of that group.
+A sample can avoid one problem and still have the other.
 
 </details>
 
@@ -86,8 +86,8 @@ in the sample?
 
 **B.** That is **stratified sampling**: split the population into groups (strata), here the
 channels, then draw from each group separately. Because every channel is a stratum, every
-non-gaming channel is in the sample by construction, not by luck. A would be almost all gaming
-chat.
+non-gaming channel is in the sample by construction, not by luck. A would be about nine-tenths
+gaming chat, and it could miss a small non-gaming channel altogether.
 
 </details>
 
@@ -133,6 +133,6 @@ What does that tell you, and what do you do next?
 produced about 66 percent, so kappa credits the codebook only with the small difference. A kappa
 of 0.236 is well under the 0.70 that published work treats as the lowest acceptable value. Go
 back to the items your passes coded differently, rewrite each unclear rule, and pilot again on
-fresh items.
+fresh items before you code your full sample.
 
 </details>

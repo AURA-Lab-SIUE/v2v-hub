@@ -227,8 +227,8 @@ VS Code cannot see it. Run the Git installer again and choose the middle option.
 If a box offers to install the command line developer tools, click **Install** and let it
 finish, then quit and reopen VS Code.
 
-**To check what VS Code can actually see**, open a terminal inside VS Code (**Terminal, New
-Terminal**) and run `git --version`. If that prints a version but the command is still
+**To check what VS Code can actually see**, open a terminal inside VS Code (**View**, then
+**Terminal**) and run `git --version`. If that prints a version but the command is still
 missing after a full restart, point VS Code at Git yourself: open Settings, search
 `git.path`, and set it to the full path of the program. On Windows that is usually
 `C:\Program Files\Git\bin\git.exe`.

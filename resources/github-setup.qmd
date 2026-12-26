@@ -175,7 +175,7 @@ To work with repositories on your computer, you need **Git** (the tool GitHub us
 3. **Quit VS Code completely and reopen it.** Not just the terminal, and not Reload
    Window: VS Code reads your PATH once when it starts, so anything installed while it was
    running stays invisible to it until the program itself restarts.
-4. Open a terminal in VS Code (**Terminal, New Terminal**) and run `git --version` to confirm.
+4. Open a terminal in VS Code (**View**, then **Terminal**) and run `git --version` to confirm.
 
 **Mac:** there is nothing to download.
 

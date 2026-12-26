@@ -169,10 +169,12 @@ Two careful coders can disagree about every one of these in good faith.
 [Figure 7.1, the collection week]{.eyebrow}
 
 - **Eight channels across the distribution**, November 18 to 24
-- **Large channels are live daily**, for long stretches
-- Small channels appear once or twice all week
-    - A random two-hour window catches the big ones easily
-    - It catches the small ones only if you place it
+- **Large channels are live on most days**, for long stretches
+    - Not every day: sodapoppin has no rows after November 21
+    - A blank can also mean that nothing was recorded then
+- Small channels appear on one to three days
+    - A random two-hour window is far more likely to catch a big one
+    - To catch the small ones, you have to place it
 - Scheduling your observation is a sampling decision
 
 ## The Edge-Case Log

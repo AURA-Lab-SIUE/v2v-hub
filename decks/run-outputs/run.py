@@ -67,6 +67,20 @@ def split_transcript(text: str) -> dict[str, str]:
     return {k: "\n".join(v).strip("\n") for k, v in blocks.items()}
 
 
+SENDER_LINE = re.compile(r"^(\$ sender\s+<chr> )\".*…$", re.M)
+
+
+def mask_senders(text: str) -> str:
+    """Replace the account names glimpse() prints with viewer_1, viewer_2, and so on, at the same width.
+
+    The course slides never show a viewer's account name beside that viewer's message.
+    """
+    def mask(m: re.Match[str]) -> str:
+        names = ", ".join(f'"viewer_{i}"' for i in range(1, 21))
+        return (m.group(1) + names)[: len(m.group(0)) - 1] + "…"
+    return SENDER_LINE.sub(mask, text)
+
+
 def run() -> dict[str, str]:
     OUT.mkdir(exist_ok=True)
     FIGS.mkdir(exist_ok=True)
@@ -79,7 +93,7 @@ def run() -> dict[str, str]:
     )
     if proc.returncode != 0:
         sys.exit(f"R exited {proc.returncode}\n{proc.stdout[-2000:]}")
-    blocks = split_transcript(proc.stdout)
+    blocks = {name: mask_senders(body) for name, body in split_transcript(proc.stdout).items()}
     for name, body in blocks.items():
         (OUT / f"{name}.txt").write_text(body + "\n", encoding="utf-8", newline="\n")
     return blocks

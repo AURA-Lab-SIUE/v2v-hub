@@ -55,8 +55,8 @@ were true. It describes the data under an assumption.
 - **B** puts a probability on the null hypothesis, which is either true or false. The p-value is a
   statement about data, not about hypotheses.
 - **C** is the same error in other words: it reads *p* as the probability that the result is a fluke.
-- **D** slides from surprise to importance. A small p-value says the gap is probably not zero, and
-  nothing about whether it matters. That takes an effect size.
+- **D** slides from surprise to importance. A small p-value says a gap this big would be surprising if
+  the true gap were zero, and nothing about whether it matters. That takes an effect size.
 
 </details>
 

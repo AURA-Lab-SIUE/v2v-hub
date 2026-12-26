@@ -252,7 +252,8 @@ to least. Code is instructions in order, and you will read far more of it than y
 **p-value:** how likely a pattern at least this big would be if the null hypothesis were true. Below .05 is called *statistically significant*.
 :::
 
-- A *p* of 0.001 says the old story is untenable, not merely unlikely
+- A *p* of 0.001 says that data like these would be rare if the old story were true
+- The smaller it is, the worse the old story fits the evidence
 
 ## The Debt Cliff That Was Not There
 

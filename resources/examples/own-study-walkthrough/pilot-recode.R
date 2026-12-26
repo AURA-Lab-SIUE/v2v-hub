@@ -56,6 +56,12 @@ write_csv(recode_sheet, "data/pilot-recode.csv", na = "")
 
 glimpse(recode_sheet)
 
+# Step 7 starts here. On a new day, run the two library() lines at the top first.
+first_codes <- read_csv(
+  "data/pilot-first-codes.csv",
+  col_types = cols(.default = col_character())
+)
+
 second_codes <- read_csv(
   "data/pilot-recode-done.csv",
   col_types = cols(.default = col_character())

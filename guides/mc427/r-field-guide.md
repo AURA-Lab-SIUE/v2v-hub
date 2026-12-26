@@ -26,7 +26,7 @@ If no `>` ever appears, run **AURA: Check my setup** from the Command Palette: i
 
 **Messages you will meet:**
 
-- **A `+` instead of `>`.** R is waiting for you to finish a line, usually a missing closing bracket or quotation mark. Press **Esc** to get the `>` back, then retype the line.
+- **A `+` instead of `>`.** R is waiting for you to finish a line, usually a missing closing bracket or quotation mark. Click in the terminal and press **Ctrl+C** (on a Mac too, **Control+C**) to get the `>` back, then retype the line.
 - **The panel's line starts with `PS` or ends in `$` instead of `>`.** That is the computer's own terminal, not R. Create an R terminal as above.
 
 ---

@@ -3,9 +3,7 @@ title: "MC 501 Assignments"
 ---
 
 :::{.phase-header}
-# MC 501 Assignments
-
-**Every assignment in this course, grouped by phase, with what it asks for and when it is due.**
+[]{#mc-501-assignments}**Every assignment in this course, grouped by phase, with what it asks for and when it is due.**
 
 Each assignment shows a short description. Open the section under it for what to submit and the printable rubric, which lists what to include, how long, and what earns full credit.
 :::
@@ -57,7 +55,7 @@ consumes, and the White Paper is those components assembled and argued.
 
 ## Phase I: The Journalist {#phase-i-the-journalist}
 
-*Foundation.* The habit that runs the whole term. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/01_journalist/?edition=mc501)
+*Foundation.* The habit that runs the whole term. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/01_journalist/?edition=mc501){aria-label="Phase page: The Journalist"}
 
 ### Weekly reading journal {#weekly-reading-journal}
 
@@ -99,7 +97,7 @@ There is **no Week 14**, because of Thanksgiving.
 
 ## Phase II: The Architect {#phase-ii-the-architect}
 
-*Planning.* Get the tools working and the project pointed at something answerable. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/02_architect/?edition=mc501)
+*Planning.* Get the tools working and the project pointed at something answerable. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/02_architect/?edition=mc501){aria-label="Phase page: The Architect"}
 
 ### Syllabus Contract {#syllabus-contract}
 
@@ -147,7 +145,7 @@ Submit it as a PDF.
 
 ## Phase III: The Builder {#phase-iii-the-builder}
 
-*Operationalization.* Turn concepts into an instrument a stranger could apply. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/03_builder/?edition=mc501)
+*Operationalization.* Turn concepts into an instrument a stranger could apply. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/03_builder/?edition=mc501){aria-label="Phase page: The Builder"}
 
 ### CITI Ethics Certification {#citi-ethics-certification}
 
@@ -184,7 +182,7 @@ Annotate three peer-reviewed articles, then write the paragraph that makes them 
 <details class="syl-policy">
 <summary>Full requirements</summary>
 
-**Worked example:** [Annotated manuscript example (PDF)](resources/annotation-example.pdf).
+**Worked example:** [Nuhn et al. (2025)](https://doi.org/10.1080/10410236.2024.2411098), a content analysis of TikTok workout videos. The link opens the article at its publisher. The annotated copy is in Blackboard, with this assignment.
 
 **What you submit:** the three annotated PDFs, plus one document holding the per-article notes and the synthesis. Upload them together as one ZIP file.
 
@@ -333,7 +331,7 @@ Build the instrument, then write the protocol that says how you will know it sta
 
 **Second example:** [the VR codebook](examples/vr-codebook/mc501-vr-codebook-walkthrough.html), a real published study with its downloads.
 
-**Template:** [Extended Codebook and Reliability Protocol template (Quarto .qmd)](resources/templates/MC501-codebook-template.qmd) or [the same template (Word .docx)](resources/templates/MC501-codebook-template.docx). Use it directly as your `codebook/codebook.qmd` or as inspiration for your own layout.
+**Template:** [Extended Codebook and Reliability Protocol template (Quarto .qmd)](resources/templates/MC501-codebook-template.qmd) or [the same template (Word .docx)](resources/templates/MC501-codebook-template.docx). Fill it in as it is, or use it as inspiration for your own layout.
 
 </details>
 
@@ -366,7 +364,7 @@ Design your sampling strategy (search terms, date range, method) and pilot test 
 
 ## Phase IV: The Analyst {#phase-iv-the-analyst}
 
-*Execution.* Draw the sample, wrangle the data, and describe what is there. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/04_analyst/?edition=mc501)
+*Execution.* Draw the sample, wrangle the data, and describe what is there. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/04_analyst/?edition=mc501){aria-label="Phase page: The Analyst"}
 
 ### Data Wrangling in R {#data-wrangling-in-r}
 
@@ -409,7 +407,7 @@ Design your sampling strategy (search terms, date range, method) and pilot test 
 
 **Your job.** Say what is in the data before you test anything.
 
-**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc501/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
+**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc501/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Viewers' account names in it are replaced with labels such as `viewer_1`; every count stays the same. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
 
 <details class="syl-policy">
 <summary>What to submit, and the rubric</summary>
@@ -442,7 +440,7 @@ Design your sampling strategy (search terms, date range, method) and pilot test 
 
 **Your job.** Test four relationships, one per test, and report how big each is.
 
-**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc501/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
+**If your Data Wrangling table is not right,** start from the correct one: [twitch_analysis.RDS](resources/examples/twitch-demo/twitch_analysis.RDS){download="twitch_analysis.RDS"}. The link saves it in your **Downloads** folder. Move it into the folder named `data` in your workspace, the same way [Put a Worksheet in Your Workspace](guides/mc501/14-put-a-worksheet-in-your-workspace.md) moves a worksheet, and choose **Replace** when asked. It holds the instructor's codes for the thirty messages, so your counts read `commentary` `17` and `reaction` `13`. Viewers' account names in it are replaced with labels such as `viewer_1`; every count stays the same. Using it costs no points on this assignment. It does not change your Data Wrangling grade, and turned in for Data Wrangling it earns no credit.
 
 <details class="syl-policy">
 <summary>What to submit, and the rubric</summary>
@@ -471,7 +469,7 @@ Design your sampling strategy (search terms, date range, method) and pilot test 
 
 ## Phase V: The Publisher {#phase-v-the-publisher}
 
-*Inference and Publication.* Test the relationship and publish the result. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/05_publisher/?edition=mc501)
+*Inference and Publication.* Test the relationship and publish the result. [Phase page](https://aura-lab.siue.edu/v2v-hub/modules/05_publisher/?edition=mc501){aria-label="Phase page: The Publisher"}
 
 ### White Paper and conference poster {#white-paper-and-conference-poster}
 
@@ -479,7 +477,7 @@ Design your sampling strategy (search terms, date range, method) and pilot test 
 
 The final deliverable: your study written up in IMRaD, rendered to PDF, published to the web, and carried onto a conference poster.
 
-**Dated step, Monday, December 7, 11:59 PM:** push your full coded dataset to your project repository. Your Methods reports stability from your pilot re-code; there is no second re-code. Nothing about your analysis is due that day.
+**Dated step, Monday, December 7, 11:59 PM:** push your full coded dataset to your project repository. Your Methods reports stability from your pilot re-code; you do not re-code the full sample. Nothing about your analysis is due that day.
 
 **Poster presentation:** present your poster in person on Friday, December 11, at 11:00 AM. Suggested: have your print version ready about a week before the presentation. After the presentation, revise the digital copy using the feedback you get, and turn in the poster PDF with your White Paper on Friday, December 18, 11:59 PM.
 
@@ -500,7 +498,7 @@ The final deliverable: your study written up in IMRaD, rendered to PDF, publishe
 
 **Rubric:** [White Paper and conference poster rubric (PDF)](resources/rubrics/MC501-rubric-white-paper-and-conference-poster.pdf). It lists what each section of the paper carries, including the three transparency markers, what the poster shows, and the points for each.
 
-**Template:** [white-paper-mc501.zip](starters/white-paper-mc501.zip), your White Paper and the poster, already laid out as a set of files, one for each rubric row, with a note in each on what goes there. Unzip it into your workspace's top folder; Step 2 of the worksheet below walks each click.
+**Template:** [white-paper-mc501.zip](starters/white-paper-mc501.zip), your White Paper and the poster, already laid out as a set of files, one for each rubric row, with a note in each on what goes there. You set it up in Chapter 9; Step 2 of the worksheet below checks that it is there.
 
 **Worksheet:** [14-publishing-your-paper.qmd](starters/14-publishing-your-paper.qmd){download="14-publishing-your-paper.qmd"}, run in class, takes your project from Results to a live site.
 

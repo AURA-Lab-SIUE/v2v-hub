@@ -15,18 +15,19 @@ Name the **data**, the **aesthetic mapping**, and the **geometry** in this code.
 
 ```r
 ggplot(viewers_over_time,
-       aes(x = six_hour, y = total_viewers,
-           color = category)) +
-  geom_line()
+       aes(x = six_hour, y = total_viewers)) +
+  geom_line() +
+  facet_wrap(~ category, ncol = 2)
 ```
 
 <details class="tmpl-section"><summary>Show the answer to question 1</summary>
 
 The **data** is `viewers_over_time`, the table being shown. The **aesthetic mapping** is the
-`aes()` call: the six-hour window goes to the x axis, total viewers to the y axis, and the
-category to the color. The **geometry** is `geom_line()`, the kind of mark drawn. Those three
-parts do most of the work in the grammar of graphics (Wilkinson, 2005; Wickham, 2016). Swap
-`geom_line()` for `geom_col()` and the same data is drawn as bars.
+`aes()` call: the six-hour window goes to the x axis and total viewers to the y axis. The
+**geometry** is `geom_line()`, the kind of mark drawn. Those three parts do most of the work in
+the grammar of graphics (Wilkinson, 2005; Wickham, 2016). Swap `geom_line()` for `geom_col()` and
+the same data is drawn as bars. The last line, `facet_wrap()`, adds a panel for each category,
+with its name on top.
 
 </details>
 
