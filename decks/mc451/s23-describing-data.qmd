@@ -449,7 +449,7 @@ chat_by_hour %>%
 # ℹ 14 more rows
 ```
 
-- The busiest hour is 13:00 UTC, with 2,201 messages
+- In the sample, the busiest hour is 13:00 UTC, with 2,201 messages
 
 ## Drawing the Bar Chart
 
@@ -471,12 +471,24 @@ ggplot(chat_by_hour, aes(x = hour, y = messages)) +
 
 [Twitch, November 2018]{.eyebrow}
 
-- The example chat has a clear daily pulse, busiest through UTC midday
-- The peak is 13:00 UTC, with 2,201 messages
-- The low point is 03:00 UTC, with 833 messages, a swing of more than two to one
-- The pattern is not mysterious: the audience sat in the Americas and Europe
+- In the sample, the tallest bar is 13:00 UTC, with 2,201 messages
+- The shortest is 03:00 UTC, with 833 messages, a swing of more than two to one
+- Before you explain the shape, ask how the sample was drawn
 
-Twenty-four numbers become a rhythm you can read in one glance.
+Twenty-four numbers become one shape you can read at a glance.
+
+## A Sampling Rule Can Make a Pattern
+
+[Twitch, November 2018]{.eyebrow}
+
+- The sample holds at most 1,000 messages from each channel
+    - A small channel can count as much as a giant one
+- The full log for the same 50 channels has no such limit
+    - Its busiest hour is 22:00 UTC, not 13:00
+    - Apply the limit to it, and the peak moves back to 13:00
+- The full log has gaps that add up to about 43 of its 140 hours
+
+The chart describes the sample. It cannot tell you when Twitch chat is busiest.
 
 ## A Histogram Shows the Shape of a Numeric Variable
 

@@ -261,7 +261,7 @@ ggplot(top_games, aes(x = fct_reorder(game, n), y = n)) +
 
 ## Bar Chart: Counts Across Time
 
-A second bar chart, and a different question: across the hours of the day, when is chat busiest? This is what the timestamp conversion in Chapter 4 was for. You cannot read an hour off a run of milliseconds, but you can read it off a `<dttm>`:
+A second bar chart, and a different question: in which hours of the day does the sample hold the most messages? This is what the timestamp conversion in Chapter 4 was for. You cannot read an hour off a run of milliseconds, but you can read it off a `<dttm>`:
 
 ```r
 
@@ -280,7 +280,11 @@ ggplot(chat_by_hour, aes(x = hour, y = messages)) +
   v2v::theme_v2v()
 ```
 
-The figure shows a clear daily pulse. Chat peaks at 13:00 UTC with 2,201 messages and bottoms out at 03:00 with 833, a swing of well over two to one between the loudest hour and the quietest. The shape is not mysterious: Twitch's audience in 2018 was concentrated in the Americas and Europe, and UTC midday is the waking, screen-facing part of the day across that span. The point worth taking is what the bar chart does. It takes twenty-four numbers and makes a rhythm visible at a glance, which is exactly the job a bar chart is for.
+The tallest bar is 13:00 UTC, with 2,201 messages, and the shortest is 03:00, with 833, a swing of well over two to one.
+
+Before you explain a shape like this one, look at how the sample was drawn. It holds at most 1,000 messages from each channel, so a small channel can count as much as a giant one. In the full log for the same 50 channels, which has no such limit, the busiest hour is 22:00. Apply the limit to that log, and the peak moves back to 13:00. The full log has gaps too, which add up to about 43 of its 140 hours. So this chart describes the sample. It cannot tell you when Twitch chat is busiest.
+
+The bar chart still does its job. It turns twenty-four numbers into one shape you can read at a glance.
 
 ::: {.callout-note}
 ## `geom_col()` or `geom_bar()`?
@@ -402,7 +406,7 @@ Numbers and charts don't speak for themselves. Your worksheet asks for two to th
 
 **Paragraph 2: Key patterns**
 
-> "Chat volume follows a clear daily rhythm, peaking at 13:00 UTC with 2,201 messages and falling to 833 at 03:00. Message length differs between the two kinds of channel, but not in a simple way: non-gaming messages average 33.70 characters against 28.49 for gaming messages, while the medians are nearly identical at 16 and 17. The gap in means is produced by a heavier tail of long messages on non-gaming channels, visible in the much larger standard deviation (60.68 versus 38.47)."
+> "The sample holds at most 1,000 messages from each channel. Within it, the hour with the most messages is 13:00 UTC (2,201), and the hour with the fewest is 03:00 (833). Message length differs between the two kinds of channel, but not in a simple way: non-gaming messages average 33.70 characters against 28.49 for gaming messages, while the medians are nearly identical at 16 and 17. The gap in means is produced by a heavier tail of long messages on non-gaming channels, visible in the much larger standard deviation (60.68 versus 38.47)."
 
 **Paragraph 3: Implications**
 

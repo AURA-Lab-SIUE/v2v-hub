@@ -239,7 +239,7 @@ most to least. **Code is instructions in order, and that is all it is.**
 ```
 :::
 
-- Every channel in the course data has 1,000 messages, so the sort leaves them in alphabetical order
+- The ten channels shown tie at 1,000 messages, the most the sample takes from any channel, so the sort leaves them in alphabetical order
 
 ## What Quarto Gives You
 
