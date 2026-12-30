@@ -127,8 +127,8 @@ Which of these is the best **alt text** for the bar chart of messages per hour?
 
 - **A.** "Figure 2"
 - **B.** "A chart made in R with ggplot2"
-- **C.** "A bar chart of messages for each hour of the day, 0 to 23 UTC. Chat is busiest at 13:00
-  and quietest at 03:00."
+- **C.** "A bar chart of messages for each hour of the day, 0 to 23 UTC. The sample has the most
+  messages at 13:00 and the fewest at 03:00."
 - **D.** The same words as the caption
 
 <details class="tmpl-section"><summary>Show the answer to question 8</summary>

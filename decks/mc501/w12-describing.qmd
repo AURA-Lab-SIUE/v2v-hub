@@ -543,7 +543,7 @@ A dominant series flattens the rest. Noticing that is reading the chart honestly
 
 ## Figure 2, a Bar Chart for Counts
 
-- **The question:** at which hours of the day are channels busiest?
+- **The question:** in which hours of the day does the sample hold the most messages?
 - Hour of day is 24 separate categories, not a continuous sweep
 - What is measured is a simple count of messages in each hour
 - Counts across categories call for a bar chart
@@ -617,7 +617,7 @@ chat_by_hour %>%
 # ℹ 14 more rows
 ```
 
-- The busiest hour is 13:00 UTC, with 2,201 messages
+- In the sample, the busiest hour is 13:00 UTC, with 2,201 messages
 
 ## The Code for the Bar Chart
 
@@ -638,12 +638,25 @@ ggplot(chat_by_hour, aes(x = hour, y = messages)) +
 
 ## Chat Volume by Hour of Day
 
-- The example chat is busiest through UTC midday, peaking at 13:00 with 2,201 messages
-- It is quietest in the small hours, bottoming out at 03:00 with 833 messages
+- In the sample, the tallest bar is 13:00 UTC, with 2,201 messages
+- The shortest is 03:00 UTC, with 833 messages
 - That is a swing of well over two to one
-- The 2018 audience was mostly in the Americas and Europe, which explains the pattern
+- Before you explain the shape, ask how the sample was drawn
 
 The chart shows all twenty-four hourly counts at once.
+
+## A Sampling Rule Can Make a Pattern
+
+[Twitch, November 2018]{.eyebrow}
+
+- The sample holds at most 1,000 messages from each channel
+    - A small channel can count as much as a giant one
+- The full log for the same 50 channels has no such limit
+    - Its busiest hour is 22:00 UTC, not 13:00
+    - Apply the limit to it, and the peak moves back to 13:00
+- The full log has gaps that add up to about 43 of its 140 hours
+
+The chart describes the sample. It cannot tell you when Twitch chat is busiest.
 
 ## Effect Sizes, and Their Standing
 
